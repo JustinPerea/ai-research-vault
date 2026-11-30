@@ -1,5 +1,263 @@
 [
   {
+    "id": "arxiv:2611.29916",
+    "url": "https://arxiv.org/abs/2611.29916",
+    "title": "Does the Agent's Map Match the Territory? Architectural Claims in AI Agent Context Files and Their Fit with the Code",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.34954",
+    "url": "https://arxiv.org/abs/2611.34954",
+    "title": "Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.35150",
+    "url": "https://arxiv.org/abs/2611.35150",
+    "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.35443",
+    "url": "https://arxiv.org/abs/2611.35443",
+    "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.35727",
+    "url": "https://arxiv.org/abs/2611.35727",
+    "title": "The Cost of Failure: Quantifying the Downstream Impact of Error Histories in LLM Agents",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.35635",
+    "url": "https://arxiv.org/abs/2611.35635",
+    "title": "GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.35673",
+    "url": "https://arxiv.org/abs/2611.35673",
+    "title": "Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.35707",
+    "url": "https://arxiv.org/abs/2611.35707",
+    "title": "TIMA: Test-Time Internalization for Agentic Memory",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.35764",
+    "url": "https://arxiv.org/abs/2611.35764",
+    "title": "RebaseKV: Hiding Prefill Latency in Multi-Agent LLMs via Optimistic Cache Alignment",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.35765",
+    "url": "https://arxiv.org/abs/2611.35765",
+    "title": "Agent Learning from Single-Feedback Deployment Experience",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.35510",
+    "url": "https://arxiv.org/abs/2611.35510",
+    "title": "ClawShiftBench: Measuring Cross-Contract Conclusion Portability in Skill-Dependent Agent Evaluation",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.35621",
+    "url": "https://arxiv.org/abs/2611.35621",
+    "title": "EvoMoSkill: Evolving a Mixture-of-Skills for LLM Agents",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.35800",
+    "url": "https://arxiv.org/abs/2611.35800",
+    "title": "Specializing LLM Agents for Natural Language GUI Test Execution",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.35886",
+    "url": "https://arxiv.org/abs/2611.35886",
+    "title": "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.35948",
+    "url": "https://arxiv.org/abs/2611.35948",
+    "title": "MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.36134",
+    "url": "https://arxiv.org/abs/2611.36134",
+    "title": "PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.36142",
+    "url": "https://arxiv.org/abs/2611.36142",
+    "title": "Learning When Skills Work: Boundary-Aware Composition for LLM Agents",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.36245",
+    "url": "https://arxiv.org/abs/2611.36245",
+    "title": "Nexus: Empowering Every Device with Safe On-Device AI",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.36290",
+    "url": "https://arxiv.org/abs/2611.36290",
+    "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.36322",
+    "url": "https://arxiv.org/abs/2611.36322",
+    "title": "Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.36377",
+    "url": "https://arxiv.org/abs/2611.36377",
+    "title": "Harness Tax for GUI Agents",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.36401",
+    "url": "https://arxiv.org/abs/2611.36401",
+    "title": "Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.36552",
+    "url": "https://arxiv.org/abs/2611.36552",
+    "title": "Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.36559",
+    "url": "https://arxiv.org/abs/2611.36559",
+    "title": "Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.36609",
+    "url": "https://arxiv.org/abs/2611.36609",
+    "title": "Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.36644",
+    "url": "https://arxiv.org/abs/2611.36644",
+    "title": "MMPact: Autonomous Multimodal Context Compaction for LLM Agents",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.36646",
+    "url": "https://arxiv.org/abs/2611.36646",
+    "title": "AskWearables: Computed, Minimum-Necessary Context for AI Agents over Personal Wearable Data",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.36706",
+    "url": "https://arxiv.org/abs/2611.36706",
+    "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.36802",
+    "url": "https://arxiv.org/abs/2611.36802",
+    "title": "Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.36908",
+    "url": "https://arxiv.org/abs/2611.36908",
+    "title": "AutoPersona: Continuous Personalization Injection for Long-Horizon Tasks",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.36935",
+    "url": "https://arxiv.org/abs/2611.36935",
+    "title": "G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.36974",
+    "url": "https://arxiv.org/abs/2611.36974",
+    "title": "Lightweight Tool Probing: Showing LLM Agents What Their Tools Return",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.36988",
+    "url": "https://arxiv.org/abs/2611.36988",
+    "title": "Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.37071",
+    "url": "https://arxiv.org/abs/2611.37071",
+    "title": "DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.37136",
+    "url": "https://arxiv.org/abs/2611.37136",
+    "title": "Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.37373",
+    "url": "https://arxiv.org/abs/2611.37373",
+    "title": "To Optimize or Not to Optimize: When Input Optimization Helps and Hurts LLM Agents",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.35455",
+    "url": "https://arxiv.org/abs/2611.35455",
+    "title": "FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.37442",
+    "url": "https://arxiv.org/abs/2611.37442",
+    "title": "MemTab: An Efficient Memory Chunking and Indexing Method Based on Position-Space Combinatorial Optimization",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.37500",
+    "url": "https://arxiv.org/abs/2611.37500",
+    "title": "From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.37601",
+    "url": "https://arxiv.org/abs/2611.37601",
+    "title": "Situated Memory for Future Agent Decisions: Roles, Value, and Feedback",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.37670",
+    "url": "https://arxiv.org/abs/2611.37670",
+    "title": "SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.37957",
+    "url": "https://arxiv.org/abs/2611.37957",
+    "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+    "date_covered": "2026-11-30"
+  },
+  {
+    "id": "arxiv:2611.29912",
+    "url": "https://arxiv.org/abs/2611.29912",
+    "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+    "date_covered": "2026-11-30"
+  },
+  {
     "id": "arxiv:2611.33757",
     "url": "https://arxiv.org/abs/2611.33757",
     "title": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
