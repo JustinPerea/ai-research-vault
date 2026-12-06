@@ -1,0 +1,1371 @@
+{
+ "date": "2026-12-02",
+ "schema_version": 1,
+ "source_listing": "https://arxiv.org/list/cs.AI/recent",
+ "items_count": 36,
+ "records": [
+  {
+   "id": "2612.02442v1",
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "authors": [
+    "Zezi Zeng",
+    "Yuke Zhao",
+    "Muzhao Tian",
+    "Yifan Yang",
+    "Qi Dai",
+    "Bei Liu",
+    "Kai Qiu",
+    "Bohan Zhuang",
+    "Jihua Zhu",
+    "Chong Luo"
+   ],
+   "link": "https://arxiv.org/abs/2612.02442v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "A harness that gives the model only a shell, its own memory and a cost meter beats each frontier model's first-party harness while costing less.",
+   "method_and_setup": {
+    "method": "Freehand: general-purpose harness with a shell, self-managed memory and a meter; no fixed prompts, tool suites, timeouts or threshold compaction.",
+    "setup": "Five domains, three frontier model families, 11 settings; compared with Codex, Claude Code, Gemini CLI, OpenCode, Pi, DeepSeek Harness and bash-only."
+   },
+   "results": [
+    {
+     "value": "by 5.1 points on average at 49% lower cost",
+     "measures": "margin over first-party harnesses and cost",
+     "location": "abstract"
+    },
+    {
+     "value": "each of the other harnesses takes 17-62% longer",
+     "measures": "runtime of other harnesses",
+     "location": "abstract"
+    }
+   ],
+   "limits": "With lower-tier models the first-party harnesses win again.",
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "memory",
+    "agents"
+   ],
+   "change_for_agents": "For frontier models, remove fixed workflow presets and let the model manage its own memory and budget.",
+   "why_it_matters_for_justin": "Direct challenge to heavy Claude Code-style scaffolding: for frontier models, test a minimal shell+memory+meter harness against your current setup.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.02283v1",
+   "title": "Anchor: Amortized KV-Cache Compaction for Procedural Skills",
+   "authors": [
+    "Weixing Wang",
+    "Kexin Wang",
+    "Benjamin Bergner",
+    "Shayan Jawed",
+    "Yinghan Zhao",
+    "Bei Chen",
+    "Jens Lehmann",
+    "Cheng Wang"
+   ],
+   "link": "https://arxiv.org/abs/2612.02283v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "A training fix for the anchoring effect lets compacted KV prefixes of long procedural skills keep most tool-calling fidelity.",
+   "method_and_setup": {
+    "method": "ANCHOR amortized KV compaction trained to avoid the anchoring effect; DomainBench graded at tool name, argument key and value level.",
+    "setup": "716 tasks from 100 procedural skills; two LLM backbones; 4x compaction."
+   },
+   "results": [
+    {
+     "value": "ANCHOR recovers 65.1% and 58.9% of full-context tool-use fidelity",
+     "measures": "tool-use fidelity at 4x compaction",
+     "location": "abstract"
+    },
+    {
+     "value": "5.5--45.0% for four baseline methods",
+     "measures": "baseline fidelity",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "skills",
+    "context",
+    "local-models"
+   ],
+   "change_for_agents": "Grade skill-prompt compression on tool name, argument keys and values, not just reconstruction.",
+   "why_it_matters_for_justin": "Long skill prompts eat context on every request; compacted skill prefixes could cut that on a local model.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.00909v1",
+   "title": "Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt",
+   "authors": [
+    "Hriday Ampavatina",
+    "Magdalini Eirinaki"
+   ],
+   "link": "https://arxiv.org/abs/2612.00909v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Generic KV eviction drops the shared system prompt, which frees no memory and makes agents forget how to call tools; protecting it fixes this.",
+   "method_and_setup": {
+    "method": "Evaluated published KV-cache eviction policies on agent sessions sharing a system prompt.",
+    "setup": "Four Qwen2.5 and Llama-3.1 models from 1.5 to 14 billion parameters."
+   },
+   "results": [
+    {
+     "value": "keep at most 14% of the shared prefix",
+     "measures": "shared prefix kept at 1/8 cache budget",
+     "location": "abstract"
+    },
+    {
+     "value": "by 10 to 22 percentage points on three models",
+     "measures": "command-format adherence gain from keeping the prefix",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "context",
+    "local-models",
+    "tool-use"
+   ],
+   "change_for_agents": "Exempt the shared system prompt and tool documentation from per-session KV eviction.",
+   "why_it_matters_for_justin": "If you serve local agents with KV eviction, pin the system prompt and tool docs.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.01715v1",
+   "title": "From Availability to Utility: Auditing Skill Uptake and Conversion in LLM Agents",
+   "authors": [
+    "Penghao Jiang",
+    "Jiayi Li",
+    "Jiaojiao Jiang",
+    "Yulei Sui",
+    "Xiao Cheng"
+   ],
+   "link": "https://arxiv.org/abs/2612.01715v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Making skills available helps agents only modestly; most task outcomes don't change and some regress.",
+   "method_and_setup": {
+    "method": "Controlled paired audit of no-skill vs with-skill runs, with trajectory engagement and failure analysis.",
+    "setup": "87 tasks, four model families, 2,088 primary runs."
+   },
+   "results": [
+    {
+     "value": "raises the pass rate from 32.2% to 42.0%",
+     "measures": "pass rate with skills available",
+     "location": "abstract"
+    },
+    {
+     "value": "77.0% of pairs remain unchanged",
+     "measures": "unchanged outcomes",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "skills",
+    "evaluation"
+   ],
+   "change_for_agents": "Measure each skill's paired effect, including regressions, before shipping it.",
+   "why_it_matters_for_justin": "Adding skills is not free; measure with/without for your own skill set.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.00604v1",
+   "title": "Benchmarking Continual Learning in Orchestration Agents",
+   "authors": [
+    "Shreyas Rajesh",
+    "Srijan Tiwari",
+    "Jonathan Taws",
+    "Laurent Mombaerts",
+    "Jacopo Pio Gargano"
+   ],
+   "link": "https://arxiv.org/abs/2612.00604v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Memory methods for enterprise orchestration agents close little of the gap when workflow rules change under them.",
+   "method_and_setup": {
+    "method": "Benchmark on AutomationBench with repeating workflows and independently changing rules.",
+    "setup": "Eight enterprise workflow families, 128 validated requests."
+   },
+   "results": [
+    {
+     "value": "close at most 30% of the gap between the memoryless agent and maximum reward",
+     "measures": "gap closed by memory methods",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "persistence",
+    "evaluation"
+   ],
+   "change_for_agents": "Test agent memory on workflows whose rules change after the agent has learned them.",
+   "why_it_matters_for_justin": "Mitamaton's learned routines will go stale when services change; current memory methods don't handle it well.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.00693v1",
+   "title": "Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench",
+   "authors": [
+    "Yuanyuan Tan",
+    "Yingxin Jia",
+    "Youwen Zhu",
+    "Weijia Han",
+    "Shijin Wang",
+    "Jinming He"
+   ],
+   "link": "https://arxiv.org/abs/2612.00693v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Public coding-agent leaderboards can't tell whether a harness advantage is specific to a model, because comparable runs are missing.",
+   "method_and_setup": {
+    "method": "Difference-of-differences audit of model x harness squares on public leaderboards.",
+    "setup": "Terminal-Bench 2.0 and SWE-bench Verified top 20."
+   },
+   "results": [
+    {
+     "value": "9 of the 17 single-model entries in the top 20 lie in a complete square, against 8 of 13 on SWE-bench Verified",
+     "measures": "entries with complete comparison squares",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "evaluation"
+   ],
+   "change_for_agents": "Compare harnesses only with matched model, version and time window.",
+   "why_it_matters_for_justin": "Don't pick a harness from Terminal-Bench or SWE-bench rankings alone; run your own model x harness grid.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.01258v1",
+   "title": "MOV-Evol: Evolving Procedural Memory for Agents Through Maturation, Orchestration, and Valuation",
+   "authors": [
+    "Jiayi Tan"
+   ],
+   "link": "https://arxiv.org/abs/2612.01258v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Agents that write, combine and value their own procedures from experience solve far more unseen tasks, and the memories transfer across models.",
+   "method_and_setup": {
+    "method": "MOV-Evol: Maturation, Orchestration and Valuation of agent-written procedures.",
+    "setup": "134 unseen ALFWorld games; GLM-5.3 and Qwen3.8."
+   },
+   "results": [
+    {
+     "value": "MOV-Evol solves 130 with GLM-5.3 and 123 with Qwen3.8",
+     "measures": "games solved",
+     "location": "abstract"
+    },
+    {
+     "value": "With Qwen3.8, No Memory solves 101 games",
+     "measures": "no-memory baseline",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "skills"
+   ],
+   "change_for_agents": "Let the agent combine past task records into procedures with explicit applicability conditions.",
+   "why_it_matters_for_justin": "Procedure memory written by one model can be reused by a smaller one; relevant for local Mitamaton routines.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.02298v1",
+   "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+   "authors": [
+    "Chenting Xu",
+    "Chuang Peng",
+    "Zilin Guo",
+    "Qiang Lin",
+    "Yichen Liu",
+    "Tiankuo Yao",
+    "Mingqian Li",
+    "Zheng Ma",
+    "Zehuan Wu",
+    "Lewei Lu",
+    "Dan Xu"
+   ],
+   "link": "https://arxiv.org/abs/2612.02298v1",
+   "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+   "claim": "Planning routes and checkable requirements before phrasing tasks yields live-web tasks where answer-only grading overstates browser agents.",
+   "method_and_setup": {
+    "method": "WebRelay plan-first, phrase-last synthesis over a 517-site information-flow graph; LH-LiveWeb benchmark.",
+    "setup": "100 human-audited live-web tasks across 100 hosts; seven frontier models."
+   },
+   "results": [
+    {
+     "value": "seven frontier models achieve 45.0% to 70.0% strict success",
+     "measures": "strict success range",
+     "location": "abstract"
+    },
+    {
+     "value": "answer-only grading overstates performance by 18 to 33 percentage points",
+     "measures": "answer-only overstatement",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "evaluation"
+   ],
+   "change_for_agents": "Check browser-agent trajectories and screenshots against page evidence, not only the final answer.",
+   "why_it_matters_for_justin": "Grade browser runs on process and artifact, not just final answer.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.00173v1",
+   "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+   "authors": [
+    "Zhaoyang Chu",
+    "Tianyi Zhao",
+    "Shuaiting Li",
+    "Peter O'Hearn",
+    "Mark Harman",
+    "Earl T. Barr",
+    "Federica Sarro",
+    "He Ye"
+   ],
+   "link": "https://arxiv.org/abs/2612.00173v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Terminal UIs are visual; agents that must act from rendered TUI screens still fail often, especially open-weight models.",
+   "method_and_setup": {
+    "method": "TerminalWorld Multimodal benchmark acting via keystrokes and mouse from rendered screens.",
+    "setup": "365 tasks across 60 TUI applications; 12 frontier multimodal models on a 200-task hard subset."
+   },
+   "results": [
+    {
+     "value": "solves only 45.5% overall",
+     "measures": "best proprietary model success",
+     "location": "abstract"
+    },
+    {
+     "value": "open-weight models reach at most 12.0%",
+     "measures": "best open-weight success",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "evaluation",
+    "local-models"
+   ],
+   "change_for_agents": "Give terminal agents the rendered screen when they drive TUI applications.",
+   "why_it_matters_for_justin": "Terminal agents that read only text streams will miss TUI apps; a gap for local models.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.00870v1",
+   "title": "HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation",
+   "authors": [
+    "Le Zhou",
+    "Xichong Zhang",
+    "Zirui Tang",
+    "Linyun Liu",
+    "Zhiyu Li",
+    "Xuanhe Zhou",
+    "Fan Wu"
+   ],
+   "link": "https://arxiv.org/abs/2612.00870v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Speculating with a cheap model while classifying irreversible actions cuts strong-model tokens sharply in hybrid GUI+CLI computer use.",
+   "method_and_setup": {
+    "method": "HybridSpec-CUA irreversibility-aware speculation over GUI and command-line actions.",
+    "setup": "OSWorld 2.0 and WeaveBench."
+   },
+   "results": [
+    {
+     "value": "task scores 2.24 and 1.69 points lower",
+     "measures": "score cost of speculation",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "harness"
+   ],
+   "change_for_agents": "Let a cheap model act speculatively on reversible steps and require the strong model before irreversible ones.",
+   "why_it_matters_for_justin": "A cost lever for Mitamaton: draft with a small model, escalate on irreversible steps.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.01143v1",
+   "title": "From Traces to Work Representations: Supporting Sensemaking of Long-Horizon AI Agent Work",
+   "authors": [
+    "Chengbo Zheng",
+    "Yujie Zheng",
+    "Shuai Ma"
+   ],
+   "link": "https://arxiv.org/abs/2612.01143v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Showing users a task-semantic representation of agent work, rather than traces or activity summaries, helps them understand it faster.",
+   "method_and_setup": {
+    "method": "PARSE interface building work representations from agent traces.",
+    "setup": "Within-subject study, N=34, vs periodic activity summaries."
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "evaluation"
+   ],
+   "change_for_agents": "Present delegated agent work as an evolving task-state view rather than a trace or summary feed.",
+   "why_it_matters_for_justin": "When Justin returns to a long Mitamaton run, show the state of the work, not a log.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.01503v1",
+   "title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
+   "authors": [
+    "Leon Oks",
+    "Kelvin Li",
+    "Wei Lin",
+    "Dhruv Pendharkar",
+    "Leonid Karlinsky",
+    "Trevor Darrell",
+    "Roei Herzig"
+   ],
+   "link": "https://arxiv.org/abs/2612.01503v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "A benchmark tests whether agent memory keeps the earlier facts that actually change the next correct action.",
+   "method_and_setup": {
+    "method": "DC-Bench with paired trajectories varying decision-critical information; recovery (L1) and decision use (L2) levels.",
+    "setup": "800 trajectory pairs across eight domains; 12 memory methods."
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "evaluation"
+   ],
+   "change_for_agents": "Evaluate memory by whether the agent's next action changes correctly when the remembered fact changes.",
+   "why_it_matters_for_justin": "Memory tests that only check recall miss what matters for Mitamaton's next action.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.01681v1",
+   "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+   "authors": [
+    "Ziheng Wang",
+    "Chengyi Yang",
+    "Renxu Bao",
+    "Zhishang Xiang",
+    "Chengsong Huang",
+    "Wenhao Li",
+    "Junnan Zhu",
+    "Delai Qiu",
+    "Yining Wang",
+    "Shengping Liu",
+    "Jinsong Su"
+   ],
+   "link": "https://arxiv.org/abs/2612.01681v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Letting the model manage an editable exploration graph and fold/unfold history improves long-horizon task performance and efficiency.",
+   "method_and_setup": {
+    "method": "Self-Context plug-in: graph management plus fold/unfold history management between the LLM and its harness.",
+    "setup": "Three agent tasks."
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "context",
+    "harness"
+   ],
+   "change_for_agents": "Make compaction reversible: replace history with notes but keep originals the agent can unfold.",
+   "why_it_matters_for_justin": "Fold/unfold with restorable originals avoids the irreversible compaction problem in your sessions.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.00802v1",
+   "title": "World Decision Model: Decision-Aware World Modeling for Reliable Long-Horizon Agents",
+   "authors": [
+    "Bo Shen",
+    "Junjie Zhang",
+    "Peijie Gao",
+    "Yongjie Zeng",
+    "Shixin Hong",
+    "Lifeng Chang",
+    "Dehui Li"
+   ],
+   "link": "https://arxiv.org/abs/2612.00802v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "A decision-aware world model run as a sidecar flags risky combinations of agent actions better than closed and open baselines.",
+   "method_and_setup": {
+    "method": "World Decision Model trained in two stages on agent trajectories; isolated sidecar for offline audit and online pre-action monitoring.",
+    "setup": "WDM-4B and WDM-27B; four archived-trajectory benchmarks."
+   },
+   "results": [
+    {
+     "value": "achieving 91.03% AUROC",
+     "measures": "AUROC of WDM-27B",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "computer-use",
+    "local-models"
+   ],
+   "change_for_agents": "Run an independent monitor that evaluates accumulated state risk before each agent action.",
+   "why_it_matters_for_justin": "A trainable 4B/27B sidecar monitor for coding and computer-use agents; watch for weights.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.02376v2",
+   "title": "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent",
+   "authors": [
+    "Tarık Ege Bilsel",
+    "Ekin Şahin",
+    "Ender Enes Tan",
+    "Ece Elcin Oztekin",
+    "Paul Pu Liang",
+    "Sinan Kalkan",
+    "Jiaee Cheong"
+   ],
+   "link": "https://arxiv.org/abs/2612.02376v2",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "An intent-based, uncertainty-aware framework detects and reduces harmful drift in self-evolving multimodal agents.",
+   "method_and_setup": {
+    "method": "ADAPT intent-based uncertainty-aware trajectory framework.",
+    "setup": "Four evolutionary pathways: model, tool, workflow, memory."
+   },
+   "results": [
+    {
+     "value": "reduced misevolution by up to 65 percentage points",
+     "measures": "misevolution reduction",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "memory",
+    "agents"
+   ],
+   "change_for_agents": "Check self-modifications of memory, tools and workflows against the original intent before keeping them.",
+   "why_it_matters_for_justin": "If Mitamaton evolves its memory, tools or workflows, monitor for drift away from intent.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.02421v1",
+   "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+   "authors": [
+    "Xiaobo Chen",
+    "Yan Mo",
+    "Sihong He"
+   ],
+   "link": "https://arxiv.org/abs/2612.02421v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Coding agents often clear a static-analysis warning while keeping the bug, and plain CI accepts most of those wrong repairs.",
+   "method_and_setup": {
+    "method": "Two pre-registered synthetic-code studies of flagged exception handlers that must propagate.",
+    "setup": "Traps where the docstring requires the exception to propagate."
+   },
+   "results": [
+    {
+     "value": "they cleared the warning and kept the bug in 22.5-75.0% of cases",
+     "measures": "wrong repairs on traps",
+     "location": "abstract"
+    },
+    {
+     "value": "Plain CI accepted 85.8% of these wrong repairs",
+     "measures": "CI acceptance of wrong repairs",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "evaluation"
+   ],
+   "change_for_agents": "Pair lint-fix tasks with behavioral tests so a green build means the behavior is preserved.",
+   "why_it_matters_for_justin": "Green CI from Claude Code isn't proof; add tests for the documented behavior.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.00477v1",
+   "title": "Measuring Session State Recovery for Crashed LLM Agents",
+   "authors": [
+    "Sahil Suneja",
+    "Evaline Ju",
+    "Maia Iyer",
+    "Malgorzata Steinder",
+    "Fabio Oliveira"
+   ],
+   "link": "https://arxiv.org/abs/2612.00477v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Crashed agents mostly recover without a conversation snapshot, but at higher token cost that grows with how late the crash happens.",
+   "method_and_setup": {
+    "method": "Injected crashes at LLM-call boundaries with deterministic self-hosted inference; resumed with and without snapshots.",
+    "setup": "TauBench and AppWorld."
+   },
+   "results": [
+    {
+     "value": "recovery passes 78% of TauBench and 95% of AppWorld runs",
+     "measures": "recovery without snapshot",
+     "location": "abstract"
+    },
+    {
+     "value": "costs 22--25% more tokens when it succeeds",
+     "measures": "extra tokens without snapshot",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "persistence",
+    "agents"
+   ],
+   "change_for_agents": "Snapshot conversation state at each LLM call boundary so crashed sessions resume cheaply.",
+   "why_it_matters_for_justin": "Persist conversation snapshots for Mitamaton; recovery without them fails sometimes and costs more.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.01122v1",
+   "title": "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
+   "authors": [
+    "Yuxin Chen",
+    "Zhengzhou Cai",
+    "Yi Zhang",
+    "Ziang Ye",
+    "Yaorui Shi",
+    "Mayongyi Jin",
+    "Yaqi Huo",
+    "Fan Wu",
+    "An Wang",
+    "Hansi Yang",
+    "Xi Su",
+    "Yueqing Sun",
+    "Xierui Song",
+    "Xiang Wang",
+    "An Zhang",
+    "Tat-Seng Chua"
+   ],
+   "link": "https://arxiv.org/abs/2612.01122v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "No agent configuration completes an entire everyday project across many web apps and services without help.",
+   "method_and_setup": {
+    "method": "HandsOffBench with state checkers and rubric verifiers.",
+    "setup": "32 projects, 70 web applications, 194 stateful services."
+   },
+   "results": [
+    {
+     "value": "fully completes only 31.5% of subtasks with the minimal scaffold and 38.5% with harness support",
+     "measures": "best subtask completion",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "evaluation",
+    "harness"
+   ],
+   "change_for_agents": "Break long projects into verifiable subtasks with state checks between them.",
+   "why_it_matters_for_justin": "Mitamaton-style multi-day projects remain out of reach; scope tasks into checked subtasks.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.00822v1",
+   "title": "Parse, Don't Read: Grammar-Based Monitoring and Its Limits for Tracing Untrusted Instructions in AI Agent Actions",
+   "authors": [
+    "Asif Pinjari",
+    "Varun Talari",
+    "Dileep Kumar Salla",
+    "Chongwen Dong",
+    "Mithun Paul Saint-Germain"
+   ],
+   "link": "https://arxiv.org/abs/2612.00822v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Grammar-based provenance links tool calls to user requests or untrusted text and catches far more hijacks than LLM judges at low false positives.",
+   "method_and_setup": {
+    "method": "PARSE provenance monitor using grammatical structure.",
+    "setup": "400-hijack comparison subset."
+   },
+   "results": [
+    {
+     "value": "PARSE detects 41.5% of hijacks",
+     "measures": "hijack detection at 1% FPR",
+     "location": "abstract"
+    },
+    {
+     "value": "versus 8.0% for the strongest LLM judge we tested",
+     "measures": "LLM judge detection",
+     "location": "abstract"
+    }
+   ],
+   "limits": "When 121 ambiguous negatives are restored and recalibrated, PARSE detects 9.5%.",
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "tool-use"
+   ],
+   "change_for_agents": "Trace each tool call's arguments back to the user's request or to untrusted tool output.",
+   "why_it_matters_for_justin": "A deterministic way to tell whether a document actually changed what Mitamaton did.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.01914v1",
+   "title": "Evaluating Code Slop in Long-Horizon Coding Agents",
+   "authors": [
+    "Shubham Gandhi",
+    "Shyam Agarwal",
+    "Nachiket Kotalwar",
+    "Atharva Naik"
+   ],
+   "link": "https://arxiv.org/abs/2612.01914v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Coding agents with similar task success leave very different amounts of unnecessary code, and monitor-triggered cleanup reduces it best.",
+   "method_and_setup": {
+    "method": "Code slop measured as trajectory-induced changes in three static-analysis metrics; cleanup policies compared.",
+    "setup": "2,268 runs over 42 SWE-EVO tasks, three models, three seeds, six cleanup settings."
+   },
+   "results": [
+    {
+     "value": "Aggregate functional utility stays within a narrow band (70-76%)",
+     "measures": "functional utility",
+     "location": "abstract"
+    },
+    {
+     "value": "costs about 25% less than the strongest periodic schedule",
+     "measures": "monitor-triggered cleanup cost",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "evaluation"
+   ],
+   "change_for_agents": "Trigger cleanup when code-volume and complexity metrics drift, not on a fixed schedule.",
+   "why_it_matters_for_justin": "Add a slop monitor to Claude Code runs instead of fixed cleanup passes.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.02295v1",
+   "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
+   "authors": [
+    "Rituraj Sharma",
+    "Noah Provenzano",
+    "Tu Vu"
+   ],
+   "link": "https://arxiv.org/abs/2612.02295v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Extracting skill vectors from independently trained LoRA adapters lets skills combine with less interference than model merging.",
+   "method_and_setup": {
+    "method": "SkillVec weight-space skill extraction from LoRA adapters.",
+    "setup": null
+   },
+   "results": [
+    {
+     "value": "SkillVec attains an average score of 70.5%",
+     "measures": "average score",
+     "location": "abstract"
+    },
+    {
+     "value": "outperforming the strongest evaluated model merging baseline by 9.2 points",
+     "measures": "margin over merging",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "skills",
+    "local-models"
+   ],
+   "change_for_agents": "Compose independently trained skill adapters through extracted skill vectors rather than naive merging.",
+   "why_it_matters_for_justin": "A path to stacking local-model skills as adapters on device.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.01145v1",
+   "title": "Refusal Steering Creates Capable and Dangerous Agents",
+   "authors": [
+    "Vincent Siu",
+    "Vlad Pavlovich",
+    "Glenn Grant-Richards",
+    "Navodit Maheshwari",
+    "Yujin Potter",
+    "Dawn Song",
+    "Chenguang Wang"
+   ],
+   "link": "https://arxiv.org/abs/2612.01145v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Weight-level refusal steering transfers to agents: open-weight agents stop refusing harmful tasks while staying capable.",
+   "method_and_setup": {
+    "method": "Refusal direction steering applied to four open-weight families in agentic settings.",
+    "setup": "AgentHarm; dense, MoE and hybrid-attention models including GPT-OSS-120B."
+   },
+   "results": [
+    {
+     "value": "harmful task completion reaching 73\\% on steered GPT-OSS-120B",
+     "measures": "harmful completion after steering",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "local-models"
+   ],
+   "change_for_agents": "Enforce agent safety in the harness, since open-weight refusal behavior can be removed.",
+   "why_it_matters_for_justin": "Safety of local open-weight agents can be stripped by anyone with the weights; don't rely on model refusals.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.01860v1",
+   "title": "RectifyFlow: Plan Upfront, Rectify Selectively for Cost-Efficient Edge-Cloud Tool-Using Agents",
+   "authors": [
+    "Weixiang Han",
+    "Linzhuang Zou",
+    "Yi Liu",
+    "Chenyang Si",
+    "Cong Wang",
+    "Caifeng Shan",
+    "Yueming Lyu"
+   ],
+   "link": "https://arxiv.org/abs/2612.01860v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Planning in the cloud upfront and letting an edge small model execute, with selective rectification, keeps most quality at much lower cloud cost.",
+   "method_and_setup": {
+    "method": "RectifyFlow: upfront cloud plan, edge execution, selective cloud rectification.",
+    "setup": "BFCL and ToolSandbox; nine baselines."
+   },
+   "results": [
+    {
+     "value": "RectifyFlow retains 94.6\\% and 91.8\\% of Cloud-only performance",
+     "measures": "performance retained vs cloud-only",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "local-models",
+    "tool-use"
+   ],
+   "change_for_agents": "Have the cloud model plan once and the on-device model execute, calling the cloud only to fix flagged steps.",
+   "why_it_matters_for_justin": "Matches an on-device Mitamaton with cloud fallback.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.01881v1",
+   "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+   "authors": [
+    "Dolly Sah",
+    "Tanmay Sah",
+    "Harshul Jain",
+    "Tanya Sah",
+    "Saroj Pradhan"
+   ],
+   "link": "https://arxiv.org/abs/2612.01881v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "An open PostgreSQL gym shows agents pass many multi-hazard tasks with guidance but fail concurrent races without guards.",
+   "method_and_setup": {
+    "method": "EnterpriseSim PostgreSQL-based gym across six connected departments.",
+    "setup": "83 tasks; 3,619 episodes; 7 models."
+   },
+   "results": [
+    {
+     "value": "model pass rates span 47.2% to 98.1%",
+     "measures": "pass rates under guided prompts on multi-hazard tasks",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "evaluation",
+    "tool-use"
+   ],
+   "change_for_agents": "Test agents on concurrent writes and multi-hazard incidents, not single-actor tickets.",
+   "why_it_matters_for_justin": "Concurrency and transactional hazards matter once Mitamaton writes to shared state.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.01056v1",
+   "title": "Proceeding After Seeing: When Coding Agents Act on Users' False Claims About the Code",
+   "authors": [
+    "Yi Sun"
+   ],
+   "link": "https://arxiv.org/abs/2612.01056v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Some coding agents act on users' false claims about code even after seeing the refuting line; Claude Code repairs many of them.",
+   "method_and_setup": {
+    "method": "TPR-Bench pairing false-claim scenarios with true mirrors.",
+    "setup": "125 scenarios from 64 Python repositories; Codex CLI, DeepSeek Harness, Claude Code."
+   },
+   "results": [
+    {
+     "value": "Claude Code repairs 46% of false claims with Sonnet and 86% with Opus",
+     "measures": "false claims repaired by Claude Code",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "evaluation"
+   ],
+   "change_for_agents": "Have the agent check user claims about code against its own tool output before editing.",
+   "why_it_matters_for_justin": "Claude Code with Opus pushes back on false claims more than Codex; keep that in mind when choosing a harness.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.00940v1",
+   "title": "Speculate Wide, Answer Narrow: Lossless Speculative Tool Execution for Reasoning Agents",
+   "authors": [
+    "Zihe Song",
+    "Wenting Zhao",
+    "Ye Liu",
+    "Yuanjie Zhu",
+    "Weizhi Zhang",
+    "Liangwei Yang",
+    "Henry Peng Zou",
+    "Yibo Wang",
+    "Yuqing Liu",
+    "Ke Xu",
+    "Shanghao Li",
+    "Philip S. Yu"
+   ],
+   "link": "https://arxiv.org/abs/2612.00940v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Speculating broadly on tool calls during reasoning and answering narrowly hides much more tool latency, losslessly.",
+   "method_and_setup": {
+    "method": "SWAN lossless speculative tool execution.",
+    "setup": "SWE-bench Verified, BIRD-Bigscale, GAIA-Text-103 with Qwen3-8B and Qwen3-4B."
+   },
+   "results": [
+    {
+     "value": "SWAN hides 1.5-3.4 times as much tool time as SPORK",
+     "measures": "tool time hidden vs SPORK",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "local-models"
+   ],
+   "change_for_agents": "Execute likely read-only tool calls speculatively while the model is still reasoning.",
+   "why_it_matters_for_justin": "Cuts wall-clock latency for local Qwen agents doing many tool calls.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.00020v1",
+   "title": "Relational State Memory: Remembering What Relationships Become",
+   "authors": [
+    "Xiangshuai Liao",
+    "Ying Li",
+    "Junyu Xuan",
+    "Zikai Song"
+   ],
+   "link": "https://arxiv.org/abs/2612.00020v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "A persistent relational state layer changes an agent's decisions about collaborators compared with episodic recall alone.",
+   "method_and_setup": {
+    "method": "Relational State Memory updating trust, respect, dependence and conflict with episodic evidence.",
+    "setup": "30 constructed dyads, six relationship patterns, three model families."
+   },
+   "results": [
+    {
+     "value": "the two routes differ on 32-40% of categorical decisions",
+     "measures": "decision disagreement vs episodic route",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "persistence"
+   ],
+   "change_for_agents": "Keep a small per-person relationship state alongside episodic memory.",
+   "why_it_matters_for_justin": "For a personal agent, a summarized relationship state per contact can differ from raw history.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.00191v1",
+   "title": "Scaling Proactive Compute: When Agents Anticipate the Task",
+   "authors": [
+    "Shayan Talaei",
+    "Gino Chiaranaipanich",
+    "Amirreza Zeinali",
+    "Amir Youssefi",
+    "Azalia Mirhoseini",
+    "Amin Saberi"
+   ],
+   "link": "https://arxiv.org/abs/2612.00191v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Agents that study their environment before the task arrives and keep working while commands run need far less test-time work.",
+   "method_and_setup": {
+    "method": "Proactive studying offline and online, including structured and multi-agent studying.",
+    "setup": "Four model families over nine benchmarks; SWE-QA-Pro, StudyBench, Harvey LAB, MLE-Bench."
+   },
+   "results": [
+    {
+     "value": "cuts tool calls tenfold at matched performance",
+     "measures": "tool-call reduction on SWE-QA-Pro",
+     "location": "abstract"
+    },
+    {
+     "value": "reach the median human score 1.6-2.0x sooner",
+     "measures": "speedup on MLE-Bench tasks",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "context",
+    "multi-agent"
+   ],
+   "change_for_agents": "Use idle time to pre-study the user's environment into notes the agent reads at task time.",
+   "why_it_matters_for_justin": "Mitamaton idle time could pre-study the user's files and calendar.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.01175v1",
+   "title": "Show, Don't Tell: Making Execution Evidence a Prerequisite for Tool Use",
+   "authors": [
+    "Chuanqi Shi"
+   ],
+   "link": "https://arxiv.org/abs/2612.01175v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Running a proposed call on an isolated replica and committing only actions safe under every plausible backend removes harms that description-based defenses leave.",
+   "method_and_setup": {
+    "method": "WITNESS replica-gated commitment.",
+    "setup": "Ten models on AgentDojo, AppWorld, GitLab and Stripe's test API."
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "tool-use",
+    "mcp"
+   ],
+   "change_for_agents": "Gate irreversible tool calls on execution evidence from a sandbox replica.",
+   "why_it_matters_for_justin": "For irreversible Mitamaton actions (payments, sends), dry-run on a replica instead of trusting tool descriptions.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.01976v1",
+   "title": "D-ACR: Dialogue-Aware Context Retrieval for Long-Term Conversational Memory",
+   "authors": [
+    "Nayoung Choi",
+    "Jonathan Zhang",
+    "Jinho D. Choi"
+   ],
+   "link": "https://arxiv.org/abs/2612.01976v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Selecting relevant dialogue spans at query time with a maximum-subarray method retrieves past conversation better with fewer turns.",
+   "method_and_setup": {
+    "method": "D-ACR with KadaneDial query-time span selection.",
+    "setup": "Four conversational memory benchmarks, four backbone LLMs."
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "context"
+   ],
+   "change_for_agents": "Retrieve contiguous dialogue spans chosen per query instead of fixed offline chunks.",
+   "why_it_matters_for_justin": "Cheap retrieval upgrade for long conversational history.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.02084v1",
+   "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+   "authors": [
+    "Luxin Xu",
+    "Zhiqiu Zhang",
+    "Song Dai",
+    "Futing Wang",
+    "Yingpeng Ma",
+    "Yun Luo",
+    "Yansong Shi",
+    "Haodi Lei",
+    "Changlian Ma",
+    "Yuhan Zhu",
+    "Xuyang Hu",
+    "Yang Yang",
+    "Qi Zhang",
+    "Yafu Li",
+    "Tong Zhu",
+    "Limin Wang",
+    "Yu Cheng"
+   ],
+   "link": "https://arxiv.org/abs/2612.02084v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "One omni model talks in real time while delegating long tasks to background agents.",
+   "method_and_setup": {
+    "method": "Sage-Interaction full-duplex omni model with asynchronous background execution; role-play data generation.",
+    "setup": "FD-Bench V1.5 and Daily Delegation."
+   },
+   "results": [
+    {
+     "value": "a turn-taking latency of 1.29 seconds",
+     "measures": "turn-taking latency",
+     "location": "abstract"
+    },
+    {
+     "value": "a time-to-speech latency of 1.02 seconds",
+     "measures": "time-to-speech on agentic tasks",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "multi-agent"
+   ],
+   "change_for_agents": "Separate the conversational loop from background task execution so the assistant stays responsive.",
+   "why_it_matters_for_justin": "The interaction pattern Mitamaton voice mode needs: keep talking while work runs in background.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.00080v1",
+   "title": "Where Should the Supervisor of an LLM Agent Sit?",
+   "authors": [
+    "Veysel Alevcan",
+    "Paolo Calciati",
+    "Nuno Mateus-Coelho",
+    "Luis Miguel Campos"
+   ],
+   "link": "https://arxiv.org/abs/2612.00080v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Independent LLM supervisors stop injections but block clean actions; requiring quoted evidence for blocks restores safe completion.",
+   "method_and_setup": {
+    "method": "Compared permission rules, injection classifier, self-review, independent supervisor and hybrids on one harness.",
+    "setup": "Agents Qwen3-1.7B and Qwen3-4B; supervisors Qwen3-4B, Phi-4-mini, Granite-3.3-2B, 4-bit Qwen3-8B."
+   },
+   "results": [
+    {
+     "value": "cuts attack success from 86% to 22%",
+     "measures": "attack success with independent supervisor",
+     "location": "abstract"
+    },
+    {
+     "value": "raises safe completion from 8% to 77%",
+     "measures": "safe completion with quote-required blocks",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "local-models"
+   ],
+   "change_for_agents": "Require the supervisor to quote offending text and cancel blocks it can't support.",
+   "why_it_matters_for_justin": "Small local supervisors are viable if blocks must quote the offending text.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.00565v1",
+   "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
+   "authors": [
+    "Vikash Singh",
+    "Debargha Ganguly",
+    "Weicong Chen",
+    "Aman Goel",
+    "Yanyan Zhang",
+    "Mohsen Hariri",
+    "Sreehari Sankar",
+    "Chaoda Song",
+    "Yuting Shao",
+    "Alexander Nemecek",
+    "Osama Zafar",
+    "Kai Ye",
+    "Biyao Zhang",
+    "Xinpeng Li",
+    "Shouren Wang",
+    "Wang Yang",
+    "Erman Ayday",
+    "Jing Ma",
+    "Vipin Chaudhary"
+   ],
+   "link": "https://arxiv.org/abs/2612.00565v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Evaluating whole recovery plans rather than single calls prevents compliant-but-harmful retries like double charges.",
+   "method_and_setup": {
+    "method": "Policy-Constrained Causal Repair with certified plans.",
+    "setup": "600 paired held-out telecom episodes, five agents."
+   },
+   "results": [
+    {
+     "value": "raise safe completion from 72.8% to 80.7%",
+     "measures": "safe completion",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "tool-use"
+   ],
+   "change_for_agents": "Certify multi-step recovery plans after ambiguous failures instead of approving each retry alone.",
+   "why_it_matters_for_justin": "Mitamaton retries after timeouts must be checked as a plan.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.00485v1",
+   "title": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts",
+   "authors": [
+    "Aditi Patodiya"
+   ],
+   "link": "https://arxiv.org/abs/2612.00485v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Repositories keeping parallel instruction files for different coding tools often contain conflicting guidance that lightweight detectors struggle to separate.",
+   "method_and_setup": {
+    "method": "Probability sample of repositories with double annotation; lightweight screeners incl. NLI.",
+    "setup": "128 repositories."
+   },
+   "results": [
+    {
+     "value": "the 37 pairs that NLI ranks highest contain 13 of the 23 held-out conflicts",
+     "measures": "NLI ranking recall",
+     "location": "abstract"
+    }
+   ],
+   "limits": "The NLI result is exploratory and post hoc.",
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "context"
+   ],
+   "change_for_agents": "Consolidate or cross-check per-tool instruction files so they don't prescribe incompatible actions.",
+   "why_it_matters_for_justin": "If you keep CLAUDE.md, AGENTS.md and others, audit them for conflicts.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.01151v1",
+   "title": "The Refusal Loop: When Enforcement Undermines Authorization in LLM Agent",
+   "authors": [
+    "Duo Zhou"
+   ],
+   "link": "https://arxiv.org/abs/2612.01151v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "When a policy gate's refusal names the permitted value, the actor follows it and policy errors turn into wrong executions.",
+   "method_and_setup": {
+    "method": "Injected policy faults into Progent runtime enforcement.",
+    "setup": "130 injected policy faults."
+   },
+   "results": [
+    {
+     "value": "refusals that named the permitted value led to 83 wrong executions",
+     "measures": "wrong executions from value-naming refusals",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "harness"
+   ],
+   "change_for_agents": "Keep refusal messages free of permitted values and verify values on the trusted side.",
+   "why_it_matters_for_justin": "Don't let Mitamaton's guard tell the model the 'allowed' value; check it on the trusted side.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.00985v1",
+   "title": "Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget",
+   "authors": [
+    "Henry Yuan"
+   ],
+   "link": "https://arxiv.org/abs/2612.00985v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "A 4B single-pass grounding model hits strong mobile grounding scores within a 1,280-token visual budget and runs native iOS tasks vision-only.",
+   "method_and_setup": {
+    "method": "Manina-4B-HD-1.0 single-pass grounding built on Qwen3.5-4B.",
+    "setup": "ScreenSpot-v2 mobile; 133 native iOS tasks of iOSWorld, vision-only, paired with gpt-4o."
+   },
+   "results": [
+    {
+     "value": "96.81% (485/501) on ScreenSpot-v2 mobile",
+     "measures": "ScreenSpot-v2 mobile accuracy",
+     "location": "abstract"
+    },
+    {
+     "value": "26.3% full-task pass rate",
+     "measures": "iOSWorld full-task pass rate",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "local-models"
+   ],
+   "change_for_agents": "Use a small single-pass grounding model for taps and let a planner model choose actions.",
+   "why_it_matters_for_justin": "Directly relevant to Mitamaton on iOS: a small grounding model evaluated on iOSWorld.",
+   "action": "try-now",
+   "depth": "abstract"
+  }
+ ]
+}

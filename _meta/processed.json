@@ -1,5 +1,221 @@
 [
   {
+    "id": "arxiv:2612.02442",
+    "url": "https://arxiv.org/abs/2612.02442",
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.02283",
+    "url": "https://arxiv.org/abs/2612.02283",
+    "title": "Anchor: Amortized KV-Cache Compaction for Procedural Skills",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.00909",
+    "url": "https://arxiv.org/abs/2612.00909",
+    "title": "Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.01715",
+    "url": "https://arxiv.org/abs/2612.01715",
+    "title": "From Availability to Utility: Auditing Skill Uptake and Conversion in LLM Agents",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.00604",
+    "url": "https://arxiv.org/abs/2612.00604",
+    "title": "Benchmarking Continual Learning in Orchestration Agents",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.00693",
+    "url": "https://arxiv.org/abs/2612.00693",
+    "title": "Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.01258",
+    "url": "https://arxiv.org/abs/2612.01258",
+    "title": "MOV-Evol: Evolving Procedural Memory for Agents Through Maturation, Orchestration, and Valuation",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.02298",
+    "url": "https://arxiv.org/abs/2612.02298",
+    "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.00173",
+    "url": "https://arxiv.org/abs/2612.00173",
+    "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.00870",
+    "url": "https://arxiv.org/abs/2612.00870",
+    "title": "HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.01143",
+    "url": "https://arxiv.org/abs/2612.01143",
+    "title": "From Traces to Work Representations: Supporting Sensemaking of Long-Horizon AI Agent Work",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.01503",
+    "url": "https://arxiv.org/abs/2612.01503",
+    "title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.01681",
+    "url": "https://arxiv.org/abs/2612.01681",
+    "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.00802",
+    "url": "https://arxiv.org/abs/2612.00802",
+    "title": "World Decision Model: Decision-Aware World Modeling for Reliable Long-Horizon Agents",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.02376",
+    "url": "https://arxiv.org/abs/2612.02376",
+    "title": "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.02421",
+    "url": "https://arxiv.org/abs/2612.02421",
+    "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.00477",
+    "url": "https://arxiv.org/abs/2612.00477",
+    "title": "Measuring Session State Recovery for Crashed LLM Agents",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.01122",
+    "url": "https://arxiv.org/abs/2612.01122",
+    "title": "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.00822",
+    "url": "https://arxiv.org/abs/2612.00822",
+    "title": "Parse, Don't Read: Grammar-Based Monitoring and Its Limits for Tracing Untrusted Instructions in AI Agent Actions",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.01914",
+    "url": "https://arxiv.org/abs/2612.01914",
+    "title": "Evaluating Code Slop in Long-Horizon Coding Agents",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.02295",
+    "url": "https://arxiv.org/abs/2612.02295",
+    "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.01145",
+    "url": "https://arxiv.org/abs/2612.01145",
+    "title": "Refusal Steering Creates Capable and Dangerous Agents",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.01860",
+    "url": "https://arxiv.org/abs/2612.01860",
+    "title": "RectifyFlow: Plan Upfront, Rectify Selectively for Cost-Efficient Edge-Cloud Tool-Using Agents",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.01881",
+    "url": "https://arxiv.org/abs/2612.01881",
+    "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.01056",
+    "url": "https://arxiv.org/abs/2612.01056",
+    "title": "Proceeding After Seeing: When Coding Agents Act on Users' False Claims About the Code",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.00940",
+    "url": "https://arxiv.org/abs/2612.00940",
+    "title": "Speculate Wide, Answer Narrow: Lossless Speculative Tool Execution for Reasoning Agents",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.00020",
+    "url": "https://arxiv.org/abs/2612.00020",
+    "title": "Relational State Memory: Remembering What Relationships Become",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.00191",
+    "url": "https://arxiv.org/abs/2612.00191",
+    "title": "Scaling Proactive Compute: When Agents Anticipate the Task",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.01175",
+    "url": "https://arxiv.org/abs/2612.01175",
+    "title": "Show, Don't Tell: Making Execution Evidence a Prerequisite for Tool Use",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.01976",
+    "url": "https://arxiv.org/abs/2612.01976",
+    "title": "D-ACR: Dialogue-Aware Context Retrieval for Long-Term Conversational Memory",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.02084",
+    "url": "https://arxiv.org/abs/2612.02084",
+    "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.00080",
+    "url": "https://arxiv.org/abs/2612.00080",
+    "title": "Where Should the Supervisor of an LLM Agent Sit?",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.00565",
+    "url": "https://arxiv.org/abs/2612.00565",
+    "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.00485",
+    "url": "https://arxiv.org/abs/2612.00485",
+    "title": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.01151",
+    "url": "https://arxiv.org/abs/2612.01151",
+    "title": "The Refusal Loop: When Enforcement Undermines Authorization in LLM Agent",
+    "date_covered": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2612.00985",
+    "url": "https://arxiv.org/abs/2612.00985",
+    "title": "Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget",
+    "date_covered": "2026-12-02"
+  },
+  {
     "id": "arxiv:2611.38132",
     "url": "https://arxiv.org/abs/2611.38132",
     "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
