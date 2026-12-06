@@ -1,5 +1,149 @@
 [
   {
+    "id": "arxiv:2612.02758",
+    "url": "https://arxiv.org/abs/2612.02758",
+    "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.02762",
+    "url": "https://arxiv.org/abs/2612.02762",
+    "title": "SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.03557",
+    "url": "https://arxiv.org/abs/2612.03557",
+    "title": "Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.02927",
+    "url": "https://arxiv.org/abs/2612.02927",
+    "title": "CUAnything: Turning Programmatic Workflows into Computer-Use Environments",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.04357",
+    "url": "https://arxiv.org/abs/2612.04357",
+    "title": "Grounded Policy Learning for Computer Use Agents",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.04114",
+    "url": "https://arxiv.org/abs/2612.04114",
+    "title": "Peer Notes Lead Open-Weight Agents to Break a Rule in Their Own Prompt",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.04095",
+    "url": "https://arxiv.org/abs/2612.04095",
+    "title": "AgenticRei:A Holistic Security Framework for Agentic AI Systems",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.02484",
+    "url": "https://arxiv.org/abs/2612.02484",
+    "title": "Search-Based Context Engineering for AI Agents: Optimizing Token Usage and Task Performance",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.03586",
+    "url": "https://arxiv.org/abs/2612.03586",
+    "title": "Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.04217",
+    "url": "https://arxiv.org/abs/2612.04217",
+    "title": "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.03740",
+    "url": "https://arxiv.org/abs/2612.03740",
+    "title": "DUNE: Keeping Derived Memories Consistent with Changing Facts",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.02795",
+    "url": "https://arxiv.org/abs/2612.02795",
+    "title": "ReAgent: Closed-Loop Self-Healing for Open-Weight Tool-Calling Agents, from Structural Hallucinations to Decision Errors",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.03366",
+    "url": "https://arxiv.org/abs/2612.03366",
+    "title": "RACE: Rule-evolving Agentic Context Engineering",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.03541",
+    "url": "https://arxiv.org/abs/2612.03541",
+    "title": "Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.03493",
+    "url": "https://arxiv.org/abs/2612.03493",
+    "title": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.04309",
+    "url": "https://arxiv.org/abs/2612.04309",
+    "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.03203",
+    "url": "https://arxiv.org/abs/2612.03203",
+    "title": "On Tool Use and Selection Under Ambiguity",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.04274",
+    "url": "https://arxiv.org/abs/2612.04274",
+    "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.03355",
+    "url": "https://arxiv.org/abs/2612.03355",
+    "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.04118",
+    "url": "https://arxiv.org/abs/2612.04118",
+    "title": "Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.02506",
+    "url": "https://arxiv.org/abs/2612.02506",
+    "title": "MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.02507",
+    "url": "https://arxiv.org/abs/2612.02507",
+    "title": "The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.02487",
+    "url": "https://arxiv.org/abs/2612.02487",
+    "title": "Write, Return, Reserve: KV Memory for Multi-User CPU LLM Servers under a Memory Budget",
+    "date_covered": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.03298",
+    "url": "https://arxiv.org/abs/2612.03298",
+    "title": "ReMAS: Cross-Scenario Reusable Workflow Design for Multi-Agent Systems",
+    "date_covered": "2026-12-03"
+  },
+  {
     "id": "arxiv:2612.02442",
     "url": "https://arxiv.org/abs/2612.02442",
     "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",

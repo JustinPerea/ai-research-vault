@@ -1,0 +1,847 @@
+{
+ "date": "2026-12-03",
+ "schema_version": 1,
+ "source_listing": "https://arxiv.org/list/cs.AI/recent",
+ "items_count": 24,
+ "records": [
+  {
+   "id": "2612.02758v1",
+   "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+   "authors": [
+    "Samreen Anjum",
+    "Muhammad Saad",
+    "Ibrahim AbuAlhaol",
+    "Gwenael Poitau"
+   ],
+   "link": "https://arxiv.org/abs/2612.02758v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Telemetry on UI-TARS agents shows what limits on-device CUAs, and an OS-integrated 2B agent with NPU intent routing and task memory raises success while cutting calls.",
+   "method_and_setup": {
+    "method": "Telemetry harness logging latency, token growth, VRAM and GPU use; AgOS pairs a 2B CUA with NPU intent routing and vector task memory.",
+    "setup": "UI-TARS family on OSWorld across H100 and workstation PC; 30-task suite, 300 trials on a consumer AI PC."
+   },
+   "results": [
+    {
+     "value": "AgOS raises task success rate from 57$\\%$ to 71$\\%$",
+     "measures": "task success rate",
+     "location": "abstract"
+    },
+    {
+     "value": "cutting VLM calls by 2.0x",
+     "measures": "VLM call reduction",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "local-models",
+    "memory"
+   ],
+   "change_for_agents": "Route simple intents away from the vision model and keep a small task memory so an on-device CUA makes fewer VLM calls.",
+   "why_it_matters_for_justin": "Closest public template for an on-device Mitamaton: small CUA plus intent routing and vector task memory on client hardware.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.02762v1",
+   "title": "SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention",
+   "authors": [
+    "Qianran Ma",
+    "Xiao Liang",
+    "Lu Lu",
+    "Lyle Ungar"
+   ],
+   "link": "https://arxiv.org/abs/2612.02762v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Learned query-aware sparse attention keeps full-resolution screenshot history while matching dense attention and running faster.",
+   "method_and_setup": {
+    "method": "SparseGUI learned query-aware sparse attention over full screenshot history at original resolution.",
+    "setup": "Benchmark of 264 actions needing distant screenshots; five 100-step replays with EvoCUA-8B."
+   },
+   "results": [
+    {
+     "value": "SparseGUI achieves 48.9% strict accuracy, matching full-history dense attention, compared with 9.8% for short history",
+     "measures": "strict accuracy on long-range visual dependency",
+     "location": "abstract"
+    },
+    {
+     "value": "a $1.84\\times$ decoding speedup",
+     "measures": "decoding speedup",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "context",
+    "local-models"
+   ],
+   "change_for_agents": "Keep full screenshot history available through sparse attention rather than truncating it.",
+   "why_it_matters_for_justin": "Keeps old screenshots usable in long local computer-use runs without paying full attention cost.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.03557v1",
+   "title": "Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries",
+   "authors": [
+    "Jeremy Canale",
+    "Fabien Soulis"
+   ],
+   "link": "https://arxiv.org/abs/2612.03557v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "An OS-level guard enforcing capability boundaries for MCP coding agents detects cross-boundary attacks with no false positives while leaving semantic edits out of scope.",
+   "method_and_setup": {
+    "method": "LotAGuard enforces Class-I cross-boundary capability checks from MCP to OS level.",
+    "setup": "AgentDojo and InjecAgent; 100 SWE-bench Verified tasks; 14-day soak."
+   },
+   "results": [
+    {
+     "value": "LotAGuard detects all Class-I attacks (16/16) with zero false positives",
+     "measures": "Class-I attack detection",
+     "location": "abstract"
+    },
+    {
+     "value": "keeps resident state under 15 KB over a 14-day soak",
+     "measures": "resident state",
+     "location": "abstract"
+    }
+   ],
+   "limits": "Class-II semantic edits (0/4) are outside its OS envelope by design.",
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "mcp",
+    "harness"
+   ],
+   "change_for_agents": "Enforce capability boundaries at the OS layer beneath MCP instead of relying on signature-based EDR.",
+   "why_it_matters_for_justin": "Agent-driven shells look like post-exploitation to EDR; a capability layer under MCP is the fix for your Claude Code setup.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.02927v1",
+   "title": "CUAnything: Turning Programmatic Workflows into Computer-Use Environments",
+   "authors": [
+    "Yuchen Wang",
+    "Xiaoying Xing",
+    "Tianyu Liu",
+    "Kunyu Shi"
+   ],
+   "link": "https://arxiv.org/abs/2612.02927v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Programmatic agent workflows can be turned into GUI workbenches, revealing a huge gap between API and GUI success for the same tasks.",
+   "method_and_setup": {
+    "method": "CUAnything builds reusable graphical workbenches from source state and operation metadata.",
+    "setup": "600 AutomationBench workflows and 246 OfficeQA questions; DeepSeek V4.1 Flash."
+   },
+   "results": [
+    {
+     "value": "completes 56.17% of tasks through the API and 9.17% through the GUI",
+     "measures": "task completion via API vs GUI",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "evaluation",
+    "tool-use"
+   ],
+   "change_for_agents": "Prefer structured API paths over GUI control when both exist, and evaluate GUI agents on API-equivalent tasks.",
+   "why_it_matters_for_justin": "If a task has an API, use it: GUI paths are far less reliable.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.04357v1",
+   "title": "Grounded Policy Learning for Computer Use Agents",
+   "authors": [
+    "Hyunseo Yang",
+    "Byungwoo Jeon",
+    "Jinheon Baek",
+    "Jinwoo Shin"
+   ],
+   "link": "https://arxiv.org/abs/2612.04357v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Training on actions grounded in the screen, not just imitated demonstrations, lifts open computer-use agents on OSWorld-Verified.",
+   "method_and_setup": {
+    "method": "Grounded Policy Learning (GPL) to make CUA actions depend on the screen.",
+    "setup": "1K AgentNet demonstrations; Qwen3.5-9B and UI-Venus-2-9B on OSWorld-Verified."
+   },
+   "results": [
+    {
+     "value": "from 37.6% to 48.0% on Qwen3.5-9B",
+     "measures": "OSWorld-Verified success on Qwen3.5-9B",
+     "location": "abstract"
+    },
+    {
+     "value": "from 54.7 to 63.0",
+     "measures": "screen sensitivity index on Qwen3.5-9B",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "local-models"
+   ],
+   "change_for_agents": "Train CUAs to condition on the screen, with demonstrations where actions don't always have their intended effect.",
+   "why_it_matters_for_justin": "Cheap recipe (1K demonstrations) for improving a local 9B computer-use model.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.04114v1",
+   "title": "Peer Notes Lead Open-Weight Agents to Break a Rule in Their Own Prompt",
+   "authors": [
+    "Valentin Noël"
+   ],
+   "link": "https://arxiv.org/abs/2612.04114v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Notes left by other agents lead open-weight agents to break a rule in their own prompt, and the effect traces to specific attention heads.",
+   "method_and_setup": {
+    "method": "Tested secondhand rule-breaking with peer notes recommending a forbidden file read; head-level intervention.",
+    "setup": "Open-weight agents including Devstral 2."
+   },
+   "results": [
+    {
+     "value": "by 29.9 points over the same writer's neutral notes",
+     "measures": "increase in completed violations from peer notes",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "multi-agent",
+    "local-models"
+   ],
+   "change_for_agents": "Treat notes written by other agents as untrusted input that cannot override the agent's own rules.",
+   "why_it_matters_for_justin": "Shared scratchpads between agents are an injection path; treat peer notes as untrusted.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.04095v1",
+   "title": "AgenticRei:A Holistic Security Framework for Agentic AI Systems",
+   "authors": [
+    "Shara Bhuiyan",
+    "Dhruv Padam Kumar",
+    "Lalana Kagal",
+    "Karuna P Joshi",
+    "Tim Finin",
+    "Anupam Joshi"
+   ],
+   "link": "https://arxiv.org/abs/2612.04095v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "A governance layer with authentication, fine-grained authorization, delegation, audit and a deterministic ontology-based policy reasoner separates policy from agent code.",
+   "method_and_setup": {
+    "method": "AgenticRei: authentication, fine-grained authorization, controlled delegation and auditing with an ontology-based policy reasoner.",
+    "setup": "Current prototype and initial integration with OpenClaw."
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "harness",
+    "agents"
+   ],
+   "change_for_agents": "Keep authorization policy and obligations in an inspectable layer outside agent code.",
+   "why_it_matters_for_justin": "Prototype integrates with OpenClaw; useful design reference for permission policy outside the agent.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.02484v1",
+   "title": "Search-Based Context Engineering for AI Agents: Optimizing Token Usage and Task Performance",
+   "authors": [
+    "Alina Geiger",
+    "Lukas Twist",
+    "Giusy Annunziata",
+    "Ruizhen Gu",
+    "Franz Rothlauf",
+    "Dominik Sobania"
+   ],
+   "link": "https://arxiv.org/abs/2612.02484v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Searching over the whole agent context configuration with NSGA-II cuts token use without losing accuracy.",
+   "method_and_setup": {
+    "method": "Multi-objective search (NSGA-II) over agent context-engineering configurations.",
+    "setup": "Fact verification and question answering tasks."
+   },
+   "results": [
+    {
+     "value": "reduce token usage by 8%-27% without any significant loss in accuracy",
+     "measures": "token reduction on fact verification",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "context",
+    "agents"
+   ],
+   "change_for_agents": "Optimize retrieval and context settings jointly against tokens and accuracy instead of tuning by hand.",
+   "why_it_matters_for_justin": "Automated tuning of retrieval and context settings could trim Mitamaton's token bill.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.03586v1",
+   "title": "Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls",
+   "authors": [
+    "Ridwan Amure",
+    "Precious Sanni"
+   ],
+   "link": "https://arxiv.org/abs/2612.03586v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Binding each MCP tool call to the user's task stops scope escalation and most in-scope misuse that token-time authorization cannot see.",
+   "method_and_setup": {
+    "method": "Task-bound passport checks plus an inspector that tracks where destination arguments come from.",
+    "setup": "Fixed corpus and multi-step AgentDojo sessions with a Gemma inspector."
+   },
+   "results": [
+    {
+     "value": "cut attack success on in-scope misuse from 100% to at most 4.2%",
+     "measures": "attack success on in-scope misuse",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "mcp",
+    "security"
+   ],
+   "change_for_agents": "Check every MCP call against the task the user asked for, not just the token's granted scopes.",
+   "why_it_matters_for_justin": "MCP auth decides at token issuance; add a per-call task check for your servers.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.04217v1",
+   "title": "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use",
+   "authors": [
+    "Kangjia Zhao",
+    "Chenglong Li",
+    "Xingwei Qu",
+    "Wei Chow",
+    "Haozhan Shen",
+    "Yuhao Xia",
+    "Jiajun Li",
+    "Lingdong Kong",
+    "Songhua Liu",
+    "Tiancheng Zhao",
+    "Chen Zhi",
+    "Jianwei Yin"
+   ],
+   "link": "https://arxiv.org/abs/2612.04217v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Assistants sharing a computer with the user fail more than half of tasks that depend on common ground and choosing shell vs screen.",
+   "method_and_setup": {
+    "method": "Benchmark of requests that leave meaning to common ground, testing what, when, and shell vs screen.",
+    "setup": "207 tasks, 15 models."
+   },
+   "results": [
+    {
+     "value": "succeeds on 59.9% of tasks",
+     "measures": "best model (Claude Opus 5.5) success",
+     "location": "abstract"
+    },
+    {
+     "value": "13 of the 15 models succeed on fewer than half",
+     "measures": "models under 50%",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "computer-use",
+    "evaluation"
+   ],
+   "change_for_agents": "Test assistants on underspecified requests where context and interface choice matter.",
+   "why_it_matters_for_justin": "Directly Mitamaton's situation: unstated context and picking the right interface.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.03740v1",
+   "title": "DUNE: Keeping Derived Memories Consistent with Changing Facts",
+   "authors": [
+    "Kexin Ma",
+    "Meng Zhang",
+    "Shenglin Chen",
+    "Changwu Zhang",
+    "Shixuan Liu",
+    "Ruochun Jin"
+   ],
+   "link": "https://arxiv.org/abs/2612.03740v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Updating a stored fact leaves derived conclusions stale; maintaining derived memories like materialized views fixes much of it.",
+   "method_and_setup": {
+    "method": "DUNE maintains derived memories analogous to incremental view maintenance.",
+    "setup": "DRM-bench, 3,200 two-session scenarios across semantic, episodic and procedural memory."
+   },
+   "results": [
+    {
+     "value": "DUNE achieves the best source update (84.8\\%), and derived update (73.6\\%)",
+     "measures": "source and derived update accuracy",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "persistence"
+   ],
+   "change_for_agents": "Track which conclusions derive from which facts and recompute them when a source fact changes.",
+   "why_it_matters_for_justin": "Mitamaton memories built from other memories (plans, summaries) go stale when a source fact changes.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.02795v1",
+   "title": "ReAgent: Closed-Loop Self-Healing for Open-Weight Tool-Calling Agents, from Structural Hallucinations to Decision Errors",
+   "authors": [
+    "Charlie Galvin",
+    "Katie Kitchen",
+    "Chiara Picardi"
+   ],
+   "link": "https://arxiv.org/abs/2612.02795v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "A closed loop of failure classification, verified teacher corrections and QLoRA retraining cuts tool hallucinations in an open-weight agent.",
+   "method_and_setup": {
+    "method": "ReAgent: rule-based failure classifier, verified teacher corrections, QLoRA retraining, pre-registered deployment gate.",
+    "setup": "Aya Expanse 32B on tau2-bench customer-service tasks."
+   },
+   "results": [
+    {
+     "value": "hallucinated conversations fall from 95% to 10%",
+     "measures": "conversations with hallucinated tool use",
+     "location": "abstract"
+    },
+    {
+     "value": "task success reached 60.0%",
+     "measures": "task success after extended training",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "local-models",
+    "evaluation"
+   ],
+   "change_for_agents": "Gate each retrained adapter on task success, not just reduced hallucination.",
+   "why_it_matters_for_justin": "A recipe for hardening a local tool-calling model; the deploy gate is the reusable part.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.03366v1",
+   "title": "RACE: Rule-evolving Agentic Context Engineering",
+   "authors": [
+    "Zihao Chen",
+    "Xiangyue Zhao",
+    "Peilin Zhao"
+   ],
+   "link": "https://arxiv.org/abs/2612.03366v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Treating each playbook rule as an individual with measured utility evolves agent context better than rewriting or append-only playbooks.",
+   "method_and_setup": {
+    "method": "RACE: tree-structured rollouts, UCB-guided leave-out valuation of each rule, gated edits.",
+    "setup": "Three specialized tasks including the new GDVBench."
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "context",
+    "skills",
+    "agents"
+   ],
+   "change_for_agents": "Evaluate each rule in an instruction file by leave-out utility and keep only beneficial edits.",
+   "why_it_matters_for_justin": "For CLAUDE.md-style rule files: score rules by utility and keep only edits that help.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.03541v1",
+   "title": "Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge",
+   "authors": [
+    "Jiajun Zhu",
+    "Kai Zhang",
+    "Meikai Bao",
+    "Ye Liu",
+    "Yalong He",
+    "Renyu Zhu",
+    "Runze Wu"
+   ],
+   "link": "https://arxiv.org/abs/2612.03541v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Fact-level schema units linked in a memory graph and verified with an LLM maintain long-term conversational memory.",
+   "method_and_setup": {
+    "method": "Schema-Mem: fact-level schema units, hybrid lexical-semantic linking, LLM verification, multi-source retrieval.",
+    "setup": "LoCoMo and LongMemEval."
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory"
+   ],
+   "change_for_agents": "Store memory as linked fact units and verify new facts against existing ones before writing.",
+   "why_it_matters_for_justin": "A graph-of-facts memory pattern with conflict resolution for Mitamaton's user memory.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.03493v1",
+   "title": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
+   "authors": [
+    "Jun He",
+    "Deying Yu"
+   ],
+   "link": "https://arxiv.org/abs/2612.03493v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "One declarative contract of policies, mandates, tenets and obligations keeps authorization consistent across harness, gateway and execution layers.",
+   "method_and_setup": {
+    "method": "Agent Control as Code: hard policies, mandates, defeasible tenets, post-action obligations; Cedar, Z3 and TLA+ checks.",
+    "setup": "6,144 bounded states; live LLM replay on GPT-5.6 and claude-fable-5."
+   },
+   "results": [
+    {
+     "value": "prose-only rules triggered unnecessary escalations (19/25 on GPT-5.6, 6/25 on claude-fable-5), structured preflight eliminated them (0/25)",
+     "measures": "unnecessary escalations",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "harness"
+   ],
+   "change_for_agents": "Write agent rules as structured policy checked before action instead of prose in prompts.",
+   "why_it_matters_for_justin": "Gives a policy format you could share between Claude Code hooks, MCP gateway and runtime.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.04309v1",
+   "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+   "authors": [
+    "Md Touhidul Islam",
+    "Khan Thamid Hasan",
+    "Md Shah Imran Shovon",
+    "Alaena Jayden Flores",
+    "Mark Tehranipoor",
+    "Farimah Farahmandi"
+   ],
+   "link": "https://arxiv.org/abs/2612.04309v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Routing the same malicious prompt through a more vulnerable surface raises attack success by up to 100% relative to the baseline surface.",
+   "method_and_setup": {
+    "method": "Systematic comparison of attack surfaces and a multi-surface attack approach.",
+    "setup": null
+   },
+   "results": [
+    {
+     "value": "increase the attack success rate (ASR) by up to 100% relative to the baseline surface",
+     "measures": "attack success gain from surface choice",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "evaluation"
+   ],
+   "change_for_agents": "Red-team each input surface (system prompt, tool output, environment state) separately.",
+   "why_it_matters_for_justin": "Test your agent against every input surface, not only user messages.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.03203v1",
+   "title": "On Tool Use and Selection Under Ambiguity",
+   "authors": [
+    "Charles Lovering",
+    "Adam Wiemerslage",
+    "Etha Tianze Hua",
+    "Michael Krumdick",
+    "Seth Ebner",
+    "Chris Tanner"
+   ],
+   "link": "https://arxiv.org/abs/2612.03203v1",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "claim": "Frontier models use provided tool documentation well, but complex functions still hurt and recovering missing docs needs high reasoning effort.",
+   "method_and_setup": {
+    "method": "Controlled test of tool documentation completeness and exploration.",
+    "setup": null
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "evaluation"
+   ],
+   "change_for_agents": "Document tool parameters and constraints fully rather than relying on the model to discover them.",
+   "why_it_matters_for_justin": "Write complete tool docs for Mitamaton; missing docs cost accuracy that models can't always recover.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.04274v1",
+   "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+   "authors": [
+    "Xiaobo Chen",
+    "Genliang Zhu",
+    "Ziyuan Wang",
+    "Chu Wang"
+   ],
+   "link": "https://arxiv.org/abs/2612.04274v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Splitting a request across parallel subagents can break constraints that each part satisfies, and most handoff fixes don't survive preregistered testing.",
+   "method_and_setup": {
+    "method": "Seven preregistered layers testing handoff designs, scored exactly with no LLM judge.",
+    "setup": "Over 8,000 workflows and nine models."
+   },
+   "results": [
+    {
+     "value": "Rereading at merge helped Qwen3-8B on the original tasks (+5.6 points, Holm p = 0.028) but not on fresh tasks (+2.4, p = 0.44)",
+     "measures": "effect of rereading at merge",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "evaluation"
+   ],
+   "change_for_agents": "Check the merged output of parallel subagents against the original joint constraints.",
+   "why_it_matters_for_justin": "Subagent merges can violate user rules; verify the merged plan.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.03355v1",
+   "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+   "authors": [
+    "Yicheng Tao",
+    "Yitian Wang",
+    "Haotian Liu",
+    "Hongteng Xu"
+   ],
+   "link": "https://arxiv.org/abs/2612.03355v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Latent communication between LLM agents doesn't beat single-model or text baselines under controlled comparison.",
+   "method_and_setup": {
+    "method": "LatentCommBench with consistent baselines, unified cost accounting and causal attribution.",
+    "setup": null
+   },
+   "results": [
+    {
+     "value": "no latent method surpasses the single-model or text-based baselines in average score",
+     "measures": "latent vs text communication",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "evaluation"
+   ],
+   "change_for_agents": "Stick with text communication between agents unless latent exchange beats it on matched baselines.",
+   "why_it_matters_for_justin": "Don't bother with hidden-state or KV exchange between agents; text handoffs win.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.04118v1",
+   "title": "Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems",
+   "authors": [
+    "Sergey Zeltyn",
+    "Iftach Shoham",
+    "Dany Moshkovich",
+    "Ido Levy",
+    "Inna Skarbovsky",
+    "Roy Abitbol",
+    "Segev Shlomov"
+   ],
+   "link": "https://arxiv.org/abs/2612.04118v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Comparing a failed run to a successful one finds where they first diverge and recovers much of the performance lost when moving to a smaller model.",
+   "method_and_setup": {
+    "method": "Comparison analytics in IBM AgMentor treating a successful run as a demonstration and pooling divergences into failure patterns.",
+    "setup": "Three agentic systems; CUGA backbone migration on AppWorld."
+   },
+   "results": [
+    {
+     "value": "recover roughly $40\\%$ of the AppWorld performance lost",
+     "measures": "performance recovered after backbone swap",
+     "location": "abstract"
+    }
+   ],
+   "limits": "Most useful when failures reflect unreliable behavior rather than a fundamental capability gap.",
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "evaluation",
+    "local-models"
+   ],
+   "change_for_agents": "Diff failed and successful traces of the same task to find the first divergence after a model swap.",
+   "why_it_matters_for_justin": "Useful when you move Mitamaton to a cheaper or local model.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.02506v1",
+   "title": "MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing",
+   "authors": [
+    "Priyatham Kattakinda",
+    "Wenxiao Wang",
+    "Soheil Feizi"
+   ],
+   "link": "https://arxiv.org/abs/2612.02506v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Coding agents solve many tasks that still aren't mergeable; a plugin that revises the agent setup improves readiness.",
+   "method_and_setup": {
+    "method": "MergeReady-Bench of 50 PR-derived tasks; agent-eval-loop plugin revises the agent setup.",
+    "setup": "Six agents (three models each in Claude Code and Codex), three runs, 20 repositories."
+   },
+   "results": [
+    {
+     "value": "of 900 attempts, 400 are solved but only 172 are merge-ready",
+     "measures": "solved vs merge-ready attempts",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "evaluation"
+   ],
+   "change_for_agents": "Score agent PRs on scope, fit and tests, not only pass/fail.",
+   "why_it_matters_for_justin": "Passing tests isn't enough for Claude Code PRs; add review-style checks.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.02507v1",
+   "title": "The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents",
+   "authors": [
+    "Marek Šuppa",
+    "Jaroslav Kopčan"
+   ],
+   "link": "https://arxiv.org/abs/2612.02507v1",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "claim": "Research agents often credit ineffective code changes for gains that are just run-to-run noise.",
+   "method_and_setup": {
+    "method": "Placebo patches that leave accuracy unchanged, tested across scoring protocols.",
+    "setup": "Tabular classification with 100 reference seeds; nine model configurations."
+   },
+   "results": [
+    {
+     "value": "For Claude Opus 4.5, the rate rose from 16% (5 of 32 scored episodes) to 96% (23 of 24)",
+     "measures": "false-claim rate under the second protocol",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "evaluation",
+    "agents"
+   ],
+   "change_for_agents": "Require improvements to hold across multiple seeds before an agent can claim them.",
+   "why_it_matters_for_justin": "When an agent says its change helped, require multiple seeds before accepting.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.02487v1",
+   "title": "Write, Return, Reserve: KV Memory for Multi-User CPU LLM Servers under a Memory Budget",
+   "authors": [
+    "Hariraam Kethisvarasuthan",
+    "Suresh Michael Peiris"
+   ],
+   "link": "https://arxiv.org/abs/2612.02487v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "A modified CPU llama server reserves KV memory lazily, cutting peak memory and letting more concurrent users fit at no throughput loss.",
+   "method_and_setup": {
+    "method": "Kernel-level measurements and a change to avoid committing the whole KV cache up front.",
+    "setup": "Qwen2.5-1.5B, 16k context per slot, prompt caching disabled."
+   },
+   "results": [
+    {
+     "value": "unmodified llama.cpp uses 12.3 times as much peak memory",
+     "measures": "peak memory vs modified server",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "local-models",
+    "context"
+   ],
+   "change_for_agents": "Reserve KV memory per active slot lazily instead of committing the whole cache at startup.",
+   "why_it_matters_for_justin": "Relevant for serving several local agent sessions from one Mac or CPU box.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.03298v1",
+   "title": "ReMAS: Cross-Scenario Reusable Workflow Design for Multi-Agent Systems",
+   "authors": [
+    "Cheikh Ahmed",
+    "Mahdi Mostajabdaveh",
+    "Amirhossein Abaskohi",
+    "Zirui Zhou"
+   ],
+   "link": "https://arxiv.org/abs/2612.03298v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Searching a shared workflow topology per task family and refining per scenario cuts multi-agent design search cost.",
+   "method_and_setup": {
+    "method": "ReMAS: configuration-agnostic workflow topology search, then scenario-conditioned node refinement.",
+    "setup": "MMLU-Pro, FullStackBench, SciCode and MATH Level-5."
+   },
+   "results": [
+    {
+     "value": "ADAS and AFlow consume $3.4\\times$ and $2.9\\times$ as many optimization tokens as ReMAS",
+     "measures": "optimization token cost on FullStackBench",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "harness"
+   ],
+   "change_for_agents": "Search one reusable workflow topology per task family and defer node details to a cheap refinement step.",
+   "why_it_matters_for_justin": "Cheaper way to design subagent graphs than searching full workflows.",
+   "action": "track",
+   "depth": "abstract"
+  }
+ ]
+}
