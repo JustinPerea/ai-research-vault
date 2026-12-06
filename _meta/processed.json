@@ -1,5 +1,275 @@
 [
   {
+    "id": "arxiv:2611.38132",
+    "url": "https://arxiv.org/abs/2611.38132",
+    "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.38421",
+    "url": "https://arxiv.org/abs/2611.38421",
+    "title": "Wait...what was I doing? A Case Analysis of How Compaction Methods Shape a Coding Agent's Continuity in Task and Metacognitive Stance",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.39334",
+    "url": "https://arxiv.org/abs/2611.39334",
+    "title": "You Don't Need Long Context, You Need the Record",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.41417",
+    "url": "https://arxiv.org/abs/2611.41417",
+    "title": "No Reset: Evaluating and Training Persistent Agents on Task Sequences",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.39870",
+    "url": "https://arxiv.org/abs/2611.39870",
+    "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.41383",
+    "url": "https://arxiv.org/abs/2611.41383",
+    "title": "PhoneBench: Phone Agents Ace Existing Benchmarks but Fail Everyday Tasks",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.39728",
+    "url": "https://arxiv.org/abs/2611.39728",
+    "title": "Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.39662",
+    "url": "https://arxiv.org/abs/2611.39662",
+    "title": "Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.40028",
+    "url": "https://arxiv.org/abs/2611.40028",
+    "title": "Certifying That an Agent Skill Helps: Anytime-Valid, Resubmission-Proof and Verifiable Admission for Skill Registries",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.38385",
+    "url": "https://arxiv.org/abs/2611.38385",
+    "title": "What Compact MoE Models Reveal About Coding Harnesses",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.41263",
+    "url": "https://arxiv.org/abs/2611.41263",
+    "title": "TutorialGUI: Towards Generalizable GUI Agents via Tutorial-Driven Skill Learning",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.41434",
+    "url": "https://arxiv.org/abs/2611.41434",
+    "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.39978",
+    "url": "https://arxiv.org/abs/2611.39978",
+    "title": "A Data-Isolated Agent Harness for Analytical Workflows",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.39149",
+    "url": "https://arxiv.org/abs/2611.39149",
+    "title": "When Local Guarantees Do Not Compose: Orchestrating Agentic Workflows under Shared Resource Constraints",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.39550",
+    "url": "https://arxiv.org/abs/2611.39550",
+    "title": "A Subgoal-driven RL Framework for Improving Long-Horizon Web Agents",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.38998",
+    "url": "https://arxiv.org/abs/2611.38998",
+    "title": "Multi-Agent Harness Optimization Across Node, Edge, and Graph",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.41382",
+    "url": "https://arxiv.org/abs/2611.41382",
+    "title": "Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.41270",
+    "url": "https://arxiv.org/abs/2611.41270",
+    "title": "WMem: Learning to Remember by Modeling Memory Dynamics with World Models",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.41281",
+    "url": "https://arxiv.org/abs/2611.41281",
+    "title": "JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.38108",
+    "url": "https://arxiv.org/abs/2611.38108",
+    "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.38759",
+    "url": "https://arxiv.org/abs/2611.38759",
+    "title": "SWE-Team-Bench: Benchmarking Coding-Agent Teams over Personal Workspaces",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.41580",
+    "url": "https://arxiv.org/abs/2611.41580",
+    "title": "OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.41820",
+    "url": "https://arxiv.org/abs/2611.41820",
+    "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.38080",
+    "url": "https://arxiv.org/abs/2611.38080",
+    "title": "Visual Authority Drift: How GUI Choice Architecture Induces Authorization Failures in Agents",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.41420",
+    "url": "https://arxiv.org/abs/2611.41420",
+    "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.40844",
+    "url": "https://arxiv.org/abs/2611.40844",
+    "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.41395",
+    "url": "https://arxiv.org/abs/2611.41395",
+    "title": "HeadMem: Turning an LLM's Retrieval Heads into a Compact Memory for Later Question",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.39113",
+    "url": "https://arxiv.org/abs/2611.39113",
+    "title": "Repairing Model Context Protocol Software: Fix Patterns, Benchmark, and Agent Evaluation",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.39246",
+    "url": "https://arxiv.org/abs/2611.39246",
+    "title": "Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.40323",
+    "url": "https://arxiv.org/abs/2611.40323",
+    "title": "When Does Query Expansion Help Agent Memory? A Multi-Seed Study of Selective Expansion and Gate Reliability",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.41440",
+    "url": "https://arxiv.org/abs/2611.41440",
+    "title": "SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.38972",
+    "url": "https://arxiv.org/abs/2611.38972",
+    "title": "Beyond Task Success: A Tool-Use Agent Efficiency Benchmark",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.40914",
+    "url": "https://arxiv.org/abs/2611.40914",
+    "title": "Access Control for Agentic AI: From Permissions to Effects",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.39784",
+    "url": "https://arxiv.org/abs/2611.39784",
+    "title": "Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.40820",
+    "url": "https://arxiv.org/abs/2611.40820",
+    "title": "One Policy, Four Interception Points: Differential Testing of Agent Governance",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.40585",
+    "url": "https://arxiv.org/abs/2611.40585",
+    "title": "When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.40944",
+    "url": "https://arxiv.org/abs/2611.40944",
+    "title": "Local-First RSI: Deterministic-Verifier Self-Improvement Loops for LLM Agents on Apple Silicon",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.39796",
+    "url": "https://arxiv.org/abs/2611.39796",
+    "title": "How Harnesses Reshape Agentic Search: Training Stateless Large Reasoning Models for Stateful Search",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.40109",
+    "url": "https://arxiv.org/abs/2611.40109",
+    "title": "HGC: Preserving Organizational Control When Switching AI Agent Providers",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.39420",
+    "url": "https://arxiv.org/abs/2611.39420",
+    "title": "Explicit authorization scope improves LLM-based permission checking in coding agents",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.41768",
+    "url": "https://arxiv.org/abs/2611.41768",
+    "title": "Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.41747",
+    "url": "https://arxiv.org/abs/2611.41747",
+    "title": "T-Lens: Explainable Tool-Call Withholding Beyond Uncertainty",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.39847",
+    "url": "https://arxiv.org/abs/2611.39847",
+    "title": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.38588",
+    "url": "https://arxiv.org/abs/2611.38588",
+    "title": "SIRCA: Root Cause Attribution in LLM Agent Trajectories via Static Interventions",
+    "date_covered": "2026-12-01"
+  },
+  {
+    "id": "arxiv:2611.41659",
+    "url": "https://arxiv.org/abs/2611.41659",
+    "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+    "date_covered": "2026-12-01"
+  },
+  {
     "id": "arxiv:2611.29916",
     "url": "https://arxiv.org/abs/2611.29916",
     "title": "Does the Agent's Map Match the Territory? Architectural Claims in AI Agent Context Files and Their Fit with the Code",

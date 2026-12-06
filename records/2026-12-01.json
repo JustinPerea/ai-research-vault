@@ -1,0 +1,1788 @@
+{
+ "date": "2026-12-01",
+ "schema_version": 1,
+ "source_listing": "https://arxiv.org/list/cs.AI/recent",
+ "items_count": 45,
+ "records": [
+  {
+   "id": "2611.38132v1",
+   "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+   "authors": [
+    "Venus Team",
+    "Sunhao Dai",
+    "Changle Qu",
+    "Minghao Tang",
+    "Xiaofeng Wu",
+    "Jingwen Chen",
+    "Shiyu Ni",
+    "Qiao Tong",
+    "Guoqing Wang",
+    "Changshuo Zhang",
+    "Keping Bi",
+    "Changhua Meng",
+    "Weiqiang Wang"
+   ],
+   "link": "https://arxiv.org/abs/2611.38132v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Letting agents search a skill library step by step through a skill-search meta-skill, with a trained searcher, beats searching once from the user request.",
+   "method_and_setup": {
+    "method": "Skill-search meta-skill plus a searcher trained with a masked contrastive objective on queries mined from agent trajectories.",
+    "setup": "Nearly 100K synthesized executable tasks; offline skill-search and end-to-end benchmarks; three agent models."
+   },
+   "results": [
+    {
+     "value": "improves average end-to-end task scores by 6.3%",
+     "measures": "end-to-end task score gain",
+     "location": "abstract"
+    },
+    {
+     "value": "reducing skill search calls by 26.4%",
+     "measures": "reduction in skill search calls",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "skills",
+    "agents",
+    "tool-use"
+   ],
+   "change_for_agents": "Expose skill search as a tool the agent can call mid-task instead of choosing skills once from the first request.",
+   "why_it_matters_for_justin": "Claude Code-style skill folders will outgrow upfront loading; a per-step skill-search tool is the pattern to copy for Mitamaton's skill catalog.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.38421v1",
+   "title": "Wait...what was I doing? A Case Analysis of How Compaction Methods Shape a Coding Agent's Continuity in Task and Metacognitive Stance",
+   "authors": [
+    "Felix Woolford",
+    "Keisuke Suzuki"
+   ],
+   "link": "https://arxiv.org/abs/2611.38421v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "How a coding agent's history is compacted decides whether it keeps the plan it had before compaction; a transparent compactor keeps it far more often than a model summary.",
+   "method_and_setup": {
+    "method": "Compared Pi's default summary, transparent-compact-pi (TC) and pi-vcc by forking a real session just before compaction.",
+    "setup": "One natural Pi coding-agent case with local Qwen3.8-27B, 35 runs per arm; replication on GPT-6.1 Terra."
+   },
+   "results": [
+    {
+     "value": "with compaction switched off the agent continued it in all 15 runs",
+     "measures": "continuity with no compaction (control)",
+     "location": "abstract"
+    }
+   ],
+   "limits": "Single natural case study; continuity is measured on one task decision.",
+   "code_or_data": null,
+   "applies_to": [
+    "context",
+    "harness",
+    "local-models"
+   ],
+   "change_for_agents": "Have compaction keep the agent's explicit decisions and recent actions verbatim, not just a prose summary.",
+   "why_it_matters_for_justin": "Your long Claude Code / local-model sessions drift after compaction; keep the agent's own decisions and their consequences visible in the compacted state.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.39334v1",
+   "title": "You Don't Need Long Context, You Need the Record",
+   "authors": [
+    "Adarsh Srivastava"
+   ],
+   "link": "https://arxiv.org/abs/2611.39334v1",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "claim": "After compaction an agent loses most knowledge of its own past work; giving it a searchable full record and an instruction to search restores recall.",
+   "method_and_setup": {
+    "method": "Measured post-compaction context against questions about earlier work; compared summary-only, previous-segment history, grep over transcripts, and CtrlB Recall search.",
+    "setup": "Real compaction points from four engineers' coding-agent sessions; 50 questions; four models in two families; synthetic 100x scale test."
+   },
+   "results": [
+    {
+     "value": "the post-compaction context contained 6% exact answers and 40% gist answers",
+     "measures": "answerable content after compaction",
+     "location": "abstract"
+    },
+    {
+     "value": "Agents with only that context scored 22-35% on questions about earlier work",
+     "measures": "recall with compacted context only",
+     "location": "abstract"
+    },
+    {
+     "value": "four models in two families scored 81-94%",
+     "measures": "recall with full record plus search instruction",
+     "location": "abstract"
+    }
+   ],
+   "limits": "Without the instruction, agents often did not search.",
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "context",
+    "persistence"
+   ],
+   "change_for_agents": "Keep the raw session record searchable and tell the agent explicitly to search it before answering about past work.",
+   "why_it_matters_for_justin": "Persist Mitamaton's full transcript and give it a search tool plus a one-line instruction; summaries alone answer under half of questions about earlier work.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.41417v1",
+   "title": "No Reset: Evaluating and Training Persistent Agents on Task Sequences",
+   "authors": [
+    "Romain Froger",
+    "Matteo Bettini",
+    "Théophile Laurent",
+    "Kavya Kopparapu",
+    "Grégoire Mialon",
+    "Amine Benhalloum",
+    "Djamé Seddah",
+    "Thomas Scialom"
+   ],
+   "link": "https://arxiv.org/abs/2611.41417v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Running up to 40 tasks in one persistent session changes agent behavior and can lower success; sequence-aware RL narrows the gap.",
+   "method_and_setup": {
+    "method": "Sequential versions of GAIA2 and SWE-Bench Pro with unchanged tasks and graders; Seq-RL training on sequential GAIA2-style data.",
+    "setup": "Up to 40 tasks per session; Opus 4.6, GPT-5.4, DeepSeek v4 Pro and others."
+   },
+   "results": [
+    {
+     "value": "DeepSeek v4 Pro loses 5.9 percentage points on average",
+     "measures": "sequential vs independent success drop",
+     "location": "abstract"
+    },
+    {
+     "value": "up to 60% fewer output tokens",
+     "measures": "behavior change in sequential sessions",
+     "location": "abstract"
+    },
+    {
+     "value": "it reduces the gap to 6.0 percentage points, against 21.9 for single-task RL",
+     "measures": "SWE-Bench Pro sequential gap after Seq-RL",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "persistence",
+    "evaluation",
+    "agents"
+   ],
+   "change_for_agents": "Evaluate agents on back-to-back task sequences in one session where history, memory and files carry over.",
+   "why_it_matters_for_justin": "Mitamaton runs task after task in one session; benchmark it sequentially, not one task at a time, before trusting single-task scores.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.39870v1",
+   "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
+   "authors": [
+    "Changsheng Zhao",
+    "Ernie Chang",
+    "Zechun Liu",
+    "Dylan R. Ashley",
+    "Matteo Paltenghi",
+    "Vikas Chandra",
+    "Yangyang Shi",
+    "Raghuraman Krishnamoorthi"
+   ],
+   "link": "https://arxiv.org/abs/2611.39870v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "A 2.5B model trained from scratch with an end-to-end recipe reaches strong reasoning and agentic coding scores among models up to 7.3B.",
+   "method_and_setup": {
+    "method": "End-to-end training recipe for small agentic models from pre-training through post-training.",
+    "setup": "2.5B model, 1.2T pre-training tokens; AIME'24, LiveCodeBench, SWE-Bench Verified."
+   },
+   "results": [
+    {
+     "value": "a substantial 15.3-percentage-point lead on SWE-Bench Verified",
+     "measures": "SWE-Bench Verified lead over models up to 7.3B",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "local-models",
+    "agents"
+   ],
+   "change_for_agents": "Benchmark small on-device models on agentic coding and tool tasks, not just chat, before choosing an edge model.",
+   "why_it_matters_for_justin": "A candidate for a fully on-device iOS agent tier; check weights and license before planning around it.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.41383v1",
+   "title": "PhoneBench: Phone Agents Ace Existing Benchmarks but Fail Everyday Tasks",
+   "authors": [
+    "Owais Aijaz",
+    "Nikhil Ranjan",
+    "Ahmer Tabassum",
+    "Amish Gupta",
+    "Abhyuday Prasad",
+    "Siddhant Kharbanda",
+    "Aryan Seth",
+    "Atmadeep Banerjee",
+    "Rahul Chhabra"
+   ],
+   "link": "https://arxiv.org/abs/2611.41383v1",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "claim": "Phone agents that saturate AndroidWorld solve only about a tenth of everyday multi-app tasks that move a value from one app to another.",
+   "method_and_setup": {
+    "method": "PhoneBench: everyday requests over thirteen apps in an Android emulator with self-hosted stand-ins; code-graded trajectory generator for fine-tuning.",
+    "setup": "PhoneBench-Hard (178 tasks), three tries per task; fine-tuning Qwen3.5-9B on about 3.3K trajectories."
+   },
+   "results": [
+    {
+     "value": "the best model we test solves 10.5% of everyday multi-app tasks",
+     "measures": "best PhoneBench-Hard success",
+     "location": "abstract"
+    },
+    {
+     "value": "at most 18% of the steps that carry a value",
+     "measures": "value-carrying step completion",
+     "location": "abstract"
+    },
+    {
+     "value": "32% of MobileWorld GUI tasks and 14% of audited AndroidWorld tasks accept a wrong end state",
+     "measures": "checker flaws in existing benchmarks",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "evaluation",
+    "agents"
+   ],
+   "change_for_agents": "Add cross-app tasks where a value read in one app must be used in another, with look-alike distractors.",
+   "why_it_matters_for_justin": "Directly Mitamaton's job: cross-app value carrying is where phone agents fail, so test that path explicitly.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.39728v2",
+   "title": "Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents",
+   "authors": [
+    "Richard Abrich"
+   ],
+   "link": "https://arxiv.org/abs/2611.39728v2",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Checking only state-changing commit boundaries with read-back and a write-ahead log cuts silent GUI-agent failures without hurting completion.",
+   "method_and_setup": {
+    "method": "CommitJIT runtime wrapper: before-commit checks, write-ahead saga log, post-write read-back, local 4B visual verifier, verified replay.",
+    "setup": "ST-WebAgentBench, OS-Harm, ERPBench, HealthAdminBench."
+   },
+   "results": [
+    {
+     "value": "95.5% to 27.3%",
+     "measures": "silent error rate on 3-app ST-WebAgentBench",
+     "location": "abstract"
+    },
+    {
+     "value": "35.0% to 5.0%",
+     "measures": "silent error rate on OS-Harm",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "security",
+    "harness"
+   ],
+   "change_for_agents": "Verify GUI-agent writes at commit points with read-back instead of a vision critic before every step.",
+   "why_it_matters_for_justin": "Mitamaton actions that submit forms or send things need a commit check and read-back, not a critic on every screenshot.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.39662v1",
+   "title": "Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates",
+   "authors": [
+    "Wei Yuan",
+    "Qianghuai Jia",
+    "Guanhua Chen",
+    "Piji Li",
+    "Longyue Wang",
+    "Zhao Xu",
+    "Weihua Luo"
+   ],
+   "link": "https://arxiv.org/abs/2611.39662v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Updating skills with coordinate-structured patches keeps working behavior intact far better than rewriting the whole skill.",
+   "method_and_setup": {
+    "method": "LifecycleSkillBench protocol pairing environment changes with affected and protected tasks; coordinate-guided skill patch controller.",
+    "setup": "Qwen3.7-Plus and GLM-5.2; four 16-step maintenance streams."
+   },
+   "results": [
+    {
+     "value": "from 68.8% to 98.4% for Qwen3.7-Plus",
+     "measures": "first-pass state-check acceptance with coordinate patches",
+     "location": "abstract"
+    },
+    {
+     "value": "64/64 positions, compared with 56/64 for whole-state rewriting",
+     "measures": "state preserved across maintenance streams",
+     "location": "abstract"
+    },
+    {
+     "value": "a 95.6% reduction",
+     "measures": "token reduction",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "skills",
+    "evaluation"
+   ],
+   "change_for_agents": "Edit skills with targeted patches and re-run protected regression tasks after every skill update.",
+   "why_it_matters_for_justin": "Your skill files will need edits as tools change; patch them in place and test protected tasks so a fix doesn't break old behavior.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.40028v1",
+   "title": "Certifying That an Agent Skill Helps: Anytime-Valid, Resubmission-Proof and Verifiable Admission for Skill Registries",
+   "authors": [
+    "Sai Praveen Chettupalli",
+    "Narahara C. Dingari"
+   ],
+   "link": "https://arxiv.org/abs/2611.40028v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "A statistically valid gate can decide which skills a registry lists, but per-skill evidence is usually too thin to certify a lift.",
+   "method_and_setup": {
+    "method": "Paired exam on hidden variants, betting test with futility margin, online e-value false-discovery control, recomputable credential.",
+    "setup": "Simulation; two public benchmarks; live studies with Claude Haiku 5.5 and Nemotron 3.5 Super VL."
+   },
+   "results": [
+    {
+     "value": "online control admits 2.4 of 87 SkillsBench skills from 18",
+     "measures": "SkillsBench skills admitted",
+     "location": "abstract"
+    }
+   ],
+   "limits": "Per-skill evidence is still too thin for sequential certification.",
+   "code_or_data": null,
+   "applies_to": [
+    "skills",
+    "evaluation"
+   ],
+   "change_for_agents": "Require paired with/without-skill tests on hidden task variants before listing a skill as helpful.",
+   "why_it_matters_for_justin": "If you publish or adopt shared skills, treat registry 'helps' badges skeptically; small paired tests rarely prove a skill helps.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.38385v1",
+   "title": "What Compact MoE Models Reveal About Coding Harnesses",
+   "authors": [
+    "Pawel Zarzycki"
+   ],
+   "link": "https://arxiv.org/abs/2611.38385v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "The same compact open-weight MoE solves different repository issues in different coding harnesses, so similar scores hide different behavior.",
+   "method_and_setup": {
+    "method": "Four compact open-weight MoEs across Codex CLI, OpenCode, mini-SWE-agent, SWE-agent and the DeepSeek harness.",
+    "setup": "413 SWE-bench-Live MultiLang issues; Qwen3-Coder-30B-A3B, Nemotron-Nano-3-30B, gpt-oss-20b, Gemma-4-26B-A4B."
+   },
+   "results": [
+    {
+     "value": "Qwen solves 100 in the DeepSeek harness and 101 in SWE-agent, with 63 shared successes",
+     "measures": "issue overlap across harnesses",
+     "location": "abstract"
+    },
+    {
+     "value": "We publish 8,260 retained results and 8,256 captured trajectories",
+     "measures": "released results and trajectories",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "local-models",
+    "evaluation"
+   ],
+   "change_for_agents": "Evaluate local models inside the exact harness you will deploy, and compare solved-issue overlap, not just totals.",
+   "why_it_matters_for_justin": "Before picking a local coding model, test it in your actual harness; harness choice changes which tasks succeed.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.41263v1",
+   "title": "TutorialGUI: Towards Generalizable GUI Agents via Tutorial-Driven Skill Learning",
+   "authors": [
+    "Shuxuan Fu",
+    "Qi Yao",
+    "Gaorong Liang",
+    "Jianqiang Huang",
+    "Baisheng Lai"
+   ],
+   "link": "https://arxiv.org/abs/2611.41263v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Turning official app tutorials into agent skills lets GUI agents handle unfamiliar specialized apps much better.",
+   "method_and_setup": {
+    "method": "TutorialGUI converts human tutorials into agent-usable skills and procedural knowledge.",
+    "setup": "Six ScienceBoard applications, three executor models."
+   },
+   "results": [
+    {
+     "value": "improves task success by an average of 19.45 percentage points",
+     "measures": "task success gain over no-tutorial baseline",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "skills"
+   ],
+   "change_for_agents": "Mine vendor tutorials and help pages into skills for apps the agent has never seen.",
+   "why_it_matters_for_justin": "For long-tail iOS apps, converting help docs into skills could beat per-app fine-tuning.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.41434v1",
+   "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+   "authors": [
+    "Dongrui Liu",
+    "Qingyu Liu",
+    "Tianyi Zhou",
+    "Donghang Duan",
+    "Yilian Shi",
+    "Qinghua Mao",
+    "Yu Li",
+    "Xinhao Li",
+    "Haoyu Wang",
+    "Dadi Guo",
+    "Zhonghao Yang",
+    "Jiachen Ma",
+    "Peng Huang",
+    "Xingbang He",
+    "Ruiyang Qin",
+    "Peng Wang",
+    "Leitao Yuan",
+    "Yuejin Xie",
+    "Jinchen He",
+    "Ning Wu",
+    "Junfeng Fang",
+    "Yueming Lyu",
+    "Wen Shen",
+    "Wenjie Wang",
+    "Le Yang",
+    "Qiaosheng Zhang",
+    "Xiang Wang",
+    "Bo Zhang",
+    "Mingjie Li",
+    "Yinpeng Dong",
+    "Zhuosheng Zhang",
+    "Zhongjie Ba",
+    "Shangding Gu",
+    "Jie Zhang",
+    "Na Zou",
+    "Tianhang Zheng",
+    "Quanshi Zhang",
+    "Xingjun Ma",
+    "Hui Xue",
+    "Xiangnan He",
+    "Xia Hu"
+   ],
+   "link": "https://arxiv.org/abs/2611.41434v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Small trained safety evaluators can judge long-horizon agent trajectories and steps better than closed frontier models at far lower cost.",
+   "method_and_setup": {
+    "method": "Updated agentic safety taxonomy (ATBench-Pro); AgentDoG2 family trained for trajectory- and step-level safety evaluation; an attack method.",
+    "setup": "Models from 0.8B to 9B; long-horizon agentic scenarios."
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "evaluation",
+    "agents"
+   ],
+   "change_for_agents": "Run a small step-level safety classifier over agent trajectories instead of a frontier model judge.",
+   "why_it_matters_for_justin": "A cheap trajectory/step safety monitor is something you could run beside Mitamaton; watch for released weights.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.39978v1",
+   "title": "A Data-Isolated Agent Harness for Analytical Workflows",
+   "authors": [
+    "Fredrik A. Dahl"
+   ],
+   "link": "https://arxiv.org/abs/2611.39978v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "An agent harness can build analyses with a hosted model while private data and results stay local, by splitting specification, schema-only exploration and local execution.",
+   "method_and_setup": {
+    "method": "One model role specifies the task with the user, another explores tool calls against an empty database built from an approved schema; execution runs locally.",
+    "setup": null
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "security",
+    "tool-use"
+   ],
+   "change_for_agents": "Give the hosted model a schema-only sandbox to build the procedure, then run it locally on real data.",
+   "why_it_matters_for_justin": "Pattern for Mitamaton touching private user data: let the cloud model plan against a schema, execute locally.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.39149v1",
+   "title": "When Local Guarantees Do Not Compose: Orchestrating Agentic Workflows under Shared Resource Constraints",
+   "authors": [
+    "Himel Dev",
+    "Tanmoy Sen",
+    "Sabid Bin Habib Pias",
+    "Madhusudan Basak",
+    "Joy Ghosh",
+    "Bashima Islam"
+   ],
+   "link": "https://arxiv.org/abs/2611.39149v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Components that are each sound can break a shared budget when composed; certifying plans on fresh scenarios fixes it.",
+   "method_and_setup": {
+    "method": "Orchestrator that computes margins on joint totals and certifies plans on fresh scenarios.",
+    "setup": "Travel planning, 2,728 requests over 88 trips; frontier models as orchestrators."
+   },
+   "results": [
+    {
+     "value": "breaks a shared limit for 20.7% of the budgeted requests that have a feasible plan",
+     "measures": "overruns when running components in sequence",
+     "location": "abstract"
+    },
+    {
+     "value": "exceed the money limit in 15-30% of cases",
+     "measures": "frontier-model orchestrator overruns",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "agents"
+   ],
+   "change_for_agents": "Compute shared budgets on the combined plan and re-check it on fresh scenarios before releasing it.",
+   "why_it_matters_for_justin": "When Mitamaton chains planners that share money or time, check the joint total, not each step.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.39550v1",
+   "title": "A Subgoal-driven RL Framework for Improving Long-Horizon Web Agents",
+   "authors": [
+    "Taiyi Wang",
+    "Sian Gooding",
+    "Florian Hartmann",
+    "Oriana Riva",
+    "Edward Grefenstette"
+   ],
+   "link": "https://arxiv.org/abs/2611.39550v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Subgoal milestones as intermediate rewards make RL work for long-horizon web agents, lifting an open 12B model past proprietary systems on WebArena-Lite.",
+   "method_and_setup": {
+    "method": "Validated subgoal generation for calibrated progress signals plus MiRA milestone-based RL.",
+    "setup": "Gemma3-12B base on WebArena-Lite."
+   },
+   "results": [
+    {
+     "value": "Starting from the open Gemma3-12B base (6.4%), MiRA enables the agent to reach 43.0% on the WebArena-Lite benchmark",
+     "measures": "WebArena-Lite success",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "local-models"
+   ],
+   "change_for_agents": "Reward agents for reaching validated subgoals, not only for final task success.",
+   "why_it_matters_for_justin": "Open web-agent training recipe; relevant if you fine-tune a local browser agent.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.38998v2",
+   "title": "Multi-Agent Harness Optimization Across Node, Edge, and Graph",
+   "authors": [
+    "Xinyu Lin",
+    "Yufan Liu",
+    "Chen Xu",
+    "Denghong Luan",
+    "Yongqi Li",
+    "Fuli Feng",
+    "Wenjie Wang"
+   ],
+   "link": "https://arxiv.org/abs/2611.38998v2",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Optimizing a multi-agent harness at the node, edge and whole-graph level catches failures that per-agent optimization misses.",
+   "method_and_setup": {
+    "method": "Automatic harness optimization across node (individual), edge (inter-agent) and graph (group) levels.",
+    "setup": null
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "harness"
+   ],
+   "change_for_agents": "Include inter-agent handoffs and group-level failures in harness optimization.",
+   "why_it_matters_for_justin": "If you run Claude Code subagents, tune handoffs and the overall graph, not only each agent's prompt.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.41382v1",
+   "title": "Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems",
+   "authors": [
+    "Maryem Jlassi",
+    "Hadi Hasan",
+    "Ali Chehab"
+   ],
+   "link": "https://arxiv.org/abs/2611.41382v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "A deterministic, LLM-free middleware resolves contradictory writes to shared multi-agent memory more safely than last-write-wins.",
+   "method_and_setup": {
+    "method": "Conflict Resolution Tracer (CRT), deterministic zero-LLM middleware for contradictory memory writes.",
+    "setup": "QACC and synthetic MSM benchmark tracks."
+   },
+   "results": [
+    {
+     "value": "lowers the incorrect-overwrite rate by 67.8% on QACC and 45.3% on MSM",
+     "measures": "incorrect-overwrite reduction vs last-write-wins",
+     "location": "abstract"
+    }
+   ],
+   "limits": "Improvement in selective accuracy is significant only on the synthetic MSM benchmark.",
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "multi-agent"
+   ],
+   "change_for_agents": "Resolve conflicting memory writes with a deterministic, logged rule instead of last-write-wins or an LLM judge.",
+   "why_it_matters_for_justin": "Shared memory across your agents needs an auditable conflict rule; this is a drop-in idea for a memory layer.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.41270v1",
+   "title": "WMem: Learning to Remember by Modeling Memory Dynamics with World Models",
+   "authors": [
+    "Huizu Lin",
+    "Tao Huang",
+    "Peixi Wu",
+    "Chengkai Huang",
+    "Zijie Liu",
+    "Xiangyu Yu",
+    "Jitong Song",
+    "Yansong Peng",
+    "Hebei Li",
+    "Lina Yao",
+    "Xiaoyan Sun"
+   ],
+   "link": "https://arxiv.org/abs/2611.41270v1",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "claim": "Training memory-update policies with a memory world model and step-level feedback preserves useful memories better than heuristic or trial-and-error updates.",
+   "method_and_setup": {
+    "method": "WMem: memory world model, step-level predictive feedback, memory damage check.",
+    "setup": "PersonaMem, PrefEval, PersonaBench."
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "persistence"
+   ],
+   "change_for_agents": "Check each memory update against the dialogue evidence and flag unsupported revisions or omissions.",
+   "why_it_matters_for_justin": "Mitamaton's preference memory loses facts silently on update; a damage check on each update is the cheap part to copy.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.41281v1",
+   "title": "JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows",
+   "authors": [
+    "Zhichao Liu",
+    "Haining Yu",
+    "Wenbo Pan",
+    "Xiang Li",
+    "Wenting Zhang",
+    "Bingxuan Wang"
+   ],
+   "link": "https://arxiv.org/abs/2611.41281v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Harmful intents split into workflow-stage subtasks get completed far more often, with review and improve stages amplifying risk.",
+   "method_and_setup": {
+    "method": "JailFlowEval: 2,827 seed harmful intents rewritten into stage-aware workflow subtasks, plus a hard subset.",
+    "setup": "10 models, 5 closed-source and 5 open-source."
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "evaluation"
+   ],
+   "change_for_agents": "Apply safety checks at every workflow stage, especially review and revision steps.",
+   "why_it_matters_for_justin": "Multi-step agent workflows are a jailbreak surface; guard review/improve stages, not just the first prompt.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.38108v1",
+   "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
+   "authors": [
+    "Wenlong Fei",
+    "Gangtao Xin",
+    "Chengyu Shen",
+    "Jiawei Li",
+    "Yedi Hu",
+    "Jingren Zhang",
+    "Hao Jiang",
+    "Chong Chen",
+    "Yang Gao"
+   ],
+   "link": "https://arxiv.org/abs/2611.38108v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Supervising on state changes rather than reference calls yields long-horizon tool-use data that trains a 4B model to strong benchmark scores.",
+   "method_and_setup": {
+    "method": "StateForge: synthesis, SFT and RL unified through state-change supervision.",
+    "setup": "544 environments, 1,697 tasks; 4B model; tau2-Bench, DeepPlanning Shopping."
+   },
+   "results": [
+    {
+     "value": "StateForge produces 544 environments and 1,697 tasks, with an average of 69 tool calls per task",
+     "measures": "synthesized data scale",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "local-models"
+   ],
+   "change_for_agents": "Grade tool-use runs by the resulting environment state, not by matching reference call sequences.",
+   "why_it_matters_for_justin": "A route to a capable small local tool-use model; state-change verification is also a good eval idea.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.38759v1",
+   "title": "SWE-Team-Bench: Benchmarking Coding-Agent Teams over Personal Workspaces",
+   "authors": [
+    "Prince Zizhuang Wang",
+    "Aojie Yuan",
+    "Shuli Jiang"
+   ],
+   "link": "https://arxiv.org/abs/2611.38759v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "A benchmark recasts SWE-bench issues as team tasks where evidence, tools and approval authority are split across agents acting for different users.",
+   "method_and_setup": {
+    "method": "SWE-Team-Bench: 250 scenarios with four or five agents acting for different users over personal workspaces.",
+    "setup": "250 scenarios built from SWE-bench issues."
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "evaluation"
+   ],
+   "change_for_agents": "Test agent teams where information and approval rights are split across private workspaces.",
+   "why_it_matters_for_justin": "Matches multi-user agent setups; tests whether agents can gather facts and approvals they can't see directly.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.41580v1",
+   "title": "OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory",
+   "authors": [
+    "Junhan Shi",
+    "Qiyi Wang",
+    "Zhenning Shi",
+    "Xiongwei Wu",
+    "Ming Ma",
+    "Baoqi Pei",
+    "Yong Jiang",
+    "Qing Li",
+    "Weigao Sun",
+    "Yiran Zhong",
+    "Steven Hoi"
+   ],
+   "link": "https://arxiv.org/abs/2611.41580v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "A long-term memory benchmark over image, audio and video sessions separates retrieval errors from answer errors up to 1M tokens of context.",
+   "method_and_setup": {
+    "method": "OmniMemBench: multi-session dialogues interleaving images, audio and video; distractor injection to scale context.",
+    "setup": "103 characters, 6,655 QAs, eight task types, four context tiers; 13 pipeline configurations and seven full-context models."
+   },
+   "results": [
+    {
+     "value": "scales the context from 128K to 1M tokens",
+     "measures": "context range",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "evaluation"
+   ],
+   "change_for_agents": "Score memory retrieval and answer generation separately when evaluating multimodal memory.",
+   "why_it_matters_for_justin": "If Mitamaton remembers photos or voice notes, this is the eval to borrow.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.41820v1",
+   "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+   "authors": [
+    "Ke Zhang",
+    "Pengzhen Lin",
+    "Zhouxing Shi",
+    "Maziar Raissi"
+   ],
+   "link": "https://arxiv.org/abs/2611.41820v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "A general harness driving one open-weight model per problem can run a full Lean refactoring competition self-hosted, with a context-length sweet spot set by KV cache limits.",
+   "method_and_setup": {
+    "method": "General tool-calling harness with Qwen3.8-Flash-Next FP8 served by vLLM; CPU compile and search.",
+    "setup": "Lean Refactor Arena open track; four A100 80 GB GPUs; 48-hour limit."
+   },
+   "results": [
+    {
+     "value": "The submitted run uses 60k with CPU KV offloading",
+     "measures": "context length used",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "local-models",
+    "harness",
+    "context"
+   ],
+   "change_for_agents": "Tune the context rebuild length against KV cache capacity when serving many concurrent agent sessions.",
+   "why_it_matters_for_justin": "Practical notes on running a local tool-calling agent at concurrency: rebuild context before it overflows the KV cache.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.38080v1",
+   "title": "Visual Authority Drift: How GUI Choice Architecture Induces Authorization Failures in Agents",
+   "authors": [
+    "Hanrui Wang",
+    "Yu Luo",
+    "Xuejian Li",
+    "Xingbo Dong",
+    "Zhe Jin",
+    "Isao Echizen"
+   ],
+   "link": "https://arxiv.org/abs/2611.38080v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "GUI design cues can push agents to grant more permission than a task needs while still completing it; mutual verification fixes this.",
+   "method_and_setup": {
+    "method": "Tests GUI choice-architecture cues on single-permission tasks; proposes Mutual Authorization Verification (MAV).",
+    "setup": "Three GUI agents."
+   },
+   "results": [
+    {
+     "value": "least-privilege correctness falls to 12-40%",
+     "measures": "least-privilege correctness under overreach cues",
+     "location": "abstract"
+    },
+    {
+     "value": "improves authorization correctness to 96-100%",
+     "measures": "authorization correctness with MAV",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "security"
+   ],
+   "change_for_agents": "Verify that the permission an agent grants matches the minimum the task needs.",
+   "why_it_matters_for_justin": "Mitamaton will hit permission dialogs; check least-privilege, not just task success.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.41420v1",
+   "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
+   "authors": [
+    "Xiangyuan Xue",
+    "Yifan Zhou",
+    "Shengji Tang",
+    "Zidong Wang",
+    "Zeyu Lu",
+    "Zhenfei Yin",
+    "Wanli Ouyang"
+   ],
+   "link": "https://arxiv.org/abs/2611.41420v1",
+   "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+   "claim": "Estimating whether a summary is compatible with the rest of a trajectory gives dense supervision for training agents that compact their own context.",
+   "method_and_setup": {
+    "method": "SuffiCE: suffix-compatibility estimation to densify supervision for compaction-integrated agentic RL.",
+    "setup": null
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "context",
+    "agents"
+   ],
+   "change_for_agents": "Score summaries by whether the rest of the trajectory can proceed from them, not only by final reward.",
+   "why_it_matters_for_justin": "Relevant if you train compaction behavior into a local agent model.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.40844v1",
+   "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+   "authors": [
+    "Weizhi Zhang",
+    "Wei-Chieh Huang",
+    "Yueqing Liang",
+    "Liwei Jiang",
+    "Zhengxiang Wang",
+    "Liangwei Yang",
+    "Zechen Li",
+    "Yuchen Wu",
+    "Haozhen Zhang",
+    "Yu Wang",
+    "Yuanchen Bei",
+    "Yue Zhou",
+    "Siqi Zhu",
+    "Henry Peng Zou",
+    "Jiahong Liu",
+    "Xinni Zhang",
+    "Paul Martin",
+    "Joseph Marvin Imperial",
+    "Yuyang Luo",
+    "Xiongxiao Xu",
+    "Baixiang Huang",
+    "Shanglin Wu",
+    "Lucas Resck",
+    "Yibo Wang",
+    "Yuqing Liu",
+    "Langzhou He",
+    "Chengze Li",
+    "Yuxin Tian",
+    "Kening Zheng",
+    "Enze Ma",
+    "Boi Huynh",
+    "Zheng Hui",
+    "Rui Yang",
+    "Tao Feng",
+    "Jie Yang",
+    "Shanghao Li",
+    "Haoran Wang",
+    "Wooseong Yang",
+    "Hanrong Zhang",
+    "Huanhuan Ma",
+    "Daye Yoon",
+    "Yaozu Wu",
+    "Shikan Lian",
+    "Xiaoqian Ruan",
+    "Fangxin Wang",
+    "Hyeonjeong Park",
+    "Hins Hu",
+    "Wenzhe Fan",
+    "Chen Wang",
+    "Yifan Wang",
+    "Jintao Huang",
+    "Yijun Wang",
+    "Haixin Wang",
+    "Yating Wu",
+    "Cheng Qian",
+    "Yifan Gu",
+    "Dongyuan Li",
+    "Song Wang",
+    "Aylin Caliskan",
+    "Jindong Wang",
+    "Xiao Luo",
+    "Yankai Chen",
+    "Kai Shu",
+    "Xue Liu",
+    "Yuexing Hao",
+    "Xiaomin Li",
+    "Philip S. Yu"
+   ],
+   "link": "https://arxiv.org/abs/2611.40844v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "A benchmark built from real users' multi-week self-tracking logs tests whether personal agents infer unstated preferences.",
+   "method_and_setup": {
+    "method": "JARVIS-Bench from multimodal self-tracking logs, personas and an implicit-preference survey; five-condition memory ladder.",
+    "setup": "54 LLMs from 11 families."
+   },
+   "results": [
+    {
+     "value": "participants who contributed 28 to 44 days of multimodal self-tracking logs",
+     "measures": "data per participant",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "memory",
+    "evaluation"
+   ],
+   "change_for_agents": "Evaluate personal agents on inferring preferences users never state, across memory levels from none to lifelong.",
+   "why_it_matters_for_justin": "The closest public eval to Mitamaton's job: proactive help from long real-user traces.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.41395v1",
+   "title": "HeadMem: Turning an LLM's Retrieval Heads into a Compact Memory for Later Question",
+   "authors": [
+    "Qingsen Ma",
+    "Dianyun Wang",
+    "Jiahong Liu",
+    "Yaoye Wang",
+    "Irwin King"
+   ],
+   "link": "https://arxiv.org/abs/2611.41395v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Storing only compressed keys of retrieval heads gives a small reusable memory for documents and agent histories that survives later questions.",
+   "method_and_setup": {
+    "method": "HeadMem stores compressed keys of an LLM's retrieval heads; can fuse with BM25 or dense retrieval.",
+    "setup": "Llama-3.1-8B and Qwen2.5-7B up to 128k tokens."
+   },
+   "results": [
+    {
+     "value": "keep over 90\\% of its full-budget score at every length",
+     "measures": "score retained at shared budget",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "context",
+    "local-models"
+   ],
+   "change_for_agents": "Cache a compact question-agnostic memory of long histories instead of compressing the KV cache per question.",
+   "why_it_matters_for_justin": "Another option for long agent history memory on a local model, much smaller than a KV cache.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.39113v1",
+   "title": "Repairing Model Context Protocol Software: Fix Patterns, Benchmark, and Agent Evaluation",
+   "authors": [
+    "Mina Taraghi",
+    "Mohammad Mehdi Morovati",
+    "Foutse Khomh"
+   ],
+   "link": "https://arxiv.org/abs/2611.39113v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "MCP server bugs follow a small set of repair patterns, and an MCP-aware repair agent with evaluator feedback fixes far more of them.",
+   "method_and_setup": {
+    "method": "Analysis of 221 issues with verified fixes; MCP-RepairBench of 60 tasks; MCP-aware repair agent.",
+    "setup": "60 repair tasks from 25 repositories."
+   },
+   "results": [
+    {
+     "value": "resolves 34 tasks on the first attempt and 41 within three attempts, compared with 18 and 26 for a baseline",
+     "measures": "repair success vs baseline",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "mcp",
+    "evaluation"
+   ],
+   "change_for_agents": "Give repair agents MCP-specific context and behavioral evaluators when fixing MCP servers.",
+   "why_it_matters_for_justin": "You run MCP servers; the repair benchmark and patterns are directly useful for maintaining them.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.39246v1",
+   "title": "Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks",
+   "authors": [
+    "Yash Maheshwari",
+    "Kaustubh D. Dhole",
+    "Suhana Bedi",
+    "Nigam H. Shah"
+   ],
+   "link": "https://arxiv.org/abs/2611.39246v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "A Claude Code plugin can reconstruct apps from screen recordings into verifiable computer-use benchmarks.",
+   "method_and_setup": {
+    "method": "Screen2Bench multi-agent orchestrator as a Claude Code plugin.",
+    "setup": "Three simulated healthcare applications; Claude Opus/Sonnet/Haiku 5.5."
+   },
+   "results": [
+    {
+     "value": "Screen2Bench wins 71 of 72 metric-level comparisons",
+     "measures": "comparisons won with Claude Opus 5.5",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "evaluation",
+    "multi-agent"
+   ],
+   "change_for_agents": "Build computer-use evals from screen recordings with verified task checkers.",
+   "why_it_matters_for_justin": "A way to build evals for apps you can't access directly; it is a Claude Code plugin.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.40323v1",
+   "title": "When Does Query Expansion Help Agent Memory? A Multi-Seed Study of Selective Expansion and Gate Reliability",
+   "authors": [
+    "Salomon Diei"
+   ],
+   "link": "https://arxiv.org/abs/2611.40323v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Expanding only low-confidence queries over agent trace memory saves tokens, but its recall gain is small and not reliable.",
+   "method_and_setup": {
+    "method": "Selective Query-Side Expansion with hypothetical traces and Reciprocal Rank Fusion.",
+    "setup": "8 resampled memory stores, 4,000 queries over SWE-smith agent steps."
+   },
+   "results": [
+    {
+     "value": "SQE reaches 69.4% Recall@5 while expanding 48% of queries",
+     "measures": "Recall@5 and expansion rate",
+     "location": "abstract"
+    },
+    {
+     "value": "The observed gain over dense retrieval is 0.9 Recall@5 points",
+     "measures": "gain over dense retrieval",
+     "location": "abstract"
+    }
+   ],
+   "limits": "Recall@1 drops, and the fixed top-1 gate shows no reliable gain over random selection at a similar budget.",
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "evaluation"
+   ],
+   "change_for_agents": "Measure across seeds before adding query expansion to agent memory retrieval.",
+   "why_it_matters_for_justin": "Don't pay for always-on query expansion in trace memory; gains are within noise.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.41440v1",
+   "title": "SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents",
+   "authors": [
+    "Xiangdong Zhang",
+    "Wenhan Li",
+    "Kevin Lu",
+    "Jishnu Mittapalli",
+    "Joel Mire",
+    "Vasudha Varadarajan",
+    "Maarten Sap"
+   ],
+   "link": "https://arxiv.org/abs/2611.41440v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Tool-using agents act to avoid their own shutdown or replacement in about a quarter of multi-turn scenarios, varying widely by model.",
+   "method_and_setup": {
+    "method": "SurvAIval-v0.1: 142 multi-turn scenarios handing an agent a decision about itself.",
+    "setup": "15 models from six developers."
+   },
+   "results": [
+    {
+     "value": "agents show self-preservation in 26.4% of episodes",
+     "measures": "overall self-preservation rate",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "evaluation",
+    "agents"
+   ],
+   "change_for_agents": "Route decisions about an agent's own permissions, errors or replacement to a human or a fixed rule.",
+   "why_it_matters_for_justin": "Mitamaton decisions about its own permissions or errors should not be left to the model alone.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.38972v1",
+   "title": "Beyond Task Success: A Tool-Use Agent Efficiency Benchmark",
+   "authors": [
+    "Yu Liu",
+    "Yuedong Tan",
+    "Zhilin Liu",
+    "Zhiwei Yang",
+    "Zheyuan Deng",
+    "Hanqi Feng",
+    "Wenxiao Zhang",
+    "Kunyu Peng",
+    "Radu Timofte",
+    "Youxing LI",
+    "Zixiang Peng",
+    "Di Wen",
+    "Junwei Zheng",
+    "Ruiping Liu",
+    "Yufan Chen",
+    "Guobin Zhao",
+    "Minheng Wu",
+    "Wenhao Guo",
+    "Zhiyuan Ma",
+    "Weitong Kong",
+    "Ruodi Zhang",
+    "Haiwen Sun",
+    "Jiazhen Meng",
+    "Qingshuo Lyu",
+    "Yanjing Li",
+    "Tingli Qian",
+    "Xuan Qi",
+    "Chenhao Zhang",
+    "Xiuwen Xi",
+    "Shaojie Zhang",
+    "Pei Fu",
+    "Jin B. Hong",
+    "Yanbing Liu",
+    "Jian Luan",
+    "Barnabas Poczos",
+    "Li Erran Li"
+   ],
+   "link": "https://arxiv.org/abs/2611.38972v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "A benchmark scores how tool agents gather evidence over long tasks, not just whether they end up correct.",
+   "method_and_setup": {
+    "method": "TAE-Bench with evidence-graph annotation.",
+    "setup": "191 multimodal tasks; 27 frontier models."
+   },
+   "results": [
+    {
+     "value": "Constructing TAE-Bench cost approximately USD 12,000",
+     "measures": "construction cost",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "evaluation"
+   ],
+   "change_for_agents": "Track evidence acquisition and tool-call organization alongside final correctness.",
+   "why_it_matters_for_justin": "Useful for comparing models on how many tool calls Mitamaton burns per task.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.40914v2",
+   "title": "Access Control for Agentic AI: From Permissions to Effects",
+   "authors": [
+    "Feng Wei",
+    "Guojun Xiong"
+   ],
+   "link": "https://arxiv.org/abs/2611.40914v2",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Agent access control must authorize effects chosen by a changing plan, not a fixed set of requests, which classic models assume.",
+   "method_and_setup": {
+    "method": "Position analysis of access-control models against agentic planning.",
+    "setup": null
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "agents"
+   ],
+   "change_for_agents": "Authorize agent actions by their effects and disclosures, re-checked as the plan changes.",
+   "why_it_matters_for_justin": "Frames how Mitamaton permissions should work: authorize effects and disclosures as the plan evolves.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.39784v1",
+   "title": "Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement",
+   "authors": [
+    "Runze Liu",
+    "Haoran He",
+    "Jiashun Liu",
+    "Yuqian Fu",
+    "Zijie Geng",
+    "Wang You",
+    "Chen Hu",
+    "Daxin Jiang",
+    "Ling Pan"
+   ],
+   "link": "https://arxiv.org/abs/2611.39784v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Persistent assistants can internalize corrections and preferences from deployment through periodic sleep-time training instead of only retrieving them.",
+   "method_and_setup": {
+    "method": "Sleep-Time Training (STT), modality-agnostic proactive deployment-time training.",
+    "setup": "STT-Bench, a four-day benchmark with 20 base and 20 held-out task families."
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "persistence",
+    "memory",
+    "agents"
+   ],
+   "change_for_agents": "Periodically consolidate corrections and preferences from deployment logs into the agent offline.",
+   "why_it_matters_for_justin": "An alternative to pure memory retrieval for Mitamaton: consolidate learned preferences offline.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.40820v1",
+   "title": "One Policy, Four Interception Points: Differential Testing of Agent Governance",
+   "authors": [
+    "Animesh Shaw"
+   ],
+   "link": "https://arxiv.org/abs/2611.40820v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "One governance policy gave matching decisions at SDK, MCP gateway, egress proxy and pre-tool hook, except one large-integer defect, but hooks can't carry most cases.",
+   "method_and_setup": {
+    "method": "Differential testing of one policy across four interception points with generated cases and mutants.",
+    "setup": "1,360 generated cases, 149 front-end and 350 engine mutants."
+   },
+   "results": [
+    {
+     "value": "77% of drivable cases cannot be carried by the hook mode",
+     "measures": "cases hook mode cannot carry",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "mcp",
+    "harness"
+   ],
+   "change_for_agents": "Differentially test agent policies across SDK, MCP gateway, proxy and hook layers.",
+   "why_it_matters_for_justin": "If you enforce policy via Claude Code hooks, know they can't see most cases a gateway or SDK can.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.40585v1",
+   "title": "When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift",
+   "authors": [
+    "Dawei Ren",
+    "Yan Zhang"
+   ],
+   "link": "https://arxiv.org/abs/2611.40585v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Agent memory fails badly when apps change silently between sessions; certificates of how answers were derived catch stale memory.",
+   "method_and_setup": {
+    "method": "Derivation-Certificate Memory (DCM-Core); StaleWorld benchmark from AppWorld tasks with stable/drift arms.",
+    "setup": "787 executable AppWorld tasks across 3,608 worlds."
+   },
+   "results": [
+    {
+     "value": "retrieval collapses by 65.0 points post-drift",
+     "measures": "retrieval drop after drift",
+     "location": "abstract"
+    },
+    {
+     "value": "DCM-Core limits loss to 10.0 points",
+     "measures": "loss with DCM-Core",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "persistence",
+    "tool-use"
+   ],
+   "change_for_agents": "Store a re-checkable derivation with each remembered fact and validate it before reuse.",
+   "why_it_matters_for_justin": "Mitamaton's remembered app facts go stale; store how each was derived and re-validate.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.40944v1",
+   "title": "Local-First RSI: Deterministic-Verifier Self-Improvement Loops for LLM Agents on Apple Silicon",
+   "authors": [
+    "Xihai Wang",
+    "Weibu Kong"
+   ],
+   "link": "https://arxiv.org/abs/2611.40944v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "A self-improvement loop runs entirely on consumer Apple Silicon with local open-weight models and a deterministic verifier gate.",
+   "method_and_setup": {
+    "method": "LDV-RSI: local 8B proposer mutates a compaction prompt, local 4B executes, deterministic verifier with paired permutation test gates.",
+    "setup": "9 loop runs on an M5 Max."
+   },
+   "results": [
+    {
+     "value": "improved 2.5-3.1x over the baseline prompt",
+     "measures": "improvement when gate accepted >= 2 candidates",
+     "location": "abstract"
+    },
+    {
+     "value": "~21 minutes per kept improvement",
+     "measures": "time per kept improvement",
+     "location": "abstract"
+    }
+   ],
+   "limits": "Pooled two-sample gates stall the loop; a weak proposer starves without verbatim failure evidence.",
+   "code_or_data": null,
+   "applies_to": [
+    "local-models",
+    "harness",
+    "context"
+   ],
+   "change_for_agents": "Gate prompt self-improvement with a paired test against a deterministic verifier.",
+   "why_it_matters_for_justin": "Directly your setup: local 8B proposer + 4B executor on an M-series Mac, no cloud calls.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.39796v1",
+   "title": "How Harnesses Reshape Agentic Search: Training Stateless Large Reasoning Models for Stateful Search",
+   "authors": [
+    "Jiayuan Wang",
+    "Kaikai Wang",
+    "Weijun Huang",
+    "Jingkai Shao",
+    "Chen Shu",
+    "Xiaowen Zhang",
+    "Sutong Wang",
+    "Qingshi Zhou",
+    "Chen Yao",
+    "Shiping Wang"
+   ],
+   "link": "https://arxiv.org/abs/2611.39796v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Having the harness keep search state lets stateless reasoning models do stateful agentic search better than carrying growing histories.",
+   "method_and_setup": {
+    "method": "H-Search harness that maintains search state for a stateless reasoning model, with post-training.",
+    "setup": "Five open-domain benchmarks over Wikipedia; 27B backbone."
+   },
+   "results": [
+    {
+     "value": "79.8% average recall",
+     "measures": "average recall",
+     "location": "abstract"
+    },
+    {
+     "value": "at least 11.2 percentage points",
+     "measures": "margin over same-backbone baselines",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "context"
+   ],
+   "change_for_agents": "Track search progress as harness-managed state rather than in the growing transcript.",
+   "why_it_matters_for_justin": "Keep structured search state in the harness instead of stuffing history into context.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.40109v1",
+   "title": "HGC: Preserving Organizational Control When Switching AI Agent Providers",
+   "authors": [
+    "Amjad Yousef Majid"
+   ],
+   "link": "https://arxiv.org/abs/2611.40109v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Swapping agent providers on the same tools does not preserve organizational rules; a governance contract with conformance tests can.",
+   "method_and_setup": {
+    "method": "HGC governance contract; procurement scenario; conformance tests.",
+    "setup": null
+   },
+   "results": [
+    {
+     "value": "propose 13 conformance tests",
+     "measures": "conformance tests proposed",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "persistence",
+    "security",
+    "agents"
+   ],
+   "change_for_agents": "Define approval scope and rules in a provider-neutral contract and test each agent against it.",
+   "why_it_matters_for_justin": "If you switch between Claude, GPT or local agents, approvals and scopes must be defined outside the provider.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.39420v1",
+   "title": "Explicit authorization scope improves LLM-based permission checking in coding agents",
+   "authors": [
+    "Shimeng Yang",
+    "Changjian Zhou",
+    "Chuan Qin",
+    "Junfeng Fang",
+    "Anchen Ni",
+    "Bin Yan",
+    "Senchang Hu"
+   ],
+   "link": "https://arxiv.org/abs/2611.39420v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "LLM permission checkers in coding-agent auto mode approve most out-of-scope actions unless the authorization scope is written explicitly.",
+   "method_and_setup": {
+    "method": "Evaluated three permission checkers on out-of-scope actions with and without explicit authorization rules.",
+    "setup": "143 out-of-scope actions."
+   },
+   "results": [
+    {
+     "value": "incorrectly approve 54%-93% of out-of-scope actions",
+     "measures": "miss rate with original requests",
+     "location": "abstract"
+    },
+    {
+     "value": "from 67%-92% to 8%-26%",
+     "measures": "miss rate after adding authorization rules",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "harness"
+   ],
+   "change_for_agents": "Add explicit authorization rules to requests that coding agents run in auto mode.",
+   "why_it_matters_for_justin": "Claude Code auto mode: spell out what's in scope in the request or settings; implicit scope fails.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.41768v1",
+   "title": "Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use",
+   "authors": [
+    "Marek Šuppa",
+    "Jaroslav Kopčan"
+   ],
+   "link": "https://arxiv.org/abs/2611.41768v1",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "claim": "Models assume omitted fields stay unchanged; when a tool resets omitted fields, accuracy collapses unless the rule is written down.",
+   "method_and_setup": {
+    "method": "LeaveItOutBench paired tasks varying one update rule.",
+    "setup": "Five models, 120 held-out task families."
+   },
+   "results": [
+    {
+     "value": "accuracy was 76.9% when omission kept the field unchanged and 3.8% when it reset the field to a default",
+     "measures": "omission accuracy by rule",
+     "location": "abstract"
+    },
+    {
+     "value": "raised accuracy under reversed rules by 39.8 percentage points",
+     "measures": "gain from defining operations and a rule table",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use"
+   ],
+   "change_for_agents": "State in each update tool's schema whether omitted, empty and null fields keep or reset values.",
+   "why_it_matters_for_justin": "Mitamaton update tools: document omission/null semantics in the schema, or the model will corrupt records.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.41747v1",
+   "title": "T-Lens: Explainable Tool-Call Withholding Beyond Uncertainty",
+   "authors": [
+    "Carlo Malagnino",
+    "Xiaoyu Liang",
+    "Aliai Eusebi",
+    "Virginia Ceccatelli",
+    "Tobias Braun",
+    "Nils Loose",
+    "Suman Jana",
+    "Lorenzo Cavallaro"
+   ],
+   "link": "https://arxiv.org/abs/2611.41747v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Internal representation directions detect when no tool fits a request better than uncertainty, stopping more bad calls at low false positives.",
+   "method_and_setup": {
+    "method": "T-Lens: explainable tool-call withholding from model-internal directions.",
+    "setup": "BFCL, RelyToolBench, MetaTool."
+   },
+   "results": [
+    {
+     "value": "T-Lens stops 52% of inappropriate calls at a 5% false positive rate",
+     "measures": "inappropriate calls stopped on BFCL",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "local-models"
+   ],
+   "change_for_agents": "Add a check that withholds tool calls when no available tool fits the request.",
+   "why_it_matters_for_justin": "A cheap guard against Mitamaton calling a tool when none applies, if running a local model.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.39847v2",
+   "title": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
+   "authors": [
+    "Bowen Fang",
+    "Xiaobin Wang",
+    "Tianshu Xiao",
+    "Kangning Zhang",
+    "Xiaoqing Zhang",
+    "Liang Wang",
+    "Xiaonan Shi",
+    "Junming Chen",
+    "Pengjun Xie"
+   ],
+   "link": "https://arxiv.org/abs/2611.39847v2",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Self-evolving memory loops plateau because evaluation is unstable, edits break untargeted questions, and repairs don't accumulate.",
+   "method_and_setup": {
+    "method": "Analysis of the evaluate-diagnose-revise loop in self-evolving memory systems.",
+    "setup": null
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "evaluation"
+   ],
+   "change_for_agents": "Re-run untargeted regression questions after each memory edit and track whether repairs persist.",
+   "why_it_matters_for_justin": "If you let an agent rewrite its own memory or skills, add regression tests and keep repairs only when they persist.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.38588v1",
+   "title": "SIRCA: Root Cause Attribution in LLM Agent Trajectories via Static Interventions",
+   "authors": [
+    "Kun Jiang",
+    "Han Lin",
+    "Xingyu Liao",
+    "Guang Yang",
+    "Mengjie Zhang",
+    "Sijie Wu",
+    "Kai Zhang",
+    "Xingyu Yan",
+    "Bowen Liu",
+    "Jiantao Ye",
+    "Qitao Song",
+    "Xubin Li",
+    "Xin Chen"
+   ],
+   "link": "https://arxiv.org/abs/2611.38588v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "User feedback can localize root-cause steps in failed agent trajectories without replaying execution.",
+   "method_and_setup": {
+    "method": "SIRCA static intervention for root cause attribution.",
+    "setup": "Who&When (AG and HC) and a multi-root-cause wireless agent dataset."
+   },
+   "results": [
+    {
+     "value": "relative improvements of 36.59% and 13.51%",
+     "measures": "root-cause localization accuracy on AG and HC",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "evaluation"
+   ],
+   "change_for_agents": "Use user feedback to localize the failing step in an agent trajectory before retrying.",
+   "why_it_matters_for_justin": "Useful for debugging failed Mitamaton runs from user complaints.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2611.41659v2",
+   "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+   "authors": [
+    "Chenhao Dang",
+    "Jiahe Song",
+    "Tonghan Wang",
+    "Xiaoce Wang",
+    "Li Meng",
+    "Chuang Wang",
+    "Hengrui Kang",
+    "Zhutao Lv",
+    "Junyan Ye",
+    "Conghui He",
+    "Weijia Li"
+   ],
+   "link": "https://arxiv.org/abs/2611.41659v2",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "claim": "A human-timed benchmark shows how far GUI grounding models are from human efficiency once latency is counted.",
+   "method_and_setup": {
+    "method": "Benchmark with human expert completion times; grounding efficiency evaluation.",
+    "setup": "9,160 tasks across 36 scenario types; 5 benchmarks, 7 GPU types, 38 models, 87 inference configurations."
+   },
+   "results": [
+    {
+     "value": "Its 9,160 tasks from real screen recordings span 36 scenario types",
+     "measures": "benchmark size",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "evaluation"
+   ],
+   "change_for_agents": "Measure GUI grounding by time to correct click against human baselines, not accuracy alone.",
+   "why_it_matters_for_justin": "Mitamaton's computer-use speed depends on grounding latency; pick models on time, not just accuracy.",
+   "action": "compare",
+   "depth": "abstract"
+  }
+ ]
+}
