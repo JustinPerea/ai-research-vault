@@ -1,5 +1,149 @@
 [
   {
+    "id": "arxiv:2612.05657",
+    "url": "https://arxiv.org/abs/2612.05657",
+    "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.05645",
+    "url": "https://arxiv.org/abs/2612.05645",
+    "title": "E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.05129",
+    "url": "https://arxiv.org/abs/2612.05129",
+    "title": "Mem-$\\infty$: Test-time Evolving Memory Embedding Models",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.06285",
+    "url": "https://arxiv.org/abs/2612.06285",
+    "title": "FireAnt: Efficient on-device agentic phone control",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.05556",
+    "url": "https://arxiv.org/abs/2612.05556",
+    "title": "DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.04441",
+    "url": "https://arxiv.org/abs/2612.04441",
+    "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.04874",
+    "url": "https://arxiv.org/abs/2612.04874",
+    "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.05071",
+    "url": "https://arxiv.org/abs/2612.05071",
+    "title": "Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.04826",
+    "url": "https://arxiv.org/abs/2612.04826",
+    "title": "OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.04831",
+    "url": "https://arxiv.org/abs/2612.04831",
+    "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.04946",
+    "url": "https://arxiv.org/abs/2612.04946",
+    "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.05227",
+    "url": "https://arxiv.org/abs/2612.05227",
+    "title": "PandaProbe: Agents That Learn from Mistakes by Revising Their Own Rules",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.04613",
+    "url": "https://arxiv.org/abs/2612.04613",
+    "title": "Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.05593",
+    "url": "https://arxiv.org/abs/2612.05593",
+    "title": "PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in Agentic AI",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.06122",
+    "url": "https://arxiv.org/abs/2612.06122",
+    "title": "Drift Monitor: Calling a Smarter Model Only When a Cheaper Agent Drifts",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.04727",
+    "url": "https://arxiv.org/abs/2612.04727",
+    "title": "Residual-Guided Model Selection for Terminal-Based Coding Agents",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.06137",
+    "url": "https://arxiv.org/abs/2612.06137",
+    "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.04470",
+    "url": "https://arxiv.org/abs/2612.04470",
+    "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.04571",
+    "url": "https://arxiv.org/abs/2612.04571",
+    "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.05288",
+    "url": "https://arxiv.org/abs/2612.05288",
+    "title": "Perdura: The Model Decides, the Runtime Keeps State",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.04590",
+    "url": "https://arxiv.org/abs/2612.04590",
+    "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.05422",
+    "url": "https://arxiv.org/abs/2612.05422",
+    "title": "GAPMem: Boundary-First Graph-Constrained Preference Memory Formation for Personalized LLM Agents",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.05100",
+    "url": "https://arxiv.org/abs/2612.05100",
+    "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
+    "date_covered": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.04978",
+    "url": "https://arxiv.org/abs/2612.04978",
+    "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
+    "date_covered": "2026-12-04"
+  },
+  {
     "id": "arxiv:2612.02758",
     "url": "https://arxiv.org/abs/2612.02758",
     "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
