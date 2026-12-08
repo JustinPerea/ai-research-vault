@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-07T06:11:20Z",
- "previous_run": "2026-12-06T20:05:01Z",
+ "last_run": "2026-12-08T06:07:50Z",
+ "previous_run": "2026-12-07T06:11:20Z",
  "seen": {
   "anthropic-news:ai-for-science-expands-foundations-research-institutions": "2026-10-29",
   "anthropic-news:alignment-assessment-ukaisi": "2026-10-27",
@@ -66,6 +66,7 @@
   "claude-code-releases:466942621": "2026-12-06",
   "claude-code-releases:468155424": "2026-12-06",
   "claude-code-releases:469465747": "2026-12-06",
+  "claude-code-releases:472796646": "2026-12-08",
   "claude-platform:04ae8206040820a5": "2026-12-06",
   "claude-platform:054c722fee72ca4e": "2026-10-30",
   "claude-platform:080aae68e654cc26": "2026-11-10",
@@ -232,6 +233,7 @@
   "openai-changelog:2026-11-24:833523a6ddc8de8d": "2026-11-25",
   "openai-changelog:2026-12-03:3a70a6f30a310df5": "2026-12-06",
   "openai-changelog:2026-12-04:9063139d091ca980": "2026-12-06",
+  "openai-changelog:2026-12-06:58fbc2c5c2f12eb4": "2026-12-08",
   "openai-news:https://openai.com/business/customer-stories/amplitude": "2026-11-13",
   "openai-news:https://openai.com/business/customer-stories/clay-plugins-openai": "2026-11-25",
   "openai-news:https://openai.com/business/customer-stories/godaddy": "2026-12-06",
@@ -399,12 +401,15 @@
   "openrouter-blog:https://openrouter.ai/blog/tutorials/context-rot/": "2026-12-06",
   "openrouter-blog:https://openrouter.ai/blog/tutorials/extract-tables-from-pdf-llm/": "2026-10-29",
   "openrouter-blog:https://openrouter.ai/blog/tutorials/how-to-benchmark-llms/": "2026-11-12",
+  "openrouter-blog:https://openrouter.ai/blog/tutorials/llm-api-key-leaked/": "2026-12-08",
   "openrouter-blog:https://openrouter.ai/blog/tutorials/llm-api-rate-limits/": "2026-11-11",
   "openrouter-blog:https://openrouter.ai/blog/tutorials/llm-cost-per-customer/": "2026-12-06",
+  "openrouter-blog:https://openrouter.ai/blog/tutorials/llm-refusal-fallback/": "2026-12-08",
   "openrouter-blog:https://openrouter.ai/blog/tutorials/prevent-prompt-injection/": "2026-10-29",
   "openrouter-blog:https://openrouter.ai/blog/tutorials/rag-evaluation/": "2026-12-07",
   "openrouter-blog:https://openrouter.ai/blog/tutorials/reduce-token-usage-ai-agents/": "2026-12-06",
   "openrouter-blog:https://openrouter.ai/blog/tutorials/reranking-rag/": "2026-11-13",
+  "openrouter-blog:https://openrouter.ai/blog/tutorials/semantic-caching/": "2026-12-08",
   "openrouter-blog:https://openrouter.ai/blog/tutorials/structured-output-llm/": "2026-11-11",
   "openrouter-blog:https://openrouter.ai/blog/tutorials/text-to-sql-agent/": "2026-12-06",
   "supabase-changelog:53230-correlated-logs": "2026-11-12",
@@ -516,6 +521,7 @@
   "vercel-changelog:https://vercel.com/changelog/vercel-tracing-is-now-generally-available": "2026-11-07",
   "vercel-changelog:https://vercel.com/changelog/virtual-models-now-available-on-ai-gateway": "2026-10-29",
   "vercel-changelog:https://vercel.com/changelog/websocket-support-is-now-generally-available": "2026-10-21",
+  "vercel-changelog:https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits": "2026-12-08",
   "vercel-changelog:https://vercel.com/changelog/workflow-writes-now-use-websockets-on-vercel": "2026-11-10",
   "vercel-changelog:https://vercel.com/changelog/workflows-speculative-execution": "2026-11-26"
  }
