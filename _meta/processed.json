@@ -1,5 +1,245 @@
 [
   {
+    "id": "arxiv:2612.08011",
+    "url": "https://arxiv.org/abs/2612.08011",
+    "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.08227",
+    "url": "https://arxiv.org/abs/2612.08227",
+    "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.08291",
+    "url": "https://arxiv.org/abs/2612.08291",
+    "title": "When to Write, Revise, and Retire: Asset Lifecycle Management for LLM Agents",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.08369",
+    "url": "https://arxiv.org/abs/2612.08369",
+    "title": "Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.08451",
+    "url": "https://arxiv.org/abs/2612.08451",
+    "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.08556",
+    "url": "https://arxiv.org/abs/2612.08556",
+    "title": "GUI-Geass: Reducing the Cost of GUI Agents via Region-of-Interest Observation",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.08648",
+    "url": "https://arxiv.org/abs/2612.08648",
+    "title": "Retry, Repeat or Quit: What Small Local Agents Do After a Tool Call Fails",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.08683",
+    "url": "https://arxiv.org/abs/2612.08683",
+    "title": "Universal Neuralese: Cross-Family KV-Cache Communication for Multi-Agent LLM Swarms",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.08826",
+    "url": "https://arxiv.org/abs/2612.08826",
+    "title": "PIPA: Profile-Inferred Personalization Adaptation for Proactive Agent",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.08852",
+    "url": "https://arxiv.org/abs/2612.08852",
+    "title": "Specialize by Subtraction: Deployment-Specific Configuration of Coding Agents",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.09085",
+    "url": "https://arxiv.org/abs/2612.09085",
+    "title": "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.09365",
+    "url": "https://arxiv.org/abs/2612.09365",
+    "title": "VerbaOnto: Quote-Pinned Review Decisions for LLM-Built Agent Ontologies",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.09750",
+    "url": "https://arxiv.org/abs/2612.09750",
+    "title": "Equip, Don't Replace: Query-Time Memory Organisation with Retrieval as a Tool",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.09954",
+    "url": "https://arxiv.org/abs/2612.09954",
+    "title": "More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.10269",
+    "url": "https://arxiv.org/abs/2612.10269",
+    "title": "Relay-Router: A Model Routing System for Real-World Agents",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.10557",
+    "url": "https://arxiv.org/abs/2612.10557",
+    "title": "Setting, Topic, Target, and Goal: Modeling Contextual Applicability for Preference Memory Retrieval in LLM Agents",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.11614",
+    "url": "https://arxiv.org/abs/2612.11614",
+    "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.11711",
+    "url": "https://arxiv.org/abs/2612.11711",
+    "title": "Action Decision Models for Computer Use",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.08340",
+    "url": "https://arxiv.org/abs/2612.08340",
+    "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.08565",
+    "url": "https://arxiv.org/abs/2612.08565",
+    "title": "How Do Developers Refactor Agents? Types, Technical Debt, and Effects in LangGraph Systems",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.08592",
+    "url": "https://arxiv.org/abs/2612.08592",
+    "title": "Evaluating Permission Control in LLM Agents: Definitions, Benchmarks, Measurement Validity, and Metrics",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.08599",
+    "url": "https://arxiv.org/abs/2612.08599",
+    "title": "Mega-Prompt: Declarative Context Assembly",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.08860",
+    "url": "https://arxiv.org/abs/2612.08860",
+    "title": "Vigil: Automating Symbolic Verification for Mobile GUI Agents",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.09027",
+    "url": "https://arxiv.org/abs/2612.09027",
+    "title": "Sentinel: Vetting Agent Skills at the NLIP Tool Boundary",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.09291",
+    "url": "https://arxiv.org/abs/2612.09291",
+    "title": "Trace Triage: Learning to Route Recovery for Failed Agent Executions",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.09306",
+    "url": "https://arxiv.org/abs/2612.09306",
+    "title": "Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.09477",
+    "url": "https://arxiv.org/abs/2612.09477",
+    "title": "RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.09551",
+    "url": "https://arxiv.org/abs/2612.09551",
+    "title": "I Told You Not To: Coding Agents Break Owner Rules They Can Still See",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.10222",
+    "url": "https://arxiv.org/abs/2612.10222",
+    "title": "Building a Contract-Guided Agent for Big Data at ByteDance: Evidence, Plans, and Verified Outcomes",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.10320",
+    "url": "https://arxiv.org/abs/2612.10320",
+    "title": "Different Strokes for Different Folks: Memory Transformation Routing for LLM Agents",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.10809",
+    "url": "https://arxiv.org/abs/2612.10809",
+    "title": "When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.10884",
+    "url": "https://arxiv.org/abs/2612.10884",
+    "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.08318",
+    "url": "https://arxiv.org/abs/2612.08318",
+    "title": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.09352",
+    "url": "https://arxiv.org/abs/2612.09352",
+    "title": "B-Skill: Training an LLM to Generate Agent Skills Through Bayesian Updating",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.09903",
+    "url": "https://arxiv.org/abs/2612.09903",
+    "title": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.10794",
+    "url": "https://arxiv.org/abs/2612.10794",
+    "title": "When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.11030",
+    "url": "https://arxiv.org/abs/2612.11030",
+    "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.09699",
+    "url": "https://arxiv.org/abs/2612.09699",
+    "title": "Splice Editor: Co-Designing Inference and Training for Agents That Write Code in Edits",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.08482",
+    "url": "https://arxiv.org/abs/2612.08482",
+    "title": "False Completion After Failed Tool Actions: A Matched World-State Study",
+    "date_covered": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.10360",
+    "url": "https://arxiv.org/abs/2612.10360",
+    "title": "A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference",
+    "date_covered": "2026-12-08"
+  },
+  {
     "id": "arxiv:2612.06323",
     "url": "https://arxiv.org/abs/2612.06323",
     "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",

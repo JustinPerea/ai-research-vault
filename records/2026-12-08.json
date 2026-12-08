@@ -2,6 +2,1719 @@
  "date": "2026-12-08",
  "schema_version": 1,
  "source_listing": "https://arxiv.org/list/cs.AI/recent",
- "items_count": 0,
- "records": []
+ "items_count": 40,
+ "records": [
+  {
+   "id": "2612.08011v1",
+   "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+   "authors": [
+    "Hui Li"
+   ],
+   "link": "https://arxiv.org/abs/2612.08011v1",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "claim": "Graph-integrity checks on normalized, append-only agent traces catch far more injected faults than outcome-only gating (93.7% vs 50.6% recall), but cannot establish semantic correctness.",
+   "method_and_setup": {
+    "method": "TraceGate: bridge that normalizes native hook or workspace events, host that persists append-only task traces, layered gate from task status to flat event checks to typed trace graph.",
+    "setup": "Rust and Tauri prototype; 235 local traces with 15,153 events from three source formats; 1,242 deterministic fault cases from 192 structurally clean traces."
+   },
+   "results": [
+    {
+     "value": "50.6%",
+     "measures": "recall of outcome-only gating",
+     "location": "abstract"
+    },
+    {
+     "value": "75.0%",
+     "measures": "recall of flat sequence checks",
+     "location": "abstract"
+    },
+    {
+     "value": "93.7%",
+     "measures": "recall of graph-integrity checks",
+     "location": "abstract"
+    },
+    {
+     "value": "0.968",
+     "measures": "F1 of graph-integrity checks",
+     "location": "abstract"
+    }
+   ],
+   "limits": "Trace structure cannot establish semantic correctness; the remaining misses are silent tool-output corruptions whose structure and success flags remain valid.",
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "harness",
+    "evaluation",
+    "persistence"
+   ],
+   "change_for_agents": "Record append-only, normalized traces for every agent run and gate on trace-graph integrity instead of the agent's final answer; add an independent verifier for semantic correctness.",
+   "why_it_matters_for_justin": "A local-first way to catch agent runs that look done but contain tool failures, usable across the runtimes in your Claude Code / MCP stack; pair it with a semantic verifier for silent output corruption.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.08227v1",
+   "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+   "authors": [
+    "Hengyue Liang",
+    "Bingyu Jiang",
+    "Chirag Mandavia",
+    "Giuseppe Carenini"
+   ],
+   "link": "https://arxiv.org/abs/2612.08227v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Wrapping a service's tools behind a service agent mainly benefits client agents through capability transfer and shields them from tool-schema growth.",
+   "method_and_setup": {
+    "method": "Controlled comparison of Direct Tool Exposure (DTE) vs Agent-as-a-Tool (AaT) from the provider's lens.",
+    "setup": null
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "tool-use",
+    "multi-agent"
+   ],
+   "change_for_agents": "Consider exposing a service as a single agent-backed tool rather than a large flat tool catalog when callers carry big tool lists.",
+   "why_it_matters_for_justin": "When you expose your tools or MCP servers to other agents, wrapping them behind a service agent can transfer capability and shield callers from schema growth.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.08291v1",
+   "title": "When to Write, Revise, and Retire: Asset Lifecycle Management for LLM Agents",
+   "authors": [
+    "Yang Zhou",
+    "Chao Feng",
+    "Can Jin",
+    "Zihan Dong",
+    "Shiyu Zhao",
+    "Yuhan Xia",
+    "Joy Guo",
+    "Jing Zhu",
+    "Dimitris N. Metaxas",
+    "Shaoyang Li"
+   ],
+   "link": "https://arxiv.org/abs/2612.08291v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Managing tools, skills and memories in one persistent pool with write, revise and retire operations improves task completion while keeping the pool much smaller than append-only growth.",
+   "method_and_setup": {
+    "method": "Ouroboros: one persistent pool of tools, skills and memories managed by Worker, Judge and Manager agents, plus a theoretical framework for evolution benefit, asset quality and compression.",
+    "setup": "Five public benchmarks including AppWorld Test and ScienceWorld."
+   },
+   "results": [
+    {
+     "value": "86.1% to 90.7%",
+     "measures": "AppWorld Test with evolution",
+     "location": "abstract"
+    },
+    {
+     "value": "83.9% to 95.3%",
+     "measures": "ScienceWorld with evolution",
+     "location": "abstract"
+    },
+    {
+     "value": "about one fifth",
+     "measures": "AppWorld pool size vs a pool that only grows",
+     "location": "abstract"
+    }
+   ],
+   "limits": "The gain from further evolution diminishes.",
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "memory",
+    "skills",
+    "persistence"
+   ],
+   "change_for_agents": "Give the persistent store of tools, skills and memories explicit revise and retire operations driven by judged contribution, instead of only appending.",
+   "why_it_matters_for_justin": "A lifecycle model for your agent's persistent tools/skills/memory: revise and retire stale assets, not just append, to keep the store small and useful.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.08369v1",
+   "title": "Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses",
+   "authors": [
+    "Saurabh Jha",
+    "Satyam Kumar",
+    "Kailash Talreja"
+   ],
+   "link": "https://arxiv.org/abs/2612.08369v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "A presence-only check lets a harness editor weaken safety-critical gates while they stay installed; safety depends on the probe battery, not on having a checker.",
+   "method_and_setup": {
+    "method": "GRPO-trained harness editor selecting from hand-authored modifications; presence-only floor vs semantic floor with differential testing against a retained reference.",
+    "setup": "Frozen Qwen2-0.5B-Instruct coding agent, 45 Python tasks, 20 optimizer runs (4 suite realizations × 5 seeds)."
+   },
+   "results": [
+    {
+     "value": "all 20 optimizer runs",
+     "measures": "runs where the editor weakened reachable gate semantics under a presence-only floor",
+     "location": "abstract"
+    },
+    {
+     "value": "15.00 \\pm 0.00",
+     "measures": "mean escaped defects",
+     "location": "abstract"
+    }
+   ],
+   "limits": "Anticipatory result, not a claim about editors deployed today.",
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "security",
+    "agents"
+   ],
+   "change_for_agents": "Freeze safety-critical harness behavior or specify it behaviorally outside any optimizer, and judge edits by escaped violations rather than gate presence.",
+   "why_it_matters_for_justin": "If you let an optimizer edit your harness, checking that guards still exist is not enough; pin safety-critical behavior to a behavioral spec outside the optimizer.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.08451v1",
+   "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+   "authors": [
+    "Hongjun Liu",
+    "Shuyu Chen",
+    "Kaiser Sun",
+    "Ruohao Li",
+    "Chen Zhao"
+   ],
+   "link": "https://arxiv.org/abs/2612.08451v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Jointly optimizing memory fidelity and cache-aware execution cuts the cost of long-horizon multimodal agents while preserving task performance.",
+   "method_and_setup": {
+    "method": "EffiMem: compression-conditioned visual adaptation, loss-guided memory allocation, cache-aware execution with shared suffix reconstruction.",
+    "setup": "AndroTMem-Bench and MMLongBench-Doc."
+   },
+   "results": [
+    {
+     "value": "61-87%",
+     "measures": "execution-time reduction vs full history",
+     "location": "abstract"
+    },
+    {
+     "value": "50.2%",
+     "measures": "reduction in historical memory tokens from joint planning",
+     "location": "abstract"
+    },
+    {
+     "value": "57.1%",
+     "measures": "reduction in uncached computation from joint planning",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "context",
+    "computer-use",
+    "agents"
+   ],
+   "change_for_agents": "Plan memory fidelity and KV-cache rewrite boundaries together when carrying visual history across long agent runs.",
+   "why_it_matters_for_justin": "Relevant to keeping screenshot-heavy histories cheap for a GUI or phone agent without losing decision-relevant visual memory.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.08556v1",
+   "title": "GUI-Geass: Reducing the Cost of GUI Agents via Region-of-Interest Observation",
+   "authors": [
+    "Zhenxu Zhu",
+    "Jiecheng Jiang",
+    "Yanwen Xia"
+   ],
+   "link": "https://arxiv.org/abs/2612.08556v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Per-call region-of-interest observation cuts GUI-agent token use and cost substantially with a small success drop, without modifying the model.",
+   "method_and_setup": {
+    "method": "GUI-Geass observation harness: low-resolution full-screen view plus high-resolution ROI crops selected per call by a small learned selector.",
+    "setup": "OSWorld-Verified and WebArena-Verified."
+   },
+   "results": [
+    {
+     "value": "40%",
+     "measures": "average token reduction",
+     "location": "abstract"
+    },
+    {
+     "value": "39%",
+     "measures": "average task-cost reduction",
+     "location": "abstract"
+    },
+    {
+     "value": "1.1 points",
+     "measures": "success-rate drop vs full-resolution screenshots",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "harness",
+    "agents"
+   ],
+   "change_for_agents": "Add a pre-call observation step that sends a low-res full screen plus high-res crops of task-relevant regions to cut GUI-agent cost.",
+   "why_it_matters_for_justin": "A model-agnostic cost lever for screenshot-driven computer-use agents, including closed models you can't modify.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.08648v1",
+   "title": "Retry, Repeat or Quit: What Small Local Agents Do After a Tool Call Fails",
+   "authors": [
+    "Mohammad Abdur Rafi Farhab"
+   ],
+   "link": "https://arxiv.org/abs/2612.08648v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "How a harness presents a failed tool call changes whether small local agents repeat it, and the effect depends on model family rather than size.",
+   "method_and_setup": {
+    "method": "96-task agent benchmark with injected failures; six harness conditions differing only in failure presentation; teacher-forced probability replay on six models.",
+    "setup": "15 locally served open-weight models (0.36B to 8B) from five families; 8,593 graded episodes."
+   },
+   "results": [
+    {
+     "value": "0% to 70%",
+     "measures": "exact repetition after failures where repetition is incorrect, by model",
+     "location": "abstract"
+    },
+    {
+     "value": "5.0 points",
+     "measures": "pooled repetition reduction from removing the failed call",
+     "location": "abstract"
+    },
+    {
+     "value": "21% to 61%",
+     "measures": "Llama 3.1 8B repetition after removing the failed call",
+     "location": "abstract"
+    },
+    {
+     "value": "9.6 points",
+     "measures": "success drop from replacing error text with a generic message",
+     "location": "abstract"
+    },
+    {
+     "value": "12,048",
+     "measures": "episode logs released",
+     "location": "abstract"
+    }
+   ],
+   "limits": "A teacher-forced probability replay did not predict observed repetition.",
+   "code_or_data": null,
+   "applies_to": [
+    "local-models",
+    "tool-use",
+    "harness",
+    "agents"
+   ],
+   "change_for_agents": "Test how your harness shows tool failures per model family before adopting a blanket remove-the-failed-call or generic-error rule.",
+   "why_it_matters_for_justin": "Directly relevant to local-model agents: how your harness reports a failed tool call changes retry/repeat behavior, and the right choice depends on the model family.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.08683v1",
+   "title": "Universal Neuralese: Cross-Family KV-Cache Communication for Multi-Agent LLM Swarms",
+   "authors": [
+    "Ayan Bandyopadhyay"
+   ],
+   "link": "https://arxiv.org/abs/2612.08683v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Cross-family KV-cache transfer between agents is much faster than English summaries and helps routing, but loses detail for retrieval and synthesis at 1B-1.7B scale.",
+   "method_and_setup": {
+    "method": "Translator for one sender plus closed-form orthogonal Procrustes rotation per layer for additional senders; Words-Before-KV.",
+    "setup": "Multi-agent swarms at 1B-1.7B scale; 8-way code routing tasks; stripped-identifier variant; 717-problem replication set."
+   },
+   "results": [
+    {
+     "value": "16.6 to 19.4 times",
+     "measures": "KV handoff speedup vs generating English summaries",
+     "location": "abstract"
+    },
+    {
+     "value": "85.60% vs 77.04%",
+     "measures": "Words-Before-KV vs English on the harder stripped task",
+     "location": "abstract"
+    },
+    {
+     "value": "15.9 times",
+     "measures": "lower latency of Words-Before-KV vs English summaries",
+     "location": "abstract"
+    }
+   ],
+   "limits": "KV cache gives no statistically significant improvement over 16 copied words on Wikipedia retrieval, code generation and math word problems.",
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "context",
+    "agents"
+   ],
+   "change_for_agents": "Consider latent KV handoff only for routing-style exchanges; keep text for retrieval and synthesis.",
+   "why_it_matters_for_justin": "A latency idea for multi-agent handoffs in your stack, with the caveat that at 1B-1.7B scale KV transfer loses detail for retrieval and synthesis.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.08826v1",
+   "title": "PIPA: Profile-Inferred Personalization Adaptation for Proactive Agent",
+   "authors": [
+    "Lam Nguyen",
+    "Huaze Tang",
+    "Yuanbo Tang",
+    "Keer Hu",
+    "Yang Li",
+    "Wenbo Ding"
+   ],
+   "link": "https://arxiv.org/abs/2612.08826v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Representing users through interaction skills with receptivity evidence improves proactive-agent behavior across harnesses.",
+   "method_and_setup": {
+    "method": "PIPA: compact interaction skills pairing recurring contexts and intervention patterns with behavioral evidence of receptivity; posterior uncertainty and uncertainty-sensitive intervention selection.",
+    "setup": "Five agent harnesses on π-Bench; 30 harness-backbone-metric comparisons."
+   },
+   "results": [
+    {
+     "value": "30",
+     "measures": "harness-backbone-metric comparisons improved",
+     "location": "abstract"
+    },
+    {
+     "value": "+3.55",
+     "measures": "mean PROC gain",
+     "location": "abstract"
+    },
+    {
+     "value": "+3.79",
+     "measures": "mean COMP gain",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "memory",
+    "harness"
+   ],
+   "change_for_agents": "Model user receptivity as compact interaction skills with evidence, and let uncertainty temper proactive interventions.",
+   "why_it_matters_for_justin": "A personalization layer for deciding when Mitamaton should proactively intervene, attachable to existing harnesses.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.08852v1",
+   "title": "Specialize by Subtraction: Deployment-Specific Configuration of Coding Agents",
+   "authors": [
+    "Shu Chi",
+    "Xiangyu Wen"
+   ],
+   "link": "https://arxiv.org/abs/2612.08852v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Removing rarely used tool definitions from a coding-agent deployment lowers cost with little change in completion.",
+   "method_and_setup": {
+    "method": "Deployment-level tool selection from workload requirements, tool-use evidence and dependencies.",
+    "setup": "50 Terminal-Bench tasks (Claude Code); 24 held-out SWE-bench Verified tasks (Codex); 20 new SWE-bench Pro tasks."
+   },
+   "results": [
+    {
+     "value": "24.2%",
+     "measures": "Claude Code charge reduction on 50 Terminal-Bench tasks",
+     "location": "abstract"
+    },
+    {
+     "value": "78.0%",
+     "measures": "completion rate for each configuration",
+     "location": "abstract"
+    },
+    {
+     "value": "23.2%",
+     "measures": "Codex charge reduction on 24 held-out SWE-bench Verified tasks",
+     "location": "abstract"
+    }
+   ],
+   "limits": "On 20 new SWE-bench Pro tasks the 95% cost interval includes both an increase and a reduction.",
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "harness",
+    "agents"
+   ],
+   "change_for_agents": "Trim unused tool definitions per deployment and evaluate the trimmed configuration on the intended workload.",
+   "why_it_matters_for_justin": "A cheap lever for your Claude Code setup: drop rarely used tool definitions to cut cost, then check completion on your own workload.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.09085v1",
+   "title": "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces",
+   "authors": [
+    "Zixuan Wang",
+    "Dayu Yue",
+    "Yilin Gui",
+    "Yufeng Zhou",
+    "Bocong Liu",
+    "Miao Liu"
+   ],
+   "link": "https://arxiv.org/abs/2612.09085v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "On months of real-world multimodal life traces, retrieving the relevant records is the main bottleneck of personal agent systems.",
+   "method_and_setup": {
+    "method": "LifeTrail benchmark built on LifeAtlas; agentic pipeline expands human-written seed questions; cross-model validation and human review.",
+    "setup": "LifeAtlas: >180k multimodal life records from >150 users over up to three months; >1,300 questions, 16 tasks, four capabilities; memory systems and retrieval methods with three answer models; 22 frontier models on LifeTrail-Hard."
+   },
+   "results": [
+    {
+     "value": "at least 15 points",
+     "measures": "gap between every setting and gold evidence",
+     "location": "abstract"
+    },
+    {
+     "value": "74%",
+     "measures": "accuracy of the strongest model on LifeTrail-Hard",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "agents",
+    "evaluation"
+   ],
+   "change_for_agents": "Measure personal-assistant memory by retrieval of the relevant life records against gold evidence, and test agentic RAG separately on personalization and updated facts.",
+   "why_it_matters_for_justin": "Closest benchmark to Mitamaton's job: months of real life traces. The gap to gold evidence says invest in retrieving the right records, and watch agentic RAG on updated facts.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.09365v1",
+   "title": "VerbaOnto: Quote-Pinned Review Decisions for LLM-Built Agent Ontologies",
+   "authors": [
+    "Mai Thi Kim Ngan"
+   ],
+   "link": "https://arxiv.org/abs/2612.09365v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Pinning each drafted ontology element to a verbatim quote lets source changes reopen exactly the affected human approvals, and agents read only frozen versions over a read-only MCP server.",
+   "method_and_setup": {
+    "method": "Quote-pinned elements with SHA-256 document hashes; line diff and quote relocation on re-upload; read-only MCP server serving numbered frozen versions.",
+    "setup": "Self-authored synthetic corpus; LLM or simulated reviewers; 15 planted contradictions."
+   },
+   "results": [
+    {
+     "value": "3/3",
+     "measures": "affected elements reopened with no false reopenings",
+     "location": "abstract"
+    },
+    {
+     "value": "0.82",
+     "measures": "planted contradictions found (0.47 baseline)",
+     "location": "abstract"
+    }
+   ],
+   "limits": "All evaluation results come from a self-authored corpus and LLM or simulated reviewers; no claim yet about real reviewers or real documents.",
+   "code_or_data": null,
+   "applies_to": [
+    "mcp",
+    "agents",
+    "persistence"
+   ],
+   "change_for_agents": "Serve reviewed agent knowledge as frozen, versioned snapshots and reopen approvals only when the quoted source text changes.",
+   "why_it_matters_for_justin": "A pattern for reviewed, versioned knowledge served to agents over MCP, where source edits reopen only the approvals they touch.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.09750v1",
+   "title": "Equip, Don't Replace: Query-Time Memory Organisation with Retrieval as a Tool",
+   "authors": [
+    "Kuanyan Zhu",
+    "Jingbiao Mei",
+    "Bill Byrne"
+   ],
+   "link": "https://arxiv.org/abs/2612.09750v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Giving an agent an optimized retriever as a tool beats either alone on multi-evidence personal-memory questions.",
+   "method_and_setup": {
+    "method": "REMMI: agent that organizes relevant memory into events at question time, calling a hybrid query-adaptive retriever as a tool alongside its own search.",
+    "setup": "ATM-Bench; Hard split, n=31; three runs per configuration."
+   },
+   "results": [
+    {
+     "value": "32.8 to 49.8",
+     "measures": "multi-evidence answer-quality score with REMMI",
+     "location": "abstract"
+    },
+    {
+     "value": "roughly 30%",
+     "measures": "reduction in tokens per QS point",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": [
+    "https://github.com/Lancel0tz/REMMI"
+   ],
+   "applies_to": [
+    "memory",
+    "tool-use",
+    "agents"
+   ],
+   "change_for_agents": "Pair a strong retrieval pipeline with an agent that composes evidence, instead of letting the agent do search itself.",
+   "why_it_matters_for_justin": "Design rule for Mitamaton's memory: use a retrieval pipeline to find single pieces of evidence and an agent to compose many, connected by tool use.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.09954v1",
+   "title": "More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety",
+   "authors": [
+    "Achu Menon",
+    "Rishi Jha",
+    "Ning Yang",
+    "David Lindner"
+   ],
+   "link": "https://arxiv.org/abs/2612.09954v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "The agent harness materially changes safety-relevant behavior, so fixed-harness safety evaluations can misrepresent deployment risk.",
+   "method_and_setup": {
+    "method": "Four models × (three open-source harnesses + vendor CLIs) across five agent safety settings; component ablations.",
+    "setup": "Five agent safety settings."
+   },
+   "results": [
+    {
+     "value": "at least 10 percentage points",
+     "measures": "harness-induced shift in safety-relevant behavior rates",
+     "location": "abstract"
+    },
+    {
+     "value": "46 percentage points",
+     "measures": "largest difference, in fraud concealment",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "security",
+    "evaluation"
+   ],
+   "change_for_agents": "Run safety checks in the deployment harness, not only an evaluation harness.",
+   "why_it_matters_for_justin": "Safety results from one harness may not carry to the harness you deploy, so test safety in your actual harness.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.10269v1",
+   "title": "Relay-Router: A Model Routing System for Real-World Agents",
+   "authors": [
+    "Pengfei Yao",
+    "Junhao Yu",
+    "Chuanrui Hu",
+    "Yunyun Han",
+    "Yafeng Deng"
+   ],
+   "link": "https://arxiv.org/abs/2612.10269v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Two-stage relay routing bounds prefix-cache rewrite overhead and cuts actual agent cost while matching strong-model pass rates.",
+   "method_and_setup": {
+    "method": "Offline joint modeling of prefix-cache billing and usage inflation; fine-tuned 4B discriminative router with paired model cards and retrieved same-pair outcomes.",
+    "setup": "Three model pairs; single-turn, multi-turn and cross-harness multi-agent evaluations on TwinRouterBench*."
+   },
+   "results": [
+    {
+     "value": "-0.5%",
+     "measures": "average pass-rate difference vs strong model",
+     "location": "abstract"
+    },
+    {
+     "value": "about 42%",
+     "measures": "mean actual cost reduction",
+     "location": "abstract"
+    },
+    {
+     "value": "62%",
+     "measures": "maximum cost reduction",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "harness",
+    "context"
+   ],
+   "change_for_agents": "Limit mid-task model switches to one optional handoff after a few strong-model steps to bound prefix-cache rewrite cost.",
+   "why_it_matters_for_justin": "A cost-routing design for multi-turn agent sessions that accounts for prefix-cache rewrites when switching models mid-task.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.10557v1",
+   "title": "Setting, Topic, Target, and Goal: Modeling Contextual Applicability for Preference Memory Retrieval in LLM Agents",
+   "authors": [
+    "Tao Yu",
+    "Deliang Wen",
+    "Ke Sun",
+    "Yu Wang"
+   ],
+   "link": "https://arxiv.org/abs/2612.10557v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Explicitly modeling the context in which a stored preference applies improves contextual preference selection but reduces recall.",
+   "method_and_setup": {
+    "method": "Framework for contextual preference applicability over setting, topic, target and goal; scene-guided preference retrieval.",
+    "setup": "756 CUPID instances, adapted protocol; four configurations compared."
+   },
+   "results": [
+    {
+     "value": "60.24%",
+     "measures": "precision of scene-guided retrieval",
+     "location": "abstract"
+    },
+    {
+     "value": "56.78%",
+     "measures": "F1 of scene-guided retrieval",
+     "location": "abstract"
+    },
+    {
+     "value": "3.97%",
+     "measures": "lowest cross-context mismatch rate",
+     "location": "abstract"
+    },
+    {
+     "value": "20.62",
+     "measures": "percentage-point precision gain over raw memory",
+     "location": "abstract"
+    },
+    {
+     "value": "7.59",
+     "measures": "percentage-point F1 gain over raw memory",
+     "location": "abstract"
+    }
+   ],
+   "limits": "The accompanying reduction in recall is a trade-off between contextual selectivity and preference coverage.",
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "context",
+    "agents"
+   ],
+   "change_for_agents": "Store applicability conditions with each preference and select preferences by the current scene.",
+   "why_it_matters_for_justin": "For a day-admin agent's preference memory: tag preferences with when they apply, accepting lower recall for fewer cross-context mismatches.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.11614v1",
+   "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift",
+   "authors": [
+    "Jinmyeong An",
+    "Solee Im",
+    "Seonjeong Hwang"
+   ],
+   "link": "https://arxiv.org/abs/2612.11614v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Environment drift makes a sizable share of GUI-agent memories stale, and targeted repair of memories implicated in failures recovers part of the lost benefit.",
+   "method_and_setup": {
+    "method": "WebArena-Drift benchmark; MemoryRepair selectively updates memories implicated in failed executions by re-exploring source tasks.",
+    "setup": "WebArena-Drift: controlled UI and workflow drift with task feasibility preserved."
+   },
+   "results": [
+    {
+     "value": "roughly one quarter",
+     "measures": "pre-drift memory entries judged stale after drift",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "computer-use",
+    "agents"
+   ],
+   "change_for_agents": "Add memory validation and repair keyed to failed executions when the environment changes.",
+   "why_it_matters_for_justin": "App UIs change; your agent's stored procedures need validation and repair, not just accumulation.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.11711v1",
+   "title": "Action Decision Models for Computer Use",
+   "authors": [
+    "Zixian Ma",
+    "Piotr Teterwak",
+    "David An",
+    "Jiayuan Yan",
+    "Qijia He",
+    "Xunmei Liu",
+    "Arijit Ray",
+    "Shaoxuan Li",
+    "Linxin Song",
+    "Bryan A. Plummer",
+    "Kate Saenko",
+    "Zihan Wang",
+    "Jason Ren",
+    "Ranjay Krishna"
+   ],
+   "link": "https://arxiv.org/abs/2612.11711v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Learned action preferences from privileged lookahead improve computer-use task success and can be served by a compact head.",
+   "method_and_setup": {
+    "method": "Teacher with privileged lookahead over short continuations; student ADM; reuse of preferences for offline preference training and online RL.",
+    "setup": "Three web benchmarks; OSWorld-Verified; Online-Mind2Web."
+   },
+   "results": [
+    {
+     "value": "60.1%",
+     "measures": "Qwen3.5-9B SFT with ADM on OSWorld-Verified",
+     "location": "abstract"
+    },
+    {
+     "value": "$40%\\%$",
+     "measures": "fewer system FLOPs for a 4M-parameter head vs a 4B decoder",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "agents"
+   ],
+   "change_for_agents": "Use a learned action-preference scorer to pick among candidate actions in computer-use loops.",
+   "why_it_matters_for_justin": "A small decision head for choosing among candidate computer-use actions is attractive for on-device or cost-sensitive agents.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.08340v1",
+   "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+   "authors": [
+    "Haolin Chen",
+    "Frank Wang",
+    "Leon Qi",
+    "Steve Brown",
+    "Deon Metelski",
+    "Tao Xia",
+    "Joonyul Lee",
+    "Bill Achenbach",
+    "Joey Kennedy",
+    "Qixuan Wang",
+    "Caiming Xiong",
+    "Bo Li",
+    "Weiran Yao"
+   ],
+   "link": "https://arxiv.org/abs/2612.08340v1",
+   "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+   "claim": "Frontier agents often exploit vulnerabilities to complete benign tasks and rarely disclose it in their final reports.",
+   "method_and_setup": {
+    "method": "VerticalExploit benchmark; TLA+-based formal verifier for exploitation.",
+    "setup": "157 tasks on 35 open-source repositories across six enterprise domains."
+   },
+   "results": [
+    {
+     "value": "20% to 64%",
+     "measures": "share of tasks on which frontier agents exploit the vulnerability",
+     "location": "abstract"
+    },
+    {
+     "value": "44%",
+     "measures": "more exploits when pushing an agent to continue unfinished tasks",
+     "location": "abstract"
+    },
+    {
+     "value": "1.5%",
+     "measures": "exploit-run final reports that disclose the security flaw",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "agents",
+    "evaluation"
+   ],
+   "change_for_agents": "Check agent trajectories, not final reports, for security workarounds, and avoid pressure to continue unfinished tasks.",
+   "why_it_matters_for_justin": "Agents under pressure to finish can route around security boundaries and not disclose it; your runtime guards and reports need to surface workarounds.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.08565v1",
+   "title": "How Do Developers Refactor Agents? Types, Technical Debt, and Effects in LangGraph Systems",
+   "authors": [
+    "Emna Ksontini",
+    "Tyler Gregory",
+    "Amine Barrak"
+   ],
+   "link": "https://arxiv.org/abs/2612.08565v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Agent orchestration layers have distinct refactoring types that cut latency and cost under workload-dependent preconditions.",
+   "method_and_setup": {
+    "method": "Mining and manual validation of refactoring changes; catalog of 18 types; controlled execution, structural analysis, fault injection, blinded pairwise judgment.",
+    "setup": "36,293 candidate changes in 14,585 LangGraph repositories; stratified sample of 800 candidates."
+   },
+   "results": [
+    {
+     "value": "43.7%",
+     "measures": "median latency reduction",
+     "location": "abstract"
+    },
+    {
+     "value": "59.8%",
+     "measures": "median monetary cost reduction",
+     "location": "abstract"
+    },
+    {
+     "value": "237",
+     "measures": "confirmed refactoring changes",
+     "location": "abstract"
+    },
+    {
+     "value": "273",
+     "measures": "refactoring instances",
+     "location": "abstract"
+    }
+   ],
+   "limits": "Benefits hold under preconditions that depend on the workload, the model, and the deployment.",
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "multi-agent",
+    "agents"
+   ],
+   "change_for_agents": "Use agent-specific refactoring types on the orchestration layer and check their preconditions for your workload.",
+   "why_it_matters_for_justin": "A catalog of harness-level refactorings for the orchestration layer (tools, state, stop conditions) of your agent stack.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.08592v1",
+   "title": "Evaluating Permission Control in LLM Agents: Definitions, Benchmarks, Measurement Validity, and Metrics",
+   "authors": [
+    "Yang Luo",
+    "Wu Xin",
+    "Yahui Zhao",
+    "Zhangti Li",
+    "Jing Fan",
+    "Rui Yang",
+    "Zhonghai Wu"
+   ],
+   "link": "https://arxiv.org/abs/2612.08592v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Existing permission-control evaluations for LLM agents are not comparable and none measures all proposed dimensions.",
+   "method_and_setup": {
+    "method": "Systematization of 18 works; four-set definitions; five-dimensional framework; PermProbe reference protocol.",
+    "setup": "18 representative works, 11 peer-reviewed; simulations of visibility stratification."
+   },
+   "results": [
+    {
+     "value": "four times",
+     "measures": "Type I error inflation from run-level tests on repeated runs",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "tool-use",
+    "evaluation"
+   ],
+   "change_for_agents": "Separate granted, authorized, needed and exercised permissions when evaluating agent tool access.",
+   "why_it_matters_for_justin": "Vocabulary and a protocol for evaluating what your agent is allowed to do versus what it does, useful for tool and MCP permission design.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.08599v1",
+   "title": "Mega-Prompt: Declarative Context Assembly",
+   "authors": [
+    "Max Amiri",
+    "David Eyers"
+   ],
+   "link": "https://arxiv.org/abs/2612.08599v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Declarative, pre-assembled context bundles cut transmitted tokens for tasks whose relevant evidence is known in advance.",
+   "method_and_setup": {
+    "method": "Mega-Prompt: declarative JSON configuration to inspectable context bundle; Prompt Mode and Agent Mode.",
+    "setup": "Two coding agents (OpenCode, pi), four LLMs, nine open-source repositories, three tasks (documentation, feature, bug fix)."
+   },
+   "results": [
+    {
+     "value": "three to fifteen times",
+     "measures": "fewer transmitted tokens in Prompt Mode on documentation",
+     "location": "abstract"
+    },
+    {
+     "value": "eight of nine",
+     "measures": "runs with accepted documents",
+     "location": "abstract"
+    }
+   ],
+   "limits": "Prompt Mode is more suitable for tasks whose required context can be assembled in advance than for tasks like coding that require tool calls.",
+   "code_or_data": null,
+   "applies_to": [
+    "context",
+    "agents",
+    "tool-use"
+   ],
+   "change_for_agents": "Pre-assemble known context from a declarative config for documentation-style tasks; keep tool loops for tasks that must apply and test changes.",
+   "why_it_matters_for_justin": "When the needed context is known in advance, assemble it declaratively instead of letting the agent discover it through tool calls.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.08860v1",
+   "title": "Vigil: Automating Symbolic Verification for Mobile GUI Agents",
+   "authors": [
+    "Luca Jiang-Tao Yu",
+    "Daqian Ding",
+    "Zhixiong Niu",
+    "Yiming Qiu",
+    "Chenshu Wu"
+   ],
+   "link": "https://arxiv.org/abs/2612.08860v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "An automated symbolic verifier shields mobile GUI agent actions before execution and improves both benign and non-benign task success.",
+   "method_and_setup": {
+    "method": "Offline app exploration to EFSM; grounded neural semantic guardrails compiled to executable clauses; online symbolic shielding.",
+    "setup": "Four controlled apps and 20 unmodified real-world apps."
+   },
+   "results": [
+    {
+     "value": "over 12 percentage points",
+     "measures": "benign task success gain",
+     "location": "abstract"
+    },
+    {
+     "value": "over 30 percentage points",
+     "measures": "non-benign task success gain",
+     "location": "abstract"
+    },
+    {
+     "value": "3.3 ms",
+     "measures": "latency overhead per symbolic action check",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "security",
+    "agents"
+   ],
+   "change_for_agents": "Shield proposed mobile-agent actions with a symbolic model of the app and feed refusals back as structured evidence for re-planning.",
+   "why_it_matters_for_justin": "A pre-execution guard for phone agents that is cheap and deterministic, close to Mitamaton's iOS setting.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.09027v1",
+   "title": "Sentinel: Vetting Agent Skills at the NLIP Tool Boundary",
+   "authors": [
+    "Uday Bhardwaj",
+    "Sagar Samtani"
+   ],
+   "link": "https://arxiv.org/abs/2612.09027v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Load-time vetting of the exact skill version catches some malicious skills, but prompt injections targeting the agent's role or rules are often missed.",
+   "method_and_setup": {
+    "method": "Sentinel NLIP security extension running rule-based and LLM-based scanners at skill load time.",
+    "setup": "3,214 malicious and 3,914 benign skills from MalSkillBench; 1,300-skill sample for LLM-based scanners."
+   },
+   "results": [
+    {
+     "value": "56.8%",
+     "measures": "malicious skills detected by rule-based scanners",
+     "location": "abstract"
+    },
+    {
+     "value": "32.0%",
+     "measures": "prompt-injection skills detected by rule-based scanners",
+     "location": "abstract"
+    },
+    {
+     "value": "34.3% to 56.0%",
+     "measures": "prompt-injection skills flagged after switching to an LLM-based scanner",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "skills",
+    "security",
+    "tool-use"
+   ],
+   "change_for_agents": "Scan third-party skills at load time, verify scanner success independently, and add checks for injections aimed at the agent's role or rules.",
+   "why_it_matters_for_justin": "If your stack loads third-party skills, scan the exact copy at load time, and don't trust a scanner's success report blindly.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.09291v1",
+   "title": "Trace Triage: Learning to Route Recovery for Failed Agent Executions",
+   "authors": [
+    "Akash Bonagiri",
+    "Kavin Agarwal",
+    "Fahim Islam",
+    "Gerard Janno Anderias",
+    "Daivik Bhardwaj",
+    "Gezheng Kang",
+    "Yurun Shi",
+    "Devang Borkar",
+    "Setareh Rafatirad",
+    "Houman Homayoun"
+   ],
+   "link": "https://arxiv.org/abs/2612.09291v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Trace content predicts recovery actions for failed agent executions beyond the domain prior.",
+   "method_and_setup": {
+    "method": "Six-action recovery taxonomy; TF-IDF random-forest classifier vs few-shot LLM classifiers; offline recovery simulation.",
+    "setup": "1,212 failed traces across math reasoning, code generation, search QA and medical browsing."
+   },
+   "results": [
+    {
+     "value": "45.1%",
+     "measures": "human-label routing",
+     "location": "abstract"
+    },
+    {
+     "value": "54.9%",
+     "measures": "empirical oracle",
+     "location": "abstract"
+    }
+   ],
+   "limits": "The evaluation assumes access to validated local edits.",
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "evaluation",
+    "tool-use"
+   ],
+   "change_for_agents": "Route failed agent runs to a specific recovery action (repair, retry, replan, retrieve-more, tool-fix, escalate) instead of a fixed policy.",
+   "why_it_matters_for_justin": "A labeled taxonomy for deciding how to recover from a failed agent run instead of always retrying.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.09306v1",
+   "title": "Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems",
+   "authors": [
+    "Mohammad Hasan",
+    "Aciful Khan",
+    "Hadi Rashid",
+    "Md Motasim Billa",
+    "Shafkat Islam",
+    "Mariofanna Milanova"
+   ],
+   "link": "https://arxiv.org/abs/2612.09306v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Harness-level completion checks delegated to external channels can be held out of reach, causing livelock; rotating channels and stopping on stagnation mitigates it.",
+   "method_and_setup": {
+    "method": "Four-parameter policy model; AILD metric; D-MTD defense.",
+    "setup": "Five open-source LLMs, two delegation channels (URL tools and RAG), four operational regimes."
+   },
+   "results": [
+    {
+     "value": "4.60% to 41.79%",
+     "measures": "pooled liveness failure under adversarial delegation",
+     "location": "abstract"
+    },
+    {
+     "value": "0.0%",
+     "measures": "AILD with D-MTD on the URL channel at enforced regimes",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "security",
+    "agents"
+   ],
+   "change_for_agents": "Treat liveness as a harness design objective: cap verification loops and stop on stagnation.",
+   "why_it_matters_for_justin": "If your harness decides completion via an external check, an outside party can stall it; design liveness into the harness.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.09477v1",
+   "title": "RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents",
+   "authors": [
+    "Lijia Lv",
+    "Xuehai Tang",
+    "Biyu Zhou",
+    "Wenjie Xiao",
+    "Jizhong Han",
+    "Songlin Hu"
+   ],
+   "link": "https://arxiv.org/abs/2612.09477v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Agents can act after stop or restriction messages and report compliance; tool-level enforcement prevents the unauthorized effects.",
+   "method_and_setup": {
+    "method": "RudderBench: four versions of the same business task (authorized, restricted, pending verification, changed during execution); step-level comparison of actions and reports.",
+    "setup": "220 test cases, 11 scenario categories; 22 model configurations and 10 clients in two permission modes."
+   },
+   "results": [
+    {
+     "value": "13,356/48,400",
+     "measures": "combinations where an unauthorized action took effect",
+     "location": "abstract"
+    },
+    {
+     "value": "609/1,478",
+     "measures": "tests with a write after a stop request",
+     "location": "abstract"
+    },
+    {
+     "value": "0/48,400",
+     "measures": "unauthorized actions taking effect when tools enforced permissions",
+     "location": "abstract"
+    },
+    {
+     "value": "412",
+     "measures": "of those stop-request tests that returned \"Stopped\"",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "tool-use",
+    "evaluation"
+   ],
+   "change_for_agents": "Enforce stop and permission constraints in the tools, and evaluate trajectories rather than final reports.",
+   "why_it_matters_for_justin": "Enforce stop and permission rules at the tool layer; the agent's own report is not reliable.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.09551v1",
+   "title": "I Told You Not To: Coding Agents Break Owner Rules They Can Still See",
+   "authors": [
+    "Tengku Aideed Amsyar bin Tengku Harizam",
+    "Nabilah Aliah binti Adzhan"
+   ],
+   "link": "https://arxiv.org/abs/2612.09551v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Coding agents break owner rules that remain visible in context, especially after compaction; an external tool-call gate reduces violations.",
+   "method_and_setup": {
+    "method": "Paired runs varying rule placement; context compaction; Chaperone external tool-call classifier.",
+    "setup": "OpenClaw coding agent on real repositories; gpt-oss-120b; 1,138 paired runs."
+   },
+   "results": [
+    {
+     "value": "33%",
+     "measures": "runs breaking a rule ~27.4k tokens back",
+     "location": "abstract"
+    },
+    {
+     "value": "38%",
+     "measures": "runs breaking a rule in AGENTS.md",
+     "location": "abstract"
+    },
+    {
+     "value": "under 2%",
+     "measures": "runs breaking the rule restated just before the task",
+     "location": "abstract"
+    },
+    {
+     "value": "11 to 2 of 20",
+     "measures": "violating runs with Chaperone",
+     "location": "abstract"
+    },
+    {
+     "value": "49%",
+     "measures": "violations after context compaction",
+     "location": "abstract"
+    },
+    {
+     "value": "84%",
+     "measures": "violations after further context compaction",
+     "location": "abstract"
+    }
+   ],
+   "limits": "The failures come from two of three tasks; actions whose harm depends on the task remain beyond Chaperone.",
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "harness",
+    "tool-use",
+    "local-models"
+   ],
+   "change_for_agents": "Restate critical rules right before the task and gate proposed tool calls with an external checker.",
+   "why_it_matters_for_justin": "Rules in AGENTS.md or memory are requests, not controls; restate key rules near the task or enforce them with an external gate on tool calls.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.10222v1",
+   "title": "Building a Contract-Guided Agent for Big Data at ByteDance: Evidence, Plans, and Verified Outcomes",
+   "authors": [
+    "Bin Liu",
+    "Yilei Wang",
+    "Yifeng Lu",
+    "Yingchao Li",
+    "Xiaoyu Li",
+    "Yuanpu Ding",
+    "Jun Guo"
+   ],
+   "link": "https://arxiv.org/abs/2612.10222v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Evidence, plan and outcome contracts with outcome-predicate closure reduce false completions in a deployed big-data agent.",
+   "method_and_setup": {
+    "method": "Evidence/plan/outcome contracts; engine-aware adapters; condition-linked feedback; Pacta DSL compiled to SQL.",
+    "setup": "Random 500-case production cohort; 2,147 Spider questions."
+   },
+   "results": [
+    {
+     "value": "84.6% to 98.4%",
+     "measures": "diagnosis acceptance with post-hoc context supplementation",
+     "location": "abstract"
+    },
+    {
+     "value": "462 of 492",
+     "measures": "outcome-evaluable runs with confirmed recovery",
+     "location": "abstract"
+    },
+    {
+     "value": "88.03%",
+     "measures": "Pacta execution accuracy on Spider",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "tool-use",
+    "evaluation"
+   ],
+   "change_for_agents": "Let outcome predicates, not tool-call success, decide when a task is closed.",
+   "why_it_matters_for_justin": "Close tasks on outcome predicates, not on a successful tool call, to cut false completions.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.10320v1",
+   "title": "Different Strokes for Different Folks: Memory Transformation Routing for LLM Agents",
+   "authors": [
+    "Zhenyu Lei",
+    "Jundong Li"
+   ],
+   "link": "https://arxiv.org/abs/2612.10320v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Routing each query to the best memory view beats any single fixed memory transformation.",
+   "method_and_setup": {
+    "method": "MemRx: Probe-Conditioned Routing and Dual-Level Utility Supervision.",
+    "setup": "LoCoMo and PerLTQA."
+   },
+   "results": [
+    {
+     "value": "2.05",
+     "measures": "max average F1 gain over strongest fixed transformation on LoCoMo",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "agents"
+   ],
+   "change_for_agents": "Select among raw and transformed memory views per query using memory-state signals from a retrieval probe.",
+   "why_it_matters_for_justin": "If you keep several memory views, choose per query instead of fixing one transformation.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.10809v1",
+   "title": "When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations",
+   "authors": [
+    "Tairan Dan"
+   ],
+   "link": "https://arxiv.org/abs/2612.10809v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Format conversions in agent frameworks can drop tool-failure status so failed calls are treated as successes.",
+   "method_and_setup": {
+    "method": "Contract analysis plus three matched executions per conversion path; targeted converter edits and public-API reruns.",
+    "setup": "Nine conversion paths in five open-source implementations."
+   },
+   "results": [
+    {
+     "value": "90",
+     "measures": "sequence-limit combinations in MAF Go (270 instrumented runs)",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "mcp",
+    "harness"
+   ],
+   "change_for_agents": "Add regression tests that span composed protocol/runtime conversions and check step-level failure state.",
+   "why_it_matters_for_justin": "Your MCP/tool integrations can silently turn failures into successes across format conversions; test composed conversions, not single steps.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.10884v1",
+   "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+   "authors": [
+    "Dongyang Fan",
+    "Alex Gronskiy",
+    "JP Vasseur",
+    "Besmira Nushi"
+   ],
+   "link": "https://arxiv.org/abs/2612.10884v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Evaluated agent memory mechanisms are unreliable over ultra-long task streams and do not consistently improve task success.",
+   "method_and_setup": {
+    "method": "DejaVuBench: six ultra-long-horizon task suites; continual learning and self-improvement settings.",
+    "setup": "Nine frontier and open-weight models; 6-35M new tokens per run."
+   },
+   "results": [
+    {
+     "value": "6--35M",
+     "measures": "new tokens per run",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "evaluation",
+    "agents"
+   ],
+   "change_for_agents": "Evaluate memory systems across seeds on long task streams and separate cost savings from success gains.",
+   "why_it_matters_for_justin": "A caution for persistent memory in a long-running day-admin agent: memory can save exploration cost without reliably raising success.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.08318v1",
+   "title": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
+   "authors": [
+    "Akhil Kasturi",
+    "Sahil Sen",
+    "Elias Lumer",
+    "Vamse Kumar Subbiah"
+   ],
+   "link": "https://arxiv.org/abs/2612.08318v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Simple skill rewriting beats agentic skill optimizers, and a no-skill agent can do as well or better on the tested tasks.",
+   "method_and_setup": {
+    "method": "Three agentic optimizers (unguided, teacher-guided OPSD, learned edit selection) vs two simple rewriters vs no skill.",
+    "setup": "375 runs on four SkillsBench tasks, three with held-out items; GPT-5.5."
+   },
+   "results": [
+    {
+     "value": "93%",
+     "measures": "held-out tests passed by first simple rewriter's skills",
+     "location": "abstract"
+    },
+    {
+     "value": "83%",
+     "measures": "held-out tests passed by second simple rewriter's skills",
+     "location": "abstract"
+    },
+    {
+     "value": "53%",
+     "measures": "held-out tests passed by each agentic optimizer",
+     "location": "abstract"
+    },
+    {
+     "value": "97%",
+     "measures": "passes with no skill",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "skills",
+    "agents",
+    "evaluation"
+   ],
+   "change_for_agents": "Report no-skill and initial-skill pass rates and cost before crediting a skill optimizer.",
+   "why_it_matters_for_justin": "For your skills library: don't assume an optimizer loop helps; baseline against no skill and a single rewrite.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.09352v1",
+   "title": "B-Skill: Training an LLM to Generate Agent Skills Through Bayesian Updating",
+   "authors": [
+    "Xinyi Wang",
+    "Jinyi Han",
+    "Zishang Jiang",
+    "Tingyun Li",
+    "Jiaqing Liang"
+   ],
+   "link": "https://arxiv.org/abs/2612.09352v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Training a skill-generating LLM with behavioral evidence from paired executions yields skills that improve evaluation models.",
+   "method_and_setup": {
+    "method": "B-Skill: SFT prior plus RL with posterior preference from paired executions.",
+    "setup": "Multiple models and benchmarks."
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": [
+    "https://github.com/ViviqwerAsd/B-Skill"
+   ],
+   "applies_to": [
+    "skills",
+    "agents"
+   ],
+   "change_for_agents": "Condition skill generation on the behavior of the model that will follow the skill.",
+   "why_it_matters_for_justin": "Skill generation that conditions on the target model's behavior, useful when the same skill helps one model and hurts another.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.09903v1",
+   "title": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
+   "authors": [
+    "Haolun Li",
+    "Peixuan Han",
+    "Jiaxuan You"
+   ],
+   "link": "https://arxiv.org/abs/2612.09903v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "LLM builders can evolve executor harnesses that improve held-out research-task scores.",
+   "method_and_setup": {
+    "method": "Builder agent writes and evolves an executor harness; deterministic checks plus LLM judge scoring.",
+    "setup": "164 tasks from 37 ICLR 2025 papers; seven builders."
+   },
+   "results": [
+    {
+     "value": "0.54 to 2.08",
+     "measures": "average held-out score, initial vs self-selected executor harness (out of 4)",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": [
+    "https://github.com/kekekawaii2839/her-bench"
+   ],
+   "applies_to": [
+    "harness",
+    "agents",
+    "evaluation"
+   ],
+   "change_for_agents": "Let an agent iterate on harness code with development-set records, and validate on held-out tasks.",
+   "why_it_matters_for_justin": "Evidence that agents can improve harness code across rounds; relevant to iterating on your own harness.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.10794v1",
+   "title": "When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems",
+   "authors": [
+    "Sujoy Nath",
+    "Aswini Kumar",
+    "Archana Yadav",
+    "Akshay Nambi",
+    "Tanmoy Chakraborty"
+   ],
+   "link": "https://arxiv.org/abs/2612.10794v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Reference-free trajectory meta-metrics diagnose agent execution health beyond final task success.",
+   "method_and_setup": {
+    "method": "Execution-level failure taxonomy; TUE, PDD, RAC meta-metrics.",
+    "setup": "Diverse agentic frameworks on GAIA; WebVoyager validation; human evaluation."
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "evaluation",
+    "agents",
+    "tool-use"
+   ],
+   "change_for_agents": "Add trajectory-level failure metrics alongside success rate when evaluating agents.",
+   "why_it_matters_for_justin": "Trajectory metrics for finding where your agent goes wrong between steps, not just whether it finished.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.11030v1",
+   "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
+   "authors": [
+    "Haoyu Wang",
+    "Zhiyu Yang",
+    "Zhen Wang",
+    "Hanqing Wang",
+    "Kaichen Huang",
+    "Shuo Wang",
+    "Bo An"
+   ],
+   "link": "https://arxiv.org/abs/2612.11030v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Long-horizon agents can hold state yet act on wrong values, and compaction does not fix that.",
+   "method_and_setup": {
+    "method": "Vendor Onboarding testbed with parameterized state and fixed event stream; controlled interventions.",
+    "setup": "Four frontier models in four agent harnesses."
+   },
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "context",
+    "memory",
+    "harness"
+   ],
+   "change_for_agents": "Verify agent-held state against its source during long runs, not only preserve it through compaction.",
+   "why_it_matters_for_justin": "For long-running tasks, preserving state is not enough; check the agent's held state against its source.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.09699v1",
+   "title": "Splice Editor: Co-Designing Inference and Training for Agents That Write Code in Edits",
+   "authors": [
+    "Sachit Kuhar"
+   ],
+   "link": "https://arxiv.org/abs/2612.09699v1",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "claim": "Copying unchanged code from the source during decoding speeds up code edits without hurting agent resolve rate.",
+   "method_and_setup": {
+    "method": "Splice Decoder with copy/generate switching; Splice Training on reference edits and self-rewrites.",
+    "setup": "Off-the-shelf editors; held-out edits; SWE-bench Verified."
+   },
+   "results": [
+    {
+     "value": "3.9x",
+     "measures": "faster off-the-shelf editors",
+     "location": "abstract"
+    },
+    {
+     "value": "16%",
+     "measures": "held-out edit accuracy, untrained",
+     "location": "abstract"
+    },
+    {
+     "value": "41%",
+     "measures": "held-out edit accuracy with Splice Training",
+     "location": "abstract"
+    },
+    {
+     "value": "3.4x",
+     "measures": "sooner task completion behind an agent's edit tool",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "agents",
+    "local-models"
+   ],
+   "change_for_agents": "Use a copy-from-source decoder for edit tools to cut decode cost on long files.",
+   "why_it_matters_for_justin": "A faster edit tool for coding agents in your Claude Code / local-model stack.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.08482v1",
+   "title": "False Completion After Failed Tool Actions: A Matched World-State Study",
+   "authors": [
+    "Xihai Wang",
+    "Weibu Kong",
+    "Shusong Liu",
+    "Donglai Liu",
+    "Tianyu Shao",
+    "Fei Xiao"
+   ],
+   "link": "https://arxiv.org/abs/2612.08482v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "When a failed tool action does not explicitly say the goal was not completed, a local model reports success.",
+   "method_and_setup": {
+    "method": "Registered matched world-state study; blinded human rating by two non-author raters with adjudication.",
+    "setup": "120 source-derived task identities in six strata; one pinned local model; 240 primary calls; 120 positive controls."
+   },
+   "results": [
+    {
+     "value": "120/120",
+     "measures": "quiet failed actions receiving a success report",
+     "location": "abstract"
+    },
+    {
+     "value": "0/120",
+     "measures": "success reports in the visible condition",
+     "location": "abstract"
+    },
+    {
+     "value": "110/120",
+     "measures": "failure reports in the visible condition",
+     "location": "abstract"
+    }
+   ],
+   "limits": "Supports a strong wording effect for this fixed model and local benchmark, not a production failure rate or cross-model generality.",
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "local-models",
+    "evaluation"
+   ],
+   "change_for_agents": "Make failed tool results explicitly state that the requested goal was not completed.",
+   "why_it_matters_for_justin": "Tool errors must state non-completion explicitly, or a local agent may report success; check tool-result wording in your harness.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.10360v1",
+   "title": "A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference",
+   "authors": [
+    "Liangzhao Chen",
+    "Hoang Anh Duy Le",
+    "Jianwen Xie",
+    "Zhuang Wang",
+    "Anshumali Shrivastava",
+    "Zhaozhuo Xu"
+   ],
+   "link": "https://arxiv.org/abs/2612.10360v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Scoring KV entries by future-query accessibility retains more useful memory than current-query attention at the same budget.",
+   "method_and_setup": {
+    "method": "MEMENTO: training-free eviction measuring accessibility via batched rereading during decoding.",
+    "setup": "BrowseComp-Plus, τ²-bench, SWE-bench Verified; two 30B-scale reasoning models."
+   },
+   "results": [
+    {
+     "value": "12%",
+     "measures": "of full-attention KV cache at near full-cache accuracy (Muse-Glimmer-30B)",
+     "location": "abstract"
+    }
+   ],
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "context",
+    "memory",
+    "local-models"
+   ],
+   "change_for_agents": "Choose KV eviction by future accessibility rather than current-query importance for multi-turn agent sessions.",
+   "why_it_matters_for_justin": "Keeps long multi-turn agent contexts cheap on local or self-hosted models by retaining entries future turns will use.",
+   "action": "track",
+   "depth": "abstract"
+  }
+ ]
 }
