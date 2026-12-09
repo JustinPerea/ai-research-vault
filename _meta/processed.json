@@ -1,5 +1,227 @@
 [
   {
+    "id": "arxiv:2612.12108",
+    "url": "https://arxiv.org/abs/2612.12108",
+    "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12580",
+    "url": "https://arxiv.org/abs/2612.12580",
+    "title": "Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12621",
+    "url": "https://arxiv.org/abs/2612.12621",
+    "title": "MADE: Pre-Generation Auditing of Directional Exposure in Agent Memory",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.11982",
+    "url": "https://arxiv.org/abs/2612.11982",
+    "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12439",
+    "url": "https://arxiv.org/abs/2612.12439",
+    "title": "GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12564",
+    "url": "https://arxiv.org/abs/2612.12564",
+    "title": "LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12493",
+    "url": "https://arxiv.org/abs/2612.12493",
+    "title": "Recoverable Context Compression for Long-Horizon LLM Agents",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12444",
+    "url": "https://arxiv.org/abs/2612.12444",
+    "title": "From Prompt Engineering to Context Engineering: A Practical Guide for Contemporary AI Tools",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12618",
+    "url": "https://arxiv.org/abs/2612.12618",
+    "title": "Same Text, Different Bindings: Relational Memory in Contextualized KV States",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12725",
+    "url": "https://arxiv.org/abs/2612.12725",
+    "title": "What Makes an Agent Skill Effective?",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.11838",
+    "url": "https://arxiv.org/abs/2612.11838",
+    "title": "Right Tool, Wrong Task: Stopping Malicious Agent Skills Before They Act",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.13587",
+    "url": "https://arxiv.org/abs/2612.13587",
+    "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.13341",
+    "url": "https://arxiv.org/abs/2612.13341",
+    "title": "EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12383",
+    "url": "https://arxiv.org/abs/2612.12383",
+    "title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12523",
+    "url": "https://arxiv.org/abs/2612.12523",
+    "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12533",
+    "url": "https://arxiv.org/abs/2612.12533",
+    "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.11850",
+    "url": "https://arxiv.org/abs/2612.11850",
+    "title": "Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.11778",
+    "url": "https://arxiv.org/abs/2612.11778",
+    "title": "A Large-Scale Characterization of Human-Driven Agentic Workloads",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.11767",
+    "url": "https://arxiv.org/abs/2612.11767",
+    "title": "Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.11854",
+    "url": "https://arxiv.org/abs/2612.11854",
+    "title": "When the Loop Closes: Diagnosing and Repairing RLVR for Small Tool-Use Agents",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12436",
+    "url": "https://arxiv.org/abs/2612.12436",
+    "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.11747",
+    "url": "https://arxiv.org/abs/2612.11747",
+    "title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12163",
+    "url": "https://arxiv.org/abs/2612.12163",
+    "title": "When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.13085",
+    "url": "https://arxiv.org/abs/2612.13085",
+    "title": "WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.13150",
+    "url": "https://arxiv.org/abs/2612.13150",
+    "title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.13160",
+    "url": "https://arxiv.org/abs/2612.13160",
+    "title": "IntentSum: User Intent Summarization from GUI Trajectories with Lightweight Text Models",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12067",
+    "url": "https://arxiv.org/abs/2612.12067",
+    "title": "DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12854",
+    "url": "https://arxiv.org/abs/2612.12854",
+    "title": "ProSPECT: Progress-State Consistency for Task Progress Tracking and Error Propagation Control in LLM Agents",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12732",
+    "url": "https://arxiv.org/abs/2612.12732",
+    "title": "ASGM: Agent System G\u00f6del Machine",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12987",
+    "url": "https://arxiv.org/abs/2612.12987",
+    "title": "ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.13437",
+    "url": "https://arxiv.org/abs/2612.13437",
+    "title": "AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12229",
+    "url": "https://arxiv.org/abs/2612.12229",
+    "title": "Coding Agents (Don't) Adhere to Process Requirements",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12514",
+    "url": "https://arxiv.org/abs/2612.12514",
+    "title": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.13675",
+    "url": "https://arxiv.org/abs/2612.13675",
+    "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.13448",
+    "url": "https://arxiv.org/abs/2612.13448",
+    "title": "OfficeRL: Training Office-Editing Agents via Verified Task Synthesis",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12824",
+    "url": "https://arxiv.org/abs/2612.12824",
+    "title": "Interruption Is Negative Help: A Saved-Effort Currency for Proactive Personalized Assistance",
+    "date_covered": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.12367",
+    "url": "https://arxiv.org/abs/2612.12367",
+    "title": "MaxSail: Navigating the Sea of Web Information with Agentic Search",
+    "date_covered": "2026-12-09"
+  },
+  {
     "id": "arxiv:2612.08011",
     "url": "https://arxiv.org/abs/2612.08011",
     "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",

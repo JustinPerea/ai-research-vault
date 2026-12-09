@@ -1,0 +1,1694 @@
+{
+  "date": "2026-12-09",
+  "schema_version": 1,
+  "source_listing": "https://arxiv.org/list/cs.AI/recent",
+  "items_count": 37,
+  "records": [
+    {
+      "id": "2612.12108v1",
+      "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+      "authors": [
+        "Fei Wang",
+        "Nizar Kadri"
+      ],
+      "link": "https://arxiv.org/abs/2612.12108v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "In a shared agent memory pool with per-user read gating, the write-path extractor can leak another user's stored value into an attacker's record; owner-scoping the extractor's context closes the leak by construction.",
+      "method_and_setup": {
+        "method": "Analysis of the memory write path in Mem0 2.2.1 configured as one shared pool with per-user read gating, plus a re-implementation across extractors and ablations of Mem0's prompt rules.",
+        "setup": "Mem0 2.2.1; 270 wrong-guess writes over 30 targets; extractors including Claude Haiku, a current DeepSeek model and gpt-4o-mini."
+      },
+      "results": [
+        {
+          "value": "252/270",
+          "measures": "wrong-guess writes that leaked on the real library, when the victim's stored memory names them",
+          "location": "abstract"
+        },
+        {
+          "value": "30/30",
+          "measures": "targets leaked",
+          "location": "abstract"
+        },
+        {
+          "value": "0/270",
+          "measures": "leaks with gpt-4o-mini as extractor",
+          "location": "abstract"
+        },
+        {
+          "value": "$0.87$--$1.00$",
+          "measures": "leak rate of six of nine tested extractors with an explicit reconcile cue",
+          "location": "abstract"
+        }
+      ],
+      "limits": "The shared-pool configuration is the authors' construction, which omits Mem0's native per-user id; ablating Mem0's prompt rules isolates no single cause.",
+      "code_or_data": null,
+      "applies_to": [
+        "memory",
+        "security",
+        "agents"
+      ],
+      "change_for_agents": "Treat the memory write path as an access-control boundary: restrict the memory extractor's context to the owning user's records.",
+      "why_it_matters_for_justin": "If Mitamaton or any agent you build keeps one shared memory pool (e.g. Mem0) for several users or profiles, read-side per-user gating is not enough: scope the memory extractor's context to the owner so another user's records never reach it.",
+      "action": "try-now",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12580v1",
+      "title": "Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents",
+      "authors": [
+        "Zheng Jia",
+        "Mengke Chen",
+        "Kangliang Liu",
+        "Yuhan Ye",
+        "Chen Liu",
+        "Xiaohong Weng",
+        "Xinran He",
+        "Huanmin Xu",
+        "Qiutong Pan",
+        "Haiwei Wang",
+        "Min Zhong",
+        "Xianwei Xue"
+      ],
+      "link": "https://arxiv.org/abs/2612.12580v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Jointly maintaining memory schemas and versioned content under one policy (SOMem) guards memory validity in self-evolving agents and beats competing baselines overall on long-term memory benchmarks.",
+      "method_and_setup": {
+        "method": "SOMem: three-tier memory hierarchy updated by a three-stage pipeline, trained with Schema-Conditioned Policy Optimization (SCOPO).",
+        "setup": "Long-term memory benchmarks."
+      },
+      "results": [],
+      "limits": "Resources will be available upon acceptance; the abstract gives no numeric results.",
+      "code_or_data": null,
+      "applies_to": [
+        "memory",
+        "agents"
+      ],
+      "change_for_agents": "Version memory content and keep schema and content under one maintenance policy so flawed memory edits can be traced and repaired.",
+      "why_it_matters_for_justin": "A versioned, traceable memory beats blind overwrites for an agent that keeps learning about your day; worth comparing if Mitamaton's memory ever rewrites stored facts.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12621v1",
+      "title": "MADE: Pre-Generation Auditing of Directional Exposure in Agent Memory",
+      "authors": [
+        "Jianhao Chen",
+        "Shiqin Wang",
+        "Haoyang Chen",
+        "Jiawei Chen",
+        "Jianjie Huang",
+        "Tieyun Qian"
+      ],
+      "link": "https://arxiv.org/abs/2612.12621v1",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "claim": "MADE makes the directional state of a selected memory pack measurable and inspectable before response generation.",
+      "method_and_setup": {
+        "method": "MADE pre-generation audit separating relevance, declared targets, provenance and rendering order, with vector, scalar and non-canceling exposure summaries.",
+        "setup": "Ten Schwartz values; controlled interventions; nine generators; corpus-ID questions."
+      },
+      "results": [
+        {
+          "value": "2.88-point",
+          "measures": "supporting-opposing gap from controlled interventions",
+          "location": "abstract"
+        },
+        {
+          "value": "1.83",
+          "measures": "eleven-level dose-response slope",
+          "location": "abstract"
+        },
+        {
+          "value": "0.44 points",
+          "measures": "aligned packs above opposed packs under matched retrieval score, source, token count and pair constraints",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "memory",
+        "context",
+        "evaluation"
+      ],
+      "change_for_agents": "Audit the memory pack placed in context for its directional pull on declared targets before generating.",
+      "why_it_matters_for_justin": "A way to inspect whether the memories an agent is about to read push it in a direction before it answers; mostly a measurement idea for now.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.11982v1",
+      "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+      "authors": [
+        "Huanming Shen",
+        "Mengyao Xu",
+        "Jiahao Wang",
+        "Yifan Zhang",
+        "Hongtao Chen",
+        "Chen Lin",
+        "Peilin LI",
+        "Ziwei Yuan",
+        "Yongwei Wu",
+        "Mingxing Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.11982v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Co-designing agent memory with KV-reuse serving (FlashMem) improves long-horizon memory benchmark performance while sharply cutting inference cost.",
+      "method_and_setup": {
+        "method": "FlashMem memory organization with on-demand access to original evidence, plus a serving engine that reuses KV across repeated text segments beyond shared prefixes.",
+        "setup": "LoCoMo, LME-S and HaluMem; comparison with PIC methods and RAG with PIC."
+      },
+      "results": [
+        {
+          "value": "10.9%",
+          "measures": "performance improvement on LoCoMo",
+          "location": "abstract"
+        },
+        {
+          "value": "33.1%",
+          "measures": "performance improvement on LME-S",
+          "location": "abstract"
+        },
+        {
+          "value": "62.3%",
+          "measures": "performance improvement on HaluMem",
+          "location": "abstract"
+        },
+        {
+          "value": "93.4%",
+          "measures": "inference cost reduction on LoCoMo",
+          "location": "abstract"
+        },
+        {
+          "value": "91.1%",
+          "measures": "inference cost reduction on LME-S",
+          "location": "abstract"
+        },
+        {
+          "value": "83.2%",
+          "measures": "inference cost reduction on HaluMem",
+          "location": "abstract"
+        },
+        {
+          "value": "30.2%",
+          "measures": "TTFT reduction vs state-of-the-art PIC methods",
+          "location": "abstract"
+        },
+        {
+          "value": "84.6%",
+          "measures": "less persistent KV storage than RAG with PIC",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": [
+        "https://github.com/kvcache-ai/FlashMEM"
+      ],
+      "applies_to": [
+        "memory",
+        "context",
+        "agents"
+      ],
+      "change_for_agents": "Keep constructed agent memory lean with pointers to original evidence, and exploit KV reuse for repeated memory segments at serving time.",
+      "why_it_matters_for_justin": "If your agent memory grows, this pairs a leaner memory layout with KV reuse so long histories stay cheap to serve; code is promised.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12439v1",
+      "title": "GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents",
+      "authors": [
+        "Pengfeng Song",
+        "Yanan Gao"
+      ],
+      "link": "https://arxiv.org/abs/2612.12439v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "A risk-aware gated long-term memory (GuardMem) improves memory accuracy for small models on edge devices while keeping foreground latency low.",
+      "method_and_setup": {
+        "method": "GuardMem: append-only raw logs and hot buffer, bi-temporal state table with raw-log pointers, idle-time filtering and log-probability-gated commits, dual-slot isolation with chunked prefill.",
+        "setup": "1.5B-3.8B quantized backbones; LongMemEval-S; Jetson AGX Orin 30W."
+      },
+      "results": [
+        {
+          "value": "20.7-27.6 percentage points",
+          "measures": "semantic conflict accuracy improvement over deterministic replacement",
+          "location": "abstract"
+        },
+        {
+          "value": "73.8%",
+          "measures": "active conflicts recalled at 25% budget",
+          "location": "abstract"
+        },
+        {
+          "value": "4.3%",
+          "measures": "cold pass-through",
+          "location": "abstract"
+        },
+        {
+          "value": "637.1 ms",
+          "measures": "Jetson AGX Orin 30W foreground TTFT P95",
+          "location": "abstract"
+        },
+        {
+          "value": "1.33 GiB",
+          "measures": "peak memory",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "memory",
+        "local-models",
+        "agents"
+      ],
+      "change_for_agents": "Store raw logs immutably and track permanent vs temporary facts in a bi-temporal table, and isolate background memory maintenance from foreground queries.",
+      "why_it_matters_for_justin": "Close to on-device personal agents: keep raw logs immutable, separate permanent rules from temporary exceptions, and don't let memory maintenance block the user's foreground request.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12564v1",
+      "title": "LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG",
+      "authors": [
+        "Chuhong Xu",
+        "Bo Su",
+        "Ziyao Chen",
+        "Ruiyang Xu",
+        "Shimeng Dai",
+        "Xinyu Qiu"
+      ],
+      "link": "https://arxiv.org/abs/2612.12564v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "The LLM writer's semantic choices shape which claims persist in memory after source revocation and what recovery must remove.",
+      "method_and_setup": {
+        "method": "Comparison of memory transformations and writer models on fixed input answers; prototype recording generation-time dependencies to compare recovery policies.",
+        "setup": "Public question-answering inputs with two human annotators; 200 newly assigned facts; offline replay of fixed queries."
+      },
+      "results": [
+        {
+          "value": "10/43",
+          "measures": "target retention with Claude Haiku writer",
+          "location": "abstract"
+        },
+        {
+          "value": "36/43",
+          "measures": "target retention with GPT-5.6 Sol writer",
+          "location": "abstract"
+        }
+      ],
+      "limits": "Paired input-to-memory comparisons reveal losses concealed by final correctness totals.",
+      "code_or_data": null,
+      "applies_to": [
+        "memory",
+        "persistence"
+      ],
+      "change_for_agents": "Record generation-time dependencies from sources to derived memory notes so revoked sources can be invalidated downstream.",
+      "why_it_matters_for_justin": "If a connected source (email, calendar, notes) is deleted or access is revoked, derived memories and notes can keep its claims; record generation-time dependencies so you can invalidate descendants.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12493v1",
+      "title": "Recoverable Context Compression for Long-Horizon LLM Agents",
+      "authors": [
+        "Sungyeon Kim",
+        "Kevin Cheang",
+        "Murali Krishna Ramanathan",
+        "Anoop Deoras"
+      ],
+      "link": "https://arxiv.org/abs/2612.12493v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Context Bookmarking combines bounded active context with exact recoverability of removed observations and leads the strongest irrecoverable compression baseline on four long-horizon agent benchmarks.",
+      "method_and_setup": {
+        "method": "Training-free progressive cascade compression with deterministic pointers resolvable by a single load call.",
+        "setup": "Four long-horizon agent benchmarks."
+      },
+      "results": [],
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "context",
+        "memory",
+        "agents"
+      ],
+      "change_for_agents": "When compacting an agent's context, replace removed observations with deterministic pointers that a load call can resolve exactly.",
+      "why_it_matters_for_justin": "For long agent sessions, compress context but leave a pointer back to the exact removed observation instead of losing it; training-free, so easy to try in a harness.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12444v1",
+      "title": "From Prompt Engineering to Context Engineering: A Practical Guide for Contemporary AI Tools",
+      "authors": [
+        "Md Zobaer Islam"
+      ],
+      "link": "https://arxiv.org/abs/2612.12444v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Answer quality now depends less on prompt wording and more on everything the model can see when it acts, so context should be engineered deliberately.",
+      "method_and_setup": {
+        "method": "Guide and literature review; comparison of context features across six assistants; three reusable frameworks (CONTEXT stack, 5C lifecycle, maturity ladder).",
+        "setup": null
+      },
+      "results": [],
+      "limits": "A guide without experiments; the abstract reports no measured results.",
+      "code_or_data": null,
+      "applies_to": [
+        "context"
+      ],
+      "change_for_agents": "Design and govern the full context an agent sees (instructions, files, notes, tools, environment, history) rather than only the prompt wording.",
+      "why_it_matters_for_justin": "A checklist vocabulary for what your day-admin agent assembles each wake-up (charter, objects, notes, tools, environment, exchange, trail); useful framing, not a system.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12618v1",
+      "title": "Same Text, Different Bindings: Relational Memory in Contextualized KV States",
+      "authors": [
+        "Jeongho Yoon",
+        "Heuiseok Lim"
+      ],
+      "link": "https://arxiv.org/abs/2612.12618v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "The KV states of summary tokens preserve relationships the summary text leaves unstated, and CarryKV recovers them far better than SnapKV when the question is unknown at cache construction.",
+      "method_and_setup": {
+        "method": "CarryKV: training-free retention and key repositioning of KV states computed in the original context.",
+        "setup": "Controlled entity and value lists; NatRel (120 conversation pairs, eight relations); 13 models; comparison with head-wise SnapKV at equal KV budgets."
+      },
+      "results": [
+        {
+          "value": "80.3%",
+          "measures": "CarryKV mean dual recovery when the question is unknown at cache construction",
+          "location": "abstract"
+        },
+        {
+          "value": "39.9%",
+          "measures": "SnapKV mean dual recovery when the question is unknown",
+          "location": "abstract"
+        },
+        {
+          "value": "81.4%",
+          "measures": "CarryKV when reusing the same caches for other questions",
+          "location": "abstract"
+        },
+        {
+          "value": "19.2%",
+          "measures": "SnapKV when reusing the same caches for other questions",
+          "location": "abstract"
+        }
+      ],
+      "limits": "NatRel uses synthetic conversations.",
+      "code_or_data": null,
+      "applies_to": [
+        "context",
+        "memory"
+      ],
+      "change_for_agents": "When summarizing context for reuse, keep the summary tokens' KV states, not just the summary text, to preserve relational bindings.",
+      "why_it_matters_for_justin": "Summaries of your context can drop who-is-responsible-for-what; carrying the summary tokens' KV states preserves those bindings. Relevant if you compress long histories into summaries.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12725v1",
+      "title": "What Makes an Agent Skill Effective?",
+      "authors": [
+        "Md Juhaer Adittya Pasha",
+        "Yash Ram Nimbalkar",
+        "Aishwarya Pramod Sawant",
+        "Parthosarothi Mahottam",
+        "Xiao Cheng"
+      ],
+      "link": "https://arxiv.org/abs/2612.12725v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "An agent skill raises coding-agent success mainly by directing the agent to the file that needs fixing, and has no measurable effect when the issue already names the affected package; the procedure section most affects how soon the agent edits the target file.",
+      "method_and_setup": {
+        "method": "Controlled leave-one-out ablation of four skill sections (procedure, examples, validation, recovery advice).",
+        "setup": "Claude Haiku 4.5 and Claude Sonnet 5 within Claude Code; 12 SWE-bench Lite issues and 12 purpose-built QuixBugs-seeded repositories; six trials per configuration; 1,728 runs."
+      },
+      "results": [
+        {
+          "value": "30.6%",
+          "measures": "Haiku 4.5 resolved rate on SWE-bench Lite without a skill",
+          "location": "abstract"
+        },
+        {
+          "value": "88.9%",
+          "measures": "Haiku 4.5 resolved rate on SWE-bench Lite with a skill",
+          "location": "abstract"
+        },
+        {
+          "value": "80.6%",
+          "measures": "Sonnet 5 resolved rate without a skill",
+          "location": "abstract"
+        },
+        {
+          "value": "100%",
+          "measures": "Sonnet 5 resolved rate with a skill",
+          "location": "abstract"
+        },
+        {
+          "value": "6.9 points",
+          "measures": "largest pass-rate change from removing a single section",
+          "location": "abstract"
+        }
+      ],
+      "limits": "With 12 tasks, single-section pass-rate changes (at most 6.9 points) are too small to resolve; sections separate only on trajectory measures.",
+      "code_or_data": null,
+      "applies_to": [
+        "skills",
+        "harness",
+        "evaluation"
+      ],
+      "change_for_agents": "Write skills that localize the work and give an ordered procedure; skip skills for tasks that already say where the work is.",
+      "why_it_matters_for_justin": "Directly about your Claude Code skills: a skill pays off when it tells the agent where to look and gives an ordered procedure, and adds little when the task already localizes the work.",
+      "action": "try-now",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.11838v1",
+      "title": "Right Tool, Wrong Task: Stopping Malicious Agent Skills Before They Act",
+      "authors": [
+        "Ismail Hossain",
+        "Tanzim Ahad",
+        "Sai Puppala",
+        "Md. Jahangir Alam",
+        "Sajedul Talukder"
+      ],
+      "link": "https://arxiv.org/abs/2612.11838v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "A three-point defense (SkillMediator) that vets skills before installation, authorizes them per task and contains high-impact actions at runtime lowers attack success while keeping most benign task success.",
+      "method_and_setup": {
+        "method": "SkillMediator: capability and evidence graph per skill, deterministic analysis plus structured semantic judges, runtime gate on high-impact actions.",
+        "setup": "Internal marketplace corpus, temporal holdout, three agent platforms, external test set from Liu et al.'s malicious-skill corpus; baselines: artifact scanners, guard models, agent runtime defenses."
+      },
+      "results": [
+        {
+          "value": "55%",
+          "measures": "attack success without the defense (combined runtime suite)",
+          "location": "abstract"
+        },
+        {
+          "value": "10%",
+          "measures": "attack success with SkillMediator",
+          "location": "abstract"
+        },
+        {
+          "value": "89%",
+          "measures": "benign task success with SkillMediator",
+          "location": "abstract"
+        },
+        {
+          "value": "92%",
+          "measures": "benign task success without any defense",
+          "location": "abstract"
+        },
+        {
+          "value": "8%",
+          "measures": "attack success with static least privilege",
+          "location": "abstract"
+        },
+        {
+          "value": "53%",
+          "measures": "benign tasks completed with static least privilege",
+          "location": "abstract"
+        },
+        {
+          "value": "22%",
+          "measures": "attack success against SkillMediator under trajectory-adaptive attacks",
+          "location": "abstract"
+        }
+      ],
+      "limits": "Under trajectory-adaptive attacks, attack success against SkillMediator rises to 22%.",
+      "code_or_data": null,
+      "applies_to": [
+        "skills",
+        "security",
+        "agents"
+      ],
+      "change_for_agents": "Gate high-impact actions from installed skills on whether the user's current task and the skill's declared purpose support them.",
+      "why_it_matters_for_justin": "You install skills in Claude Code: a task-scoped runtime gate catches malicious skill actions without the big benign-task cost of static least privilege.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.13587v1",
+      "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
+      "authors": [
+        "Ziru Chen",
+        "Ramya Sree Boppana",
+        "Linfeng Song",
+        "Mehran Khodabandeh",
+        "Nanyun Peng",
+        "Huan Sun",
+        "Florian Luisier",
+        "Honglong Cai"
+      ],
+      "link": "https://arxiv.org/abs/2612.13587v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Reference-free skill evolution is feasible, but LLM self-verification (critique and validation quality) is a key bottleneck.",
+      "method_and_setup": {
+        "method": "SkillOpt-GDP: reference-free pipeline using LLMs to critique trajectories, generate skills and validate updates; GDPJudgeBench diagnostic benchmark.",
+        "setup": "GDPval; transfer to unseen JobBench tasks."
+      },
+      "results": [
+        {
+          "value": "5.0",
+          "measures": "absolute-point improvement in weighted rubric scores on GDPval (up to)",
+          "location": "abstract"
+        },
+        {
+          "value": "4.3",
+          "measures": "point gain on unseen JobBench tasks from transferred skills (up to)",
+          "location": "abstract"
+        }
+      ],
+      "limits": "LLM self-verification is identified as a key bottleneck for scalable agent self-evolution.",
+      "code_or_data": null,
+      "applies_to": [
+        "skills",
+        "agents",
+        "evaluation"
+      ],
+      "change_for_agents": "When evolving skills without ground truth, check the quality of the LLM critique and validation separately before retaining updates.",
+      "why_it_matters_for_justin": "Your skills evolve from experience without ground-truth checks; this says the LLM critique and the validation step are the bottleneck, so don't auto-accept self-validated skill edits.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.13341v1",
+      "title": "EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries",
+      "authors": [
+        "Wei Yuan",
+        "Luoxuan Weng",
+        "Qianghuai Jia",
+        "Feng Gu",
+        "Longyue Wang",
+        "Weihua Luo"
+      ],
+      "link": "https://arxiv.org/abs/2612.13341v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Regression-gated admission of skill-library edits (EvoSkillQA) improves overall replay pass and reduces historical regression compared with target-only rewriting.",
+      "method_and_setup": {
+        "method": "EvoSkillQA: failure observation, candidate construction (typed constraints or structural proposals), change admission by replay in isolated candidate library versions.",
+        "setup": "135-skill library from 1,275,341 Alibaba Cloud web-support query occurrences; 120 matched repair tasks, three seeds; 400-query human-reviewed frozen benchmark; 20,000-query time-isolated audit."
+      },
+      "results": [
+        {
+          "value": "96.67%",
+          "measures": "triggers repaired by target-only whole-skill rewriting",
+          "location": "abstract"
+        },
+        {
+          "value": "94.72%",
+          "measures": "triggers repaired by EvoSkillQA",
+          "location": "abstract"
+        },
+        {
+          "value": "88.35%",
+          "measures": "overall replay pass before",
+          "location": "abstract"
+        },
+        {
+          "value": "94.05%",
+          "measures": "overall replay pass with EvoSkillQA",
+          "location": "abstract"
+        },
+        {
+          "value": "10.58%",
+          "measures": "historical regression before",
+          "location": "abstract"
+        },
+        {
+          "value": "5.10%",
+          "measures": "historical regression with EvoSkillQA",
+          "location": "abstract"
+        },
+        {
+          "value": "82.00%",
+          "measures": "answer pass on 400-query frozen benchmark before",
+          "location": "abstract"
+        },
+        {
+          "value": "94.00%",
+          "measures": "answer pass on 400-query frozen benchmark after",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "skills",
+        "evaluation",
+        "persistence"
+      ],
+      "change_for_agents": "Admit skill-library edits only after replay over target, historical and adjacent cases in an isolated candidate version.",
+      "why_it_matters_for_justin": "If you keep a growing skill library, gate edits with replay over historical cases so a fix for one failure doesn't break old behavior.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12383v1",
+      "title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution",
+      "authors": [
+        "Jiaxi Li",
+        "Huaqin Zhao",
+        "Zhisheng Qi",
+        "Haowen Xu",
+        "Bing He",
+        "Zhongzhi Li",
+        "Ninghao Liu",
+        "Yu Wang",
+        "Jin Lu"
+      ],
+      "link": "https://arxiv.org/abs/2612.12383v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Tracing failures backward to their root causes and using the attributions to repair skills improves self-evolving agent success over the strongest baselines.",
+      "method_and_setup": {
+        "method": "Forth-and-Back: skill induction from successful trajectories plus backward stepwise failure attribution for skill repair and failure-experience distillation.",
+        "setup": "WebArena-verified and AppWorld."
+      },
+      "results": [
+        {
+          "value": "10.3 percentage points",
+          "measures": "task success gain on WebArena-verified (up to)",
+          "location": "abstract"
+        },
+        {
+          "value": "12.0",
+          "measures": "points gain in task completion on AppWorld",
+          "location": "abstract"
+        },
+        {
+          "value": "7.9",
+          "measures": "points gain in scenario completion on AppWorld",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": [
+        "https://github.com/plusnli/Forth-and-Back"
+      ],
+      "applies_to": [
+        "skills",
+        "agents"
+      ],
+      "change_for_agents": "Attribute agent failures to the root-cause step and repair the specific skill involved.",
+      "why_it_matters_for_justin": "When your agent fails, tracing the failure back to the step that caused it gives better skill repairs than summarizing the failure as a whole.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12523v1",
+      "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents",
+      "authors": [
+        "Hemanth HM"
+      ],
+      "link": "https://arxiv.org/abs/2612.12523v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Calibrated tool-schema pruning and retrieval (Tool-Prune) cuts prompt tokens and cost for agents with large MCP/SDK tool catalogs and lifts tool-selection accuracy on compact local models.",
+      "method_and_setup": {
+        "method": "Tool-Prune: TurboQuant offline quantized retriever, on-device WebGPU/WASM decision models, cloud calibrated-probability tier, uncertainty-aware drop-off filter, confidence-gated dispatch.",
+        "setup": "Gorilla BFCL_v3_multiple (200 queries, 443 tools); 60-tool, 79-query benchmark across seven LLMs; 1,610 live Claude Code sessions."
+      },
+      "results": [
+        {
+          "value": "99.0%",
+          "measures": "offline TurboQuant local Top-1 on BFCL_v3_multiple",
+          "location": "abstract"
+        },
+        {
+          "value": "87%",
+          "measures": "prompt-token cut on Claude Haiku 5.5",
+          "location": "abstract"
+        },
+        {
+          "value": "15.2%",
+          "measures": "local Gemma 3 1B tool selection before pruning",
+          "location": "abstract"
+        },
+        {
+          "value": "96.2%",
+          "measures": "local Gemma 3 1B tool selection after pruning",
+          "location": "abstract"
+        },
+        {
+          "value": "USD 0.042",
+          "measures": "warm-cache cost per task before",
+          "location": "abstract"
+        },
+        {
+          "value": "USD 0.022",
+          "measures": "warm-cache cost per task after deferred Top-5 pruning",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "mcp",
+        "tool-use",
+        "local-models"
+      ],
+      "change_for_agents": "Retrieve a small, calibrated subset of tool schemas per turn instead of attaching the whole MCP catalog to the prompt.",
+      "why_it_matters_for_justin": "If your MCP stack exposes many tools, retrieving a short candidate set per turn cuts prompt tokens and cost and helps small local models pick the right tool.",
+      "action": "try-now",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12533v1",
+      "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+      "authors": [
+        "Haowen Gao",
+        "Shasha Guo",
+        "Liang Pang",
+        "Haoran Chen",
+        "Zhaoyang Liu",
+        "Huawei Shen",
+        "Xueqi Cheng"
+      ],
+      "link": "https://arxiv.org/abs/2612.12533v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "API-guided task synthesis plus execution-grounded policy optimization improves tool-using agents in data-scarce API ecosystems over vanilla GRPO.",
+      "method_and_setup": {
+        "method": "AnyTool-Agent: API-Guided Compositional Synthesis and Execution-Grounded Policy Optimization (EGPO).",
+        "setup": "AppWorld (three backbones) and BFCL multi-turn (two backbones)."
+      },
+      "results": [
+        {
+          "value": "2.4",
+          "measures": "times as many distinct APIs covered as random exploration",
+          "location": "abstract"
+        },
+        {
+          "value": "10.26 percentage points",
+          "measures": "SFT avg@4 improvement vs APIGen-MT adaptation",
+          "location": "abstract"
+        },
+        {
+          "value": "2.53-6.60",
+          "measures": "avg@4 improvement of EGPO over vanilla GRPO on AppWorld",
+          "location": "abstract"
+        },
+        {
+          "value": "3.81-7.38",
+          "measures": "avg@4 improvement of EGPO over vanilla GRPO on BFCL multi-turn",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "tool-use",
+        "agents"
+      ],
+      "change_for_agents": "Synthesize tool-use training tasks from API specifications and give per-action credit from execution feedback rather than uniform trajectory rewards.",
+      "why_it_matters_for_justin": "Relevant if you train or fine-tune a local model to call your own app APIs (Bridge/Modules); mostly a training recipe.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.11850v1",
+      "title": "Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent",
+      "authors": [
+        "Hakan Torun",
+        "Ali Yılmaz"
+      ],
+      "link": "https://arxiv.org/abs/2612.11850v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Harness optimizations and decision-model choices substantially change coding-agent session cost, but single-turn savings often vanish in multi-turn sessions.",
+      "method_and_setup": {
+        "method": "Cost measurement of harness levers in the production terminal coding agent puq code.",
+        "setup": "504 test-graded multi-turn benchmark sessions, single-turn task runs, same-model comparisons with five other agents."
+      },
+      "results": [
+        {
+          "value": "51%",
+          "measures": "twelve-turn session cost cut from optimizations on Claude Opus 5.5",
+          "location": "abstract"
+        },
+        {
+          "value": "28%",
+          "measures": "twelve-turn session cost cut from optimizations on Sonnet 5.5",
+          "location": "abstract"
+        },
+        {
+          "value": "17-40%",
+          "measures": "cost cut from dropping effort from high to medium",
+          "location": "abstract"
+        },
+        {
+          "value": "65%",
+          "measures": "less cost than Claude Code on Opus with the model router choosing Sonnet",
+          "location": "abstract"
+        },
+        {
+          "value": "40-61%",
+          "measures": "gains on single-turn tasks that fell to within noise in sessions",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "harness",
+        "context"
+      ],
+      "change_for_agents": "Evaluate harness cost optimizations on whole multi-turn sessions and check usage reports for context re-billed by harness defects.",
+      "why_it_matters_for_justin": "For your Claude Code / harness stack: measure cost levers on whole sessions, watch for harness defects that re-bill cached context, and treat effort level as a big cost knob.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.11778v1",
+      "title": "A Large-Scale Characterization of Human-Driven Agentic Workloads",
+      "authors": [
+        "William Nixon",
+        "Muxin Tian",
+        "Yunjia Zheng",
+        "Haryadi S. Gunawi",
+        "Juncheng Yang"
+      ],
+      "link": "https://arxiv.org/abs/2612.11778v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Agentic coding sessions are long-lived bursts separated by idle periods, cache reads dominate cost, and a 15-minute KV-cache retention captures most practical reuse.",
+      "method_and_setup": {
+        "method": "Trace analysis of production agentic inference traffic.",
+        "setup": "3.7 months of FreeInference traffic; 209B input tokens; 12K sessions; 13 agent harnesses."
+      },
+      "results": [
+        {
+          "value": "15-minute",
+          "measures": "KV-cache retention time that captures most practical reuse",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": [
+        "https://github.com/HarvardMadSys/freeinference_agentic_trace"
+      ],
+      "applies_to": [
+        "harness",
+        "context"
+      ],
+      "change_for_agents": "Avoid harness context mutations that break prefix reuse, and size KV-cache retention around the idle gaps between agent bursts.",
+      "why_it_matters_for_justin": "Useful for sizing caches and understanding that idle gaps and harness context edits break prefix caching in agent sessions.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.11767v1",
+      "title": "Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents",
+      "authors": [
+        "Srinivas Padmanabhuni"
+      ],
+      "link": "https://arxiv.org/abs/2612.11767v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Agent testing should check actions and terminal state, not replies; an open checklist of 110 test designs and a deterministic runner (agentest) check agent actions over standard trace artifacts.",
+      "method_and_setup": {
+        "method": "Open catalogue of 110 test designs plus the agentest runner applying universal rules over OpenTelemetry GenAI traces, A2A AgentCard and MCP tool annotations.",
+        "setup": "404 synthetic example inputs, 440 template-labelled synthetic traces, 92 golden oracle cases; repeated runs over 113 bundled agents."
+      },
+      "results": [],
+      "limits": "The paper discusses where heuristic checks fall short; standards mappings describe test coverage, not compliance.",
+      "code_or_data": null,
+      "applies_to": [
+        "evaluation",
+        "tool-use",
+        "mcp",
+        "security"
+      ],
+      "change_for_agents": "Test agent actions and end state from traces rather than the agent's own report, and treat missing evidence as n/a, not pass.",
+      "why_it_matters_for_justin": "A ready checklist and deterministic runner to test what your agent actually did (not what it said), using traces and MCP tool annotations.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.11854v1",
+      "title": "When the Loop Closes: Diagnosing and Repairing RLVR for Small Tool-Use Agents",
+      "authors": [
+        "Ajitabh Kumar"
+      ],
+      "link": "https://arxiv.org/abs/2612.11854v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Single-turn RLVR does not improve small tool-use agents over SFT, but executing the tool loop during rollout (multi-turn GRPO) repairs the collapse of a 2B model.",
+      "method_and_setup": {
+        "method": "Controlled comparison of seven RLVR objectives, then multi-turn rollouts executing the tool loop; trace forensics.",
+        "setup": "Small tool-use agents (2B and 4B SFT anchors); n = 3 seeds."
+      },
+      "results": [
+        {
+          "value": "4.3%",
+          "measures": "evaluation trajectories completed by the 2B SFT anchor",
+          "location": "abstract"
+        },
+        {
+          "value": "58.7%",
+          "measures": "evaluation trajectories completed under multi-turn GRPO",
+          "location": "abstract"
+        },
+        {
+          "value": "3.7%",
+          "measures": "grounded finals before",
+          "location": "abstract"
+        },
+        {
+          "value": "56.0%",
+          "measures": "grounded finals after",
+          "location": "abstract"
+        }
+      ],
+      "limits": "Two infrastructure masquerades each moved scores 10-14 points before trace forensics exposed them.",
+      "code_or_data": null,
+      "applies_to": [
+        "tool-use",
+        "local-models",
+        "evaluation"
+      ],
+      "change_for_agents": "Use multi-turn tool-loop rollouts when applying RL to small tool-use agents.",
+      "why_it_matters_for_justin": "If you post-train small local models for tool use, train with multi-turn tool-loop rollouts; single-turn RL won't see the failure modes that matter.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12436v1",
+      "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+      "authors": [
+        "Qiang Yu",
+        "Chuanyi Liu"
+      ],
+      "link": "https://arxiv.org/abs/2612.12436v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "A provenance-guided reasoning guard on each tool call (SRGuard) lowers indirect prompt-injection attack success while keeping utility competitive with baseline defenses.",
+      "method_and_setup": {
+        "method": "SRGuard: server-prefilled security rules, fixed provenance questions, LoRA-tuned Qwen3-8B auditor, defense server, four-level verdict.",
+        "setup": "Seven AgentDojo and AgentDyn suites; 11 baseline defenses; five white-box adaptive attacks."
+      },
+      "results": [
+        {
+          "value": "0.8% to 2.3%",
+          "measures": "ASR on AgentDojo",
+          "location": "abstract"
+        },
+        {
+          "value": "1.1% to 3.5%",
+          "measures": "ASR on AgentDyn",
+          "location": "abstract"
+        },
+        {
+          "value": "1.7% to 3.3%",
+          "measures": "ASR under five white-box adaptive attacks",
+          "location": "abstract"
+        }
+      ],
+      "limits": "Compared with StepGuard, SRGuard trades a lower Utility on AgentDyn for its ASR reduction.",
+      "code_or_data": null,
+      "applies_to": [
+        "security",
+        "tool-use",
+        "agents"
+      ],
+      "change_for_agents": "Check the provenance of tool-call arguments before executing calls that follow untrusted tool responses.",
+      "why_it_matters_for_justin": "A runtime guard on tool calls that checks where the arguments came from, relevant when your agent reads untrusted email or web content before acting.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.11747v1",
+      "title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+      "authors": [
+        "Yuncan Zhang",
+        "Yilang Tan",
+        "Wenshuang Shen",
+        "Zongze Yan",
+        "Fujun He",
+        "Wenqing Chen",
+        "Huaxiang Cai",
+        "Nianji Zhan",
+        "Zibin Zheng"
+      ],
+      "link": "https://arxiv.org/abs/2612.11747v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "The effects of substituting a smaller model at one span of an agent workflow often diverge from local agreement and do not consistently align resource savings with task outcomes.",
+      "method_and_setup": {
+        "method": "IMPACT four-condition intervention protocol from a common restored pre-invocation state.",
+        "setup": "Six cohorts across AppWorld, LoCoMo and SWE-bench; four agent implementations; 88,080 live continuations."
+      },
+      "results": [],
+      "limits": null,
+      "code_or_data": [
+        "https://github.com/tanylang/AgentSubBench"
+      ],
+      "applies_to": [
+        "agents",
+        "evaluation",
+        "harness"
+      ],
+      "change_for_agents": "Evaluate cheaper-model substitutions inside agents by downstream workflow outcomes from a restored pre-invocation state.",
+      "why_it_matters_for_justin": "Before routing some agent steps to a cheaper or local model, measure downstream effects from a restored state, not just local agreement.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12163v1",
+      "title": "When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents",
+      "authors": [
+        "Kejing Xia",
+        "Zhenbang Du",
+        "Shenglong Yao",
+        "Lucheng Fu",
+        "Hui Shen",
+        "Xutao Ma",
+        "Lixuan Wei",
+        "Mingzhe Li",
+        "Xiangchi Yuan",
+        "Dachuan Shi",
+        "Qirui Jin",
+        "B. Aditya Prakash",
+        "Wenke Lee",
+        "Renqian Luo"
+      ],
+      "link": "https://arxiv.org/abs/2612.12163v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Learning when to observe again lets computer-use agents group consecutive GUI operations, improving OSWorld success with fewer model calls and lower inference cost.",
+      "method_and_setup": {
+        "method": "BoundaryTrace supervision for observation boundaries, fine-tuning on rewritten chunks, cost-aware RL in interactive rollouts.",
+        "setup": "OSWorld."
+      },
+      "results": [
+        {
+          "value": "48.2\\%",
+          "measures": "base model strict task success on OSWorld",
+          "location": "abstract"
+        },
+        {
+          "value": "55.0\\%",
+          "measures": "LookAgain-CUA strict task success on OSWorld",
+          "location": "abstract"
+        },
+        {
+          "value": "31\\%",
+          "measures": "fewer model calls",
+          "location": "abstract"
+        },
+        {
+          "value": "46\\%",
+          "measures": "lower inference cost",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "computer-use",
+        "agents"
+      ],
+      "change_for_agents": "Let computer-use agents execute several predictable GUI operations per observation and learn when a new observation is needed.",
+      "why_it_matters_for_justin": "For GUI/computer-use agents, let the agent batch predictable actions between observations to cut calls and cost without losing success.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.13085v1",
+      "title": "WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents",
+      "authors": [
+        "Maosheng Qin",
+        "Xinyu Hu",
+        "Jinglei Chen",
+        "Jiexiang Wang",
+        "Sheng Guo",
+        "Haobo Wang"
+      ],
+      "link": "https://arxiv.org/abs/2612.13085v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Generating web-agent training trajectories from a state-transition graph of observed interactions reduces task hallucination and trajectory noise.",
+      "method_and_setup": {
+        "method": "WebLinker: skeletal State-Transition Graph, experience-augmented densification loop, Semantic Walker.",
+        "setup": "WebArena and Mind2Web."
+      },
+      "results": [],
+      "limits": "The abstract gives no numeric results.",
+      "code_or_data": [
+        "https://github.com/QMMMS/WebLinker"
+      ],
+      "applies_to": [
+        "computer-use",
+        "agents"
+      ],
+      "change_for_agents": "Synthesize web-agent supervision from observed site transitions rather than generated instructions.",
+      "why_it_matters_for_justin": "A way to synthesize executable web-agent training trajectories from observed interactions; training-side.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.13150v1",
+      "title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+      "authors": [
+        "Yicheng Tao",
+        "Jun Araki",
+        "Lukas Lange"
+      ],
+      "link": "https://arxiv.org/abs/2612.13150v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Trajectory-aware reranking of grep results reduces irrelevant and repeated context for coding-agent issue localization, lowering cost while keeping or improving results.",
+      "method_and_setup": {
+        "method": "Agentic-Grep: grep candidate generation plus feedback-trained, trajectory-aware reranker.",
+        "setup": "LocBench and SWE-bench Verified."
+      },
+      "results": [
+        {
+          "value": "40.3%",
+          "measures": "estimated cost relative to plain grep on LocBench",
+          "location": "abstract"
+        },
+        {
+          "value": "42.2%",
+          "measures": "model-call reduction on LocBench",
+          "location": "abstract"
+        },
+        {
+          "value": "10%",
+          "measures": "fewer tokens than plain grep on SWE-bench Verified",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "context",
+        "harness",
+        "agents"
+      ],
+      "change_for_agents": "Rank grep results by the agent's current trajectory and deprioritize code already shown in earlier turns.",
+      "why_it_matters_for_justin": "Coding agents lean on grep; ranking matches by the current trajectory and skipping already-shown code cuts repeated context.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.13160v1",
+      "title": "IntentSum: User Intent Summarization from GUI Trajectories with Lightweight Text Models",
+      "authors": [
+        "Yirui Zhan",
+        "Ji Deng",
+        "Jun Gao"
+      ],
+      "link": "https://arxiv.org/abs/2612.13160v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "A small offline text model with action-guided OCR differencing (IntentSum) summarizes user intent from GUI trajectories competitively with larger multimodal baselines.",
+      "method_and_setup": {
+        "method": "IntentSum: local OCR, action-guided OCR differencing, small text encoder-decoder (FLAN-T5-base).",
+        "setup": "Comparison with larger baselines including a 7B baseline; single RTX A6000."
+      },
+      "results": [
+        {
+          "value": "4.1\\%",
+          "measures": "average relative BiFact F1 improvement over larger baselines",
+          "location": "abstract"
+        },
+        {
+          "value": "1.014 seconds",
+          "measures": "end-to-end inference per trajectory",
+          "location": "abstract"
+        },
+        {
+          "value": "2.5",
+          "measures": "times faster than the 7B baseline",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": [
+        "https://github.com/marlcplhra/IntentSum"
+      ],
+      "applies_to": [
+        "memory",
+        "computer-use",
+        "local-models",
+        "agents"
+      ],
+      "change_for_agents": "Build personalized user memory from text changes between GUI actions using a small offline model.",
+      "why_it_matters_for_justin": "Close to Mitamaton: infer what the user was trying to do from on-screen text changes with a tiny offline model, feeding personalized memory without a big multimodal model.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12067v1",
+      "title": "DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs",
+      "authors": [
+        "Hannah Sansford",
+        "Peter A. Devine",
+        "Nick Ryan",
+        "Ben Sirb",
+        "Alex Chiocchi"
+      ],
+      "link": "https://arxiv.org/abs/2612.12067v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Executing a procedural graph with a small decision model enforces procedure steps at a fraction of the inference cost of generative LLM agents.",
+      "method_and_setup": {
+        "method": "DeciderGraph: procedural graph of permitted actions plus a small decision model acting as a classifier; optional LoRA adaptation or escalation to a reasoning model.",
+        "setup": "Two benchmarks; 9B-parameter Elephant-1 decision model."
+      },
+      "results": [
+        {
+          "value": "9--170 times",
+          "measures": "inference cost per correct answer of generative LLM baselines relative to DeciderGraph",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "local-models",
+        "harness"
+      ],
+      "change_for_agents": "Represent fixed procedures as graphs of permitted actions and let a small decision model choose among them.",
+      "why_it_matters_for_justin": "For fixed day-admin procedures, encode the allowed steps as a graph and use a small decision model to pick branches, enforcing the procedure cheaply.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12854v1",
+      "title": "ProSPECT: Progress-State Consistency for Task Progress Tracking and Error Propagation Control in LLM Agents",
+      "authors": [
+        "Tengda Guo",
+        "Qingyue Zhang",
+        "Shuocheng Hei",
+        "Juntian Huang",
+        "Shao-Lun Huang"
+      ],
+      "link": "https://arxiv.org/abs/2612.12854v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Tracking task progress in an external state and verifying action consistency before and after execution (ProSPECT) improves long-horizon LLM agent reliability with limited overhead.",
+      "method_and_setup": {
+        "method": "ProSPECT: external progress state, prospective and retrospective consistency verification, rule-based risk screening plus structured LLM verifier; ProSPECT-Diag benchmark.",
+        "setup": "WebShop, tau^2-bench and AppWorld."
+      },
+      "results": [],
+      "limits": "The abstract gives no numeric results.",
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "harness",
+        "evaluation"
+      ],
+      "change_for_agents": "Maintain an external task-progress state and check each agent action against it before and after execution.",
+      "why_it_matters_for_justin": "A pattern for stopping an agent from drifting: track task progress in an external state and check each action against it before and after execution.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12732v1",
+      "title": "ASGM: Agent System Gödel Machine",
+      "authors": [
+        "Minxi Yan",
+        "Changzhi Liu",
+        "Yilun Liu",
+        "Mengyue Wang",
+        "Zefeng Wang",
+        "Sikuan Yan",
+        "Xiaowen Ma",
+        "Zixuan Cao",
+        "Yunpu Ma"
+      ],
+      "link": "https://arxiv.org/abs/2612.12732v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Evolving a whole multi-agent system's organization (roles and coordination) improves performance, with organizational evolution accounting for the largest share of gains.",
+      "method_and_setup": {
+        "method": "Agent System Godel Machine (ASGM): open-ended evolution of a complete MAS guided by execution feedback and cross-lineage experience.",
+        "setup": "Three benchmarks and three model backbones."
+      },
+      "results": [
+        {
+          "value": "65.4%",
+          "measures": "performance gain over the initial system (up to)",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "multi-agent",
+        "agents"
+      ],
+      "change_for_agents": "Treat the multi-agent organization itself (roles, coordination policies) as an object to improve from execution feedback.",
+      "why_it_matters_for_justin": "Suggests the structure of a multi-agent setup (roles, coordination) is a lever worth tuning, not just individual prompts.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12987v1",
+      "title": "ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching",
+      "authors": [
+        "Taoran Fu",
+        "Ziqian Wang",
+        "Shugong Xu"
+      ],
+      "link": "https://arxiv.org/abs/2612.12987v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Training agents to predict future actions at action boundaries (ForeAct) improves success and reduces dead-end entry without test-time search.",
+      "method_and_setup": {
+        "method": "ForeAct: Latent Future-Action Prediction and Plan-Consistency Regularization on lightweight heads removed at deployment.",
+        "setup": "tau^2-Bench Airline and Retail, AppWorld, SWE-bench Verified."
+      },
+      "results": [
+        {
+          "value": "8.6 points",
+          "measures": "macro-average success improvement over a ReAct agent finetuned on the same demonstrations",
+          "location": "abstract"
+        },
+        {
+          "value": "9.7%",
+          "measures": "dead-end entry before on tau^2-Bench",
+          "location": "abstract"
+        },
+        {
+          "value": "3.4%",
+          "measures": "dead-end entry after on tau^2-Bench",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents"
+      ],
+      "change_for_agents": "Add future-action prediction objectives during agent training to reduce irreversible dead ends.",
+      "why_it_matters_for_justin": "A training-time way to make agents avoid dead ends without test-time search; relevant only if you train models.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.13437v1",
+      "title": "AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents",
+      "authors": [
+        "Guoshenghui Zhao",
+        "Jinting Liu",
+        "Tan Yu",
+        "Weijie Zhao"
+      ],
+      "link": "https://arxiv.org/abs/2612.13437v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Replay-verified counterfactual supervision trains a world model (CAWM) that ranks repairs for failed agent executions.",
+      "method_and_setup": {
+        "method": "AgentBlackBox diagnosis and repair proposals evaluated by verified replay; Counterfactual Agent World Model (CAWM).",
+        "setup": "2WikiMultiHopQA, DBBench and OSBench."
+      },
+      "results": [
+        {
+          "value": "84.3-92.4%",
+          "measures": "failures with a successful candidate recovered with one repair trial",
+          "location": "abstract"
+        },
+        {
+          "value": "15.49%",
+          "measures": "recovery across all retained failures on 2WikiMultiHopQA",
+          "location": "abstract"
+        },
+        {
+          "value": "12.16%",
+          "measures": "recovery across all retained failures on DBBench",
+          "location": "abstract"
+        },
+        {
+          "value": "12.92%",
+          "measures": "recovery across all retained failures on OSBench",
+          "location": "abstract"
+        }
+      ],
+      "limits": "Across all retained failures, recovery rates are 15.49%, 12.16% and 12.92%.",
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "evaluation"
+      ],
+      "change_for_agents": "Evaluate proposed repairs to failed agent runs by verified replay from appropriate restart conditions.",
+      "why_it_matters_for_justin": "A way to turn failed agent runs into tested repair candidates via replay; useful for agent debugging loops.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12229v1",
+      "title": "Coding Agents (Don't) Adhere to Process Requirements",
+      "authors": [
+        "Zipeng Ling",
+        "Dayi Lin",
+        "Prachi Patel",
+        "Summer Davies",
+        "Sarah Payne",
+        "Judge Hiciano",
+        "Gemma Garriga",
+        "Zhou Yang"
+      ],
+      "link": "https://arxiv.org/abs/2612.12229v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Coding agents follow only about 38.4%-52.5% of specified process requirements on average, so test-based evaluation does not show process adherence.",
+      "method_and_setup": {
+        "method": "Extraction of 771 process requirements from 51 instruction sources, semantic mutation, evaluation of adherence.",
+        "setup": "Four models with mini-SWE-agent on 100 SWE-bench Pro tasks."
+      },
+      "results": [
+        {
+          "value": "38.4%-52.5%",
+          "measures": "average share of original process requirements followed",
+          "location": "abstract"
+        },
+        {
+          "value": "28.2%-42.4%",
+          "measures": "adherence to a requirement removed from the prompt",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "evaluation",
+        "harness"
+      ],
+      "change_for_agents": "Check and correct process-requirement violations during agent runtime instead of assuming prompt instructions are followed.",
+      "why_it_matters_for_justin": "Echoes yesterday's owner-rules finding: agents often skip process steps in their instructions, so enforce process at runtime rather than relying on the prompt.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12514v1",
+      "title": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution",
+      "authors": [
+        "Hongan Li",
+        "Guoqing Xia",
+        "Lipeng Ma",
+        "Bin Liang",
+        "Sihang Jiang",
+        "Yanghua Xiao",
+        "Bo Xu"
+      ],
+      "link": "https://arxiv.org/abs/2612.12514v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Learning attribution guidance from evolving analyses of failures (LEAF) improves step-level and joint failure attribution in multi-agent systems.",
+      "method_and_setup": {
+        "method": "LEAF: experiential learning from differences between initial and reviewed attribution analyses.",
+        "setup": "Two LLMs on TraceElephant and Who&When."
+      },
+      "results": [
+        {
+          "value": "1.54-7.27 pp",
+          "measures": "improvement over the experience-learning baseline on exact step-level and joint attribution accuracy",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "multi-agent",
+        "evaluation"
+      ],
+      "change_for_agents": "Derive reusable failure-attribution guidance by comparing initial and reviewed analyses of multi-agent failures.",
+      "why_it_matters_for_justin": "For multi-agent debugging, learning from how attribution judgments change under review helps find the responsible step.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.13675v1",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "authors": [
+        "Yaoyin Zhang",
+        "Chongjun Tu",
+        "Zhibo Wang",
+        "Wei Cheng",
+        "Shuang Li",
+        "Difan Zou",
+        "Gang Yu"
+      ],
+      "link": "https://arxiv.org/abs/2612.13675v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Auxiliary prediction of ordered task-relevant state changes (OSCP) improves RL of foundation-model agents over GRPO without extra environment interaction or inference cost.",
+      "method_and_setup": {
+        "method": "OSCP auxiliary prediction targets from ordered state changes in successful rollouts, joint loss with RL objective.",
+        "setup": "Qwen2.5-7B-Instruct; ALFWorld, WebShop, ScienceWorld."
+      },
+      "results": [
+        {
+          "value": "84.6%",
+          "measures": "average task success on ALFWorld",
+          "location": "abstract"
+        },
+        {
+          "value": "73.9%",
+          "measures": "average task success on WebShop",
+          "location": "abstract"
+        },
+        {
+          "value": "9.5",
+          "measures": "percentage-point gain over GRPO on ALFWorld",
+          "location": "abstract"
+        },
+        {
+          "value": "5.8",
+          "measures": "percentage-point gain over GRPO on WebShop",
+          "location": "abstract"
+        },
+        {
+          "value": "40.6%",
+          "measures": "fewer collected rollouts than GRPO to reach 40% training success on ScienceWorld",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents"
+      ],
+      "change_for_agents": "Use ordered task-relevant state changes from successful rollouts as auxiliary training targets for agent RL.",
+      "why_it_matters_for_justin": "A training-side RL improvement for agents; little direct effect on your stack unless you train.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.13448v1",
+      "title": "OfficeRL: Training Office-Editing Agents via Verified Task Synthesis",
+      "authors": [
+        "Mingxuan Li",
+        "Jingbo Zhou",
+        "Le Zhang",
+        "Dejing Dou",
+        "Hua Wu"
+      ],
+      "link": "https://arxiv.org/abs/2612.13448v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Training an office-editing agent with verifiable rewards from executable OOXML rules (OfficeRL) improves it over its base model and a larger model on professional office benchmarks.",
+      "method_and_setup": {
+        "method": "OfficeRL: 675 executable OOXML rules, multi-goal task synthesis, deterministic scorer; RL with DPPO-TV on Qwen3.5-9B.",
+        "setup": "SpreadsheetBench Verified, PPT-Eval, WordEval, OmegaUse-OfficeVal."
+      },
+      "results": [
+        {
+          "value": "20.0 percentage points",
+          "measures": "PPT-Eval success-rate improvement relative to Qwen3.5-9B",
+          "location": "abstract"
+        },
+        {
+          "value": "18.8 points",
+          "measures": "SpreadsheetBench Verified pass-rate improvement relative to Qwen3.5-9B",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": [
+        "https://github.com/baidu-frontier-research/OfficeRL"
+      ],
+      "applies_to": [
+        "agents",
+        "evaluation"
+      ],
+      "change_for_agents": "Verify agent edits by checking the saved file against executable rules for the intended effect.",
+      "why_it_matters_for_justin": "Verifiable edit checks on saved files are a pattern for agents that edit documents; a day-admin agent editing notes or docs could use file-level verification.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12824v1",
+      "title": "Interruption Is Negative Help: A Saved-Effort Currency for Proactive Personalized Assistance",
+      "authors": [
+        "Yixin Su",
+        "Zhiyuan Ma",
+        "Bing Tian Dai",
+        "Yuhua Li",
+        "Yueguo Chen",
+        "Rui Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.12824v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Deciding proactive actions by saved user effort, counting interruptions as negative help (SAVE), improves saved steps over external proactive policies.",
+      "method_and_setup": {
+        "method": "SAVE decision layer on top of a step predictor, learning saved effort from usage logs.",
+        "setup": "Frozen replays on three real-world datasets."
+      },
+      "results": [
+        {
+          "value": "13.6",
+          "measures": "saved steps per 100 decision points gained by SAVE-H over the strongest external policy (up to)",
+          "location": "abstract"
+        }
+      ],
+      "limits": "Evaluated in frozen replays, not online.",
+      "code_or_data": null,
+      "applies_to": [
+        "agents"
+      ],
+      "change_for_agents": "Choose whether and how much a proactive assistant acts unasked by expected user effort saved, penalizing steps the user must undo.",
+      "why_it_matters_for_justin": "Very relevant to Mitamaton's proactive day-admin behavior: decide whether to act unasked by the user's saved effort, counting the cost of undoing wrong guesses.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.12367v1",
+      "title": "MaxSail: Navigating the Sea of Web Information with Agentic Search",
+      "authors": [
+        "Mone Marina",
+        "Yuepeng Sheng",
+        "Yibo Liu",
+        "Tian Zhao",
+        "Xingye Chen",
+        "Xingran Zhao",
+        "Yongshun Zhang",
+        "Yizhang Chen",
+        "Yuwei Huang",
+        "Anxiang Zeng"
+      ],
+      "link": "https://arxiv.org/abs/2612.12367v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "MaxSail with VeriMax context management achieves strong open-web search results with fewer tool-use rounds.",
+      "method_and_setup": {
+        "method": "MaxSail: mid-training, SFT, RL; VeriMax context management with answer verification.",
+        "setup": "4B, 9B and 35B-A3B models; BrowseComp, DeepSearchQA, LoHoSearch; AVG@8."
+      },
+      "results": [
+        {
+          "value": "86.9%",
+          "measures": "BrowseComp, 35B-A3B with VeriMax",
+          "location": "abstract"
+        },
+        {
+          "value": "90.7",
+          "measures": "F1 on DeepSearchQA",
+          "location": "abstract"
+        },
+        {
+          "value": "48.3%",
+          "measures": "held-out LoHoSearch",
+          "location": "abstract"
+        }
+      ],
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "context",
+        "tool-use"
+      ],
+      "change_for_agents": "Guide search-agent exploration with answer verification to reduce tool-use rounds.",
+      "why_it_matters_for_justin": "Context management guided by answer verification can cut tool-use rounds in research agents.",
+      "action": "track",
+      "depth": "abstract"
+    }
+  ]
+}
