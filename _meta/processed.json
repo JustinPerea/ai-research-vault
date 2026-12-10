@@ -1,5 +1,227 @@
 [
   {
+    "id": "arxiv:2612.14093",
+    "url": "https://arxiv.org/abs/2612.14093",
+    "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14993",
+    "url": "https://arxiv.org/abs/2612.14993",
+    "title": "OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.13756",
+    "url": "https://arxiv.org/abs/2612.13756",
+    "title": "SeaMem: Structured Evidence Access for Long-Term Agent Memory",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14626",
+    "url": "https://arxiv.org/abs/2612.14626",
+    "title": "Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14007",
+    "url": "https://arxiv.org/abs/2612.14007",
+    "title": "A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14381",
+    "url": "https://arxiv.org/abs/2612.14381",
+    "title": "CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14376",
+    "url": "https://arxiv.org/abs/2612.14376",
+    "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14415",
+    "url": "https://arxiv.org/abs/2612.14415",
+    "title": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14019",
+    "url": "https://arxiv.org/abs/2612.14019",
+    "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.15230",
+    "url": "https://arxiv.org/abs/2612.15230",
+    "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.15249",
+    "url": "https://arxiv.org/abs/2612.15249",
+    "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.15347",
+    "url": "https://arxiv.org/abs/2612.15347",
+    "title": "EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14010",
+    "url": "https://arxiv.org/abs/2612.14010",
+    "title": "Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.13801",
+    "url": "https://arxiv.org/abs/2612.13801",
+    "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.13739",
+    "url": "https://arxiv.org/abs/2612.13739",
+    "title": "DBCooker: A Database Kernel-Specialized Coding Agent Harness",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.15113",
+    "url": "https://arxiv.org/abs/2612.15113",
+    "title": "Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.13974",
+    "url": "https://arxiv.org/abs/2612.13974",
+    "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.15274",
+    "url": "https://arxiv.org/abs/2612.15274",
+    "title": "Authorizing Agent Tool Calls on Clean Model State",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14080",
+    "url": "https://arxiv.org/abs/2612.14080",
+    "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14401",
+    "url": "https://arxiv.org/abs/2612.14401",
+    "title": "Safety Gates for Vision Language Agents That Act on Screenshots",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14107",
+    "url": "https://arxiv.org/abs/2612.14107",
+    "title": "The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14219",
+    "url": "https://arxiv.org/abs/2612.14219",
+    "title": "TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14773",
+    "url": "https://arxiv.org/abs/2612.14773",
+    "title": "A2SI: Designing Agent-to-Software Interfaces",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14628",
+    "url": "https://arxiv.org/abs/2612.14628",
+    "title": "Which Rules Govern Which Actions: Specification Modeling of Agent Skills",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.13980",
+    "url": "https://arxiv.org/abs/2612.13980",
+    "title": "Who Said That? Identity and Intent in Coding-Agent Handoffs",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14735",
+    "url": "https://arxiv.org/abs/2612.14735",
+    "title": "Governing AI Agent Swarms via Cost-Aware Multi-Task Peer Prediction",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.15369",
+    "url": "https://arxiv.org/abs/2612.15369",
+    "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.15367",
+    "url": "https://arxiv.org/abs/2612.15367",
+    "title": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14957",
+    "url": "https://arxiv.org/abs/2612.14957",
+    "title": "Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.15112",
+    "url": "https://arxiv.org/abs/2612.15112",
+    "title": "What You Type Is What Leaks: Privacy in Federated Training of GUI Agents",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14921",
+    "url": "https://arxiv.org/abs/2612.14921",
+    "title": "SG-GRPO: Spatially Guided Group-Relative Policy Optimization for GUI Agents",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14924",
+    "url": "https://arxiv.org/abs/2612.14924",
+    "title": "OpenFrogNano: Training 4B Coding Agents via Loop RL",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14970",
+    "url": "https://arxiv.org/abs/2612.14970",
+    "title": "Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.15161",
+    "url": "https://arxiv.org/abs/2612.15161",
+    "title": "Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.14636",
+    "url": "https://arxiv.org/abs/2612.14636",
+    "title": "Scaling Trajectory Evolution for Long-Horizon Search Agents",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.11116",
+    "url": "https://arxiv.org/abs/2612.11116",
+    "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+    "date_covered": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.13254",
+    "url": "https://arxiv.org/abs/2612.13254",
+    "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+    "date_covered": "2026-12-10"
+  },
+  {
     "id": "arxiv:2612.12108",
     "url": "https://arxiv.org/abs/2612.12108",
     "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
