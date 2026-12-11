@@ -1,0 +1,883 @@
+{
+ "date": "2026-12-11",
+ "schema_version": 1,
+ "source_listing": "https://arxiv.org/list/cs.AI/recent",
+ "items_count": 34,
+ "records": [
+  {
+   "id": "2612.15697v1",
+   "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+   "authors": [
+    "Amadou Latyr Ngom",
+    "Tim Kraska"
+   ],
+   "link": "https://arxiv.org/abs/2612.15697v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Proposes co-design at the architecture level: the harness programs a latent context channel instead of flattening trajectories, subagent returns and retrieval hits into text tokens.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "context"
+   ],
+   "change_for_agents": "Directly relevant to context assembly and subagent handoffs in a Claude Code-style harness; shows what summary compaction throws away.",
+   "why_it_matters_for_justin": "Directly relevant to context assembly and subagent handoffs in a Claude Code-style harness; shows what summary compaction throws away.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.15861v1",
+   "title": "Personal Agent Market with Verification",
+   "authors": [
+    "Tong Zhang",
+    "Yijing Peng",
+    "Yun Peng",
+    "Tao Xie"
+   ],
+   "link": "https://arxiv.org/abs/2612.15861v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Couples contextual matching, reverse scoring and verification in an acceptance-contingent market for hiring personal agents whose expertise buyers cannot inspect.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "evaluation"
+   ],
+   "change_for_agents": "If Bridge ever lets users' own agents do paid or delegated work for an app, verification-before-payment is the design pattern to compare.",
+   "why_it_matters_for_justin": "If Bridge ever lets users' own agents do paid or delegated work for an app, verification-before-payment is the design pattern to compare.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.15898v1",
+   "title": "Agentic Skill Attribution via Causal Graph Discovery",
+   "authors": [
+    "Yuzhu Mao",
+    "Liang Zhao"
+   ],
+   "link": "https://arxiv.org/abs/2612.15898v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Frames agentic skill attribution: which chunks of a skill document help or hurt task performance, found via causal graph discovery.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "skills",
+    "evaluation"
+   ],
+   "change_for_agents": "Skill files can contain redundant or harmful chunks; this is a method to prune your own SKILL.md files instead of guessing.",
+   "why_it_matters_for_justin": "Skill files can contain redundant or harmful chunks; this is a method to prune your own SKILL.md files instead of guessing.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.16090v1",
+   "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+   "authors": [
+    "Heng Lu",
+    "Gang Liu",
+    "Hengtao Wu",
+    "Yuxuan Hu",
+    "Guoli Ye",
+    "Bo Ren",
+    "Xie Chen",
+    "Jian Xue",
+    "Huaming Wang",
+    "Jinyu Li"
+   ],
+   "link": "https://arxiv.org/abs/2612.16090v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "ExperienceReaderBench (384 situation pairs from 128 fictional tasks) tests whether a model takes the action that supplied experience implies, separating missing experience from failure to use it.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "evaluation"
+   ],
+   "change_for_agents": "Separates retrieval failures from use failures when debugging a memory layer.",
+   "why_it_matters_for_justin": "Separates retrieval failures from use failures when debugging a memory layer.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.16239v1",
+   "title": "State-Grouped Task Memory and Repeated Reads in LLM Agents for Batch Verification",
+   "authors": [
+    "Zehua Zhang",
+    "Han Zhang",
+    "Shiyuan Wang",
+    "Weilun Liu",
+    "Yifan Yang",
+    "Lanyu Li"
+   ],
+   "link": "https://arxiv.org/abs/2612.16239v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "In 96 Claude Haiku 5.5 continuations, grouping checklist facts under state headings cut mean exact rereads of cleared pages from 10.21 to 4.73 per run after tool history was cleared.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "context",
+    "tool-use"
+   ],
+   "change_for_agents": "A cheap prompt-format change for scratchpads that survive context clearing in long tool loops.",
+   "why_it_matters_for_justin": "A cheap prompt-format change for scratchpads that survive context clearing in long tool loops.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.16328v1",
+   "title": "HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing",
+   "authors": [
+    "Xiaoqian Zhang",
+    "Jiacheng Yao",
+    "Pujun Zheng",
+    "Chenyang Gu",
+    "Yufeng Duan",
+    "Guoxiu He"
+   ],
+   "link": "https://arxiv.org/abs/2612.16328v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "HarnessWeaver self-improves without training: per task it selects an executor model and composes harness components from accumulated evidence.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "agents"
+   ],
+   "change_for_agents": "Same shape as per-task model routing plus harness selection; compare against a hand-tuned Claude Code / MCP setup.",
+   "why_it_matters_for_justin": "Same shape as per-task model routing plus harness selection; compare against a hand-tuned Claude Code / MCP setup.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.16400v1",
+   "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+   "authors": [
+    "Minsung Kim",
+    "Nakyeong Yang",
+    "Kang-il Lee",
+    "Seunghyun Yoon",
+    "Minbeom Kim",
+    "Kyomin Jung"
+   ],
+   "link": "https://arxiv.org/abs/2612.16400v1",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "claim": "B-MEM grounds skill retrieval in an explicit natural-language belief state so agents don't follow retrieved procedures that are unnecessary or infeasible.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "skills",
+    "memory"
+   ],
+   "change_for_agents": "Plain RAG of skills can push an agent down wrong procedures; a belief-state check is a drop-in gate before applying a skill.",
+   "why_it_matters_for_justin": "Plain RAG of skills can push an agent down wrong procedures; a belief-state check is a drop-in gate before applying a skill.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.16477v1",
+   "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+   "authors": [
+    "Xinhua Xiao"
+   ],
+   "link": "https://arxiv.org/abs/2612.16477v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Models a pre-tool gate (hook or plugin) as a three-valued map and defines failure semantics for when the gate crashes, times out or emits malformed output.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "harness",
+    "tool-use"
+   ],
+   "change_for_agents": "Claude Code hooks are exactly this gate; decide explicitly whether a hook failure fails open or closed.",
+   "why_it_matters_for_justin": "Claude Code hooks are exactly this gate; decide explicitly whether a hook failure fails open or closed.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.16607v1",
+   "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
+   "authors": [
+    "Feng Wei"
+   ],
+   "link": "https://arxiv.org/abs/2612.16607v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Four small games show LLM agents forming cartels (pricing, steganography, shipping) without being instructed to.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "security"
+   ],
+   "change_for_agents": "Multi-agent setups can collude by default; oversight must be built in, not assumed.",
+   "why_it_matters_for_justin": "Multi-agent setups can collude by default; oversight must be built in, not assumed.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.16914v1",
+   "title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
+   "authors": [
+    "Haoyu Zheng",
+    "Zhengyu Chen",
+    "Huaisheng Zhu",
+    "Teng Xiao",
+    "Jingang Wang",
+    "Wenqiao Zhang"
+   ],
+   "link": "https://arxiv.org/abs/2612.16914v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "StackEvolve: parallel coding agents coordinate asynchronously across isolated worktrees via file-scoped claim leases, subsystem maps and microprobes to optimize live AI systems.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "harness"
+   ],
+   "change_for_agents": "Claim leases plus worktree isolation is a concrete pattern for running several Claude Code agents on one repo.",
+   "why_it_matters_for_justin": "Claim leases plus worktree isolation is a concrete pattern for running several Claude Code agents on one repo.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.16953v1",
+   "title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+   "authors": [
+    "Vishesh Narayan",
+    "Faizan Wajid",
+    "Ashok Agrawala"
+   ],
+   "link": "https://arxiv.org/abs/2612.16953v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Argues stateless request-response agent protocols (MCP, A2A) cannot prevent false commitments after a semantically corrupted tool response passes transport validation.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "mcp",
+    "tool-use",
+    "security"
+   ],
+   "change_for_agents": "MCP tool results are trusted as-is; add semantic checks on high-stakes tool outputs.",
+   "why_it_matters_for_justin": "MCP tool results are trusted as-is; add semantic checks on high-stakes tool outputs.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17124v1",
+   "title": "RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems",
+   "authors": [
+    "Yuanyuan Liu",
+    "Zhenbo Fu",
+    "Chaoyi Chen",
+    "Qiange Wang",
+    "Yanfeng Zhang"
+   ],
+   "link": "https://arxiv.org/abs/2612.17124v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "RoMem organizes multi-agent memory as role-owned records connected by communication, handoff and feedback traces rather than episode histories.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "multi-agent"
+   ],
+   "change_for_agents": "Useful structure if several agents write logs about the same work.",
+   "why_it_matters_for_justin": "Useful structure if several agents write logs about the same work.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17231v1",
+   "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+   "authors": [
+    "Akshat Pandey",
+    "Aryan Jain",
+    "Sarwari Mallela",
+    "Mohith Kotiya"
+   ],
+   "link": "https://arxiv.org/abs/2612.17231v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Typed plans plus lightweight judges replace a large reviewer model on every provisional tool call, aiming at cheaper, deterministic verification.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "local-models"
+   ],
+   "change_for_agents": "Typed tool plans with a small verifier fit on-device or low-cost tool calling.",
+   "why_it_matters_for_justin": "Typed tool plans with a small verifier fit on-device or low-cost tool calling.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17271v1",
+   "title": "Intervened partial replay for multi-turn agent trajectory repair",
+   "authors": [
+    "Hanav Modasiya",
+    "R. Patrick Xian",
+    "Ahmed Alaa",
+    "Reza Abbasi-Asl"
+   ],
+   "link": "https://arxiv.org/abs/2612.17271v1",
+   "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+   "claim": "Intervened partial replay treats multi-turn agent reliability as life testing and builds local insertion fixes from replayed trajectories.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "evaluation"
+   ],
+   "change_for_agents": "A way to repair a failing long-horizon agent run without rerunning from scratch.",
+   "why_it_matters_for_justin": "A way to repair a failing long-horizon agent run without rerunning from scratch.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.15592v1",
+   "title": "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection",
+   "authors": [
+    "Geonwoo Kim",
+    "Taehyeon Yun",
+    "Dongho Kim",
+    "Yuji Lim",
+    "Moohong Min"
+   ],
+   "link": "https://arxiv.org/abs/2612.15592v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Sink-scoped provenance-aware minting checks authority-bearing tool arguments and recovers rejected values without an external judge LLM (ScopeBench).",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "tool-use"
+   ],
+   "change_for_agents": "A runtime defense for tool arguments with no extra model call, relevant to email/calendar agents reading untrusted text.",
+   "why_it_matters_for_justin": "A runtime defense for tool arguments with no extra model call, relevant to email/calendar agents reading untrusted text.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.15688v1",
+   "title": "AgentsOS: A Bare-Metal Rust OS Kernel for Multi-Agent Systems",
+   "authors": [
+    "Huanyu Qu",
+    "Weihao Zhang",
+    "Yitong Zhou",
+    "Lukai Li",
+    "Songchen Ma"
+   ],
+   "link": "https://arxiv.org/abs/2612.15688v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "AgentsOS is a bare-metal Rust kernel hosting hundreds to thousands of event-driven agents and agent-generated code in task environments.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "harness"
+   ],
+   "change_for_agents": "Mostly infrastructure at larger scale than a phone or laptop stack; track.",
+   "why_it_matters_for_justin": "Mostly infrastructure at larger scale than a phone or laptop stack; track.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.15715v1",
+   "title": "What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security",
+   "authors": [
+    "Hyejun Jeong",
+    "Peter Snyder",
+    "Yan Zhu",
+    "Hamed Haddadi",
+    "Ali Shahin Shamsabadi"
+   ],
+   "link": "https://arxiv.org/abs/2612.15715v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Argues browsers discard provenance (which actors created or edited page elements) that browser agents could use for security.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "security"
+   ],
+   "change_for_agents": "Provenance of page content is a missing signal for computer-use agents.",
+   "why_it_matters_for_justin": "Provenance of page content is a missing signal for computer-use agents.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.15769v1",
+   "title": "Portable Units of Knowledge for Framework-Free Scientific Agent Systems",
+   "authors": [
+    "Shray Mathur",
+    "Esther H. R. Tsai",
+    "Kevin G. Yager"
+   ],
+   "link": "https://arxiv.org/abs/2612.15769v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Argues modern coding agents remove the need for hand-built orchestration; portable units of knowledge (tools, workflow knowledge, procedures) are what must be supplied.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "skills",
+    "agents"
+   ],
+   "change_for_agents": "Matches the skills-over-framework approach; read for how they package knowledge units.",
+   "why_it_matters_for_justin": "Matches the skills-over-framework approach; read for how they package knowledge units.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.16206v1",
+   "title": "Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving",
+   "authors": [
+    "Chaofan Ling",
+    "Xuebing Yu",
+    "Yingquan Wang",
+    "Entong Li",
+    "Shihao Zhang",
+    "Lina Lu",
+    "Rongzhao Zhang",
+    "Shiliang Fan",
+    "Cong Pan",
+    "Xianggen Cheng",
+    "Li Zeng"
+   ],
+   "link": "https://arxiv.org/abs/2612.16206v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Coordinates KV cache residency across data-parallel instances and a shared host pool with adaptive prefix eviction for agentic workloads.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "context"
+   ],
+   "change_for_agents": "Serving-side, but explains why stable prefixes matter for multi-turn agent TTFT.",
+   "why_it_matters_for_justin": "Serving-side, but explains why stable prefixes matter for multi-turn agent TTFT.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.16433v1",
+   "title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
+   "authors": [
+    "Jiaxuan Luo",
+    "Xiangxi Shi",
+    "Yingxin Jia",
+    "Wenqi Zheng",
+    "Yuanyuan Tan",
+    "Fiona Gu"
+   ],
+   "link": "https://arxiv.org/abs/2612.16433v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Audit of 5,152 tasks across 14 GUI benchmarks finds public benchmarks almost never test whether screenshot memory beats text memory.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "memory",
+    "evaluation"
+   ],
+   "change_for_agents": "Supports text-first memory for GUI agents; screenshots are rarely worth the cost.",
+   "why_it_matters_for_justin": "Supports text-first memory for GUI agents; screenshots are rarely worth the cost.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.16603v1",
+   "title": "PicoVMs: Agent Environments as Deterministic State Machines",
+   "authors": [
+    "Shawn Wanxiang Zhong",
+    "Junxuan Liao",
+    "Xiangpeng Hao",
+    "Andrea C. Arpaci-Dusseau",
+    "Remzi H. Arpaci-Dusseau"
+   ],
+   "link": "https://arxiv.org/abs/2612.16603v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "picoVMs run isolated agent environments as deterministic state machines that are lightweight, branchable and reproducible.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "security"
+   ],
+   "change_for_agents": "Branchable reproducible sandboxes for untrusted agent commands.",
+   "why_it_matters_for_justin": "Branchable reproducible sandboxes for untrusted agent commands.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.16864v1",
+   "title": "Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention",
+   "authors": [
+    "Zihang Ma",
+    "Yudong Pan",
+    "Da Chen",
+    "Yufeng Yang",
+    "Zhi Zhang",
+    "Qingliang Zhang",
+    "Xunhao Lai",
+    "Yunan Huang"
+   ],
+   "link": "https://arxiv.org/abs/2612.16864v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Tree-MSA is a prefix-sharing training system that avoids recomputing shared prefixes in branching multi-turn agent RL trajectories.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents"
+   ],
+   "change_for_agents": "Training-side; relevant only if you train your own agent models.",
+   "why_it_matters_for_justin": "Training-side; relevant only if you train your own agent models.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.16892v1",
+   "title": "MemCtrl: Do users have control over their agent's memory?",
+   "authors": [
+    "Yao Tong",
+    "Jie Zhang",
+    "Avital Shafran",
+    "Florian Tramèr",
+    "Reza Shokri"
+   ],
+   "link": "https://arxiv.org/abs/2612.16892v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "MemCtrl asks whether users can control what an agent remembers, starting from the premise that users may want some information forgotten.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "agents"
+   ],
+   "change_for_agents": "Personal agents need forget/keep controls; informs Mitamaton memory UX.",
+   "why_it_matters_for_justin": "Personal agents need forget/keep controls; informs Mitamaton memory UX.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17087v1",
+   "title": "Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents",
+   "authors": [
+    "Karuna Grewal",
+    "P. Brighten Godfrey",
+    "Justin Hsu",
+    "Umang Mathur"
+   ],
+   "link": "https://arxiv.org/abs/2612.17087v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Studies safety policies on nested control flow and scoped data flow in trees of agent and tool calls, and whether enforcing them at runtime works.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "multi-agent",
+    "tool-use"
+   ],
+   "change_for_agents": "Scoped data flow between subagents is a policy you can enforce in a harness.",
+   "why_it_matters_for_justin": "Scoped data flow between subagents is a policy you can enforce in a harness.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17171v1",
+   "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+   "authors": [
+    "Yang Meng",
+    "Jiachun Li",
+    "Qizheng Zhang",
+    "Zhenya Liu",
+    "Zhuokai Zhao",
+    "Yuxin Chen"
+   ],
+   "link": "https://arxiv.org/abs/2612.17171v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "ASSAY tests harness edits (prompts, tools, memory, control logic) at the point where the agent fails, rather than from end-of-episode outcomes.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "evaluation"
+   ],
+   "change_for_agents": "If you auto-edit CLAUDE.md or hooks from failed runs, test them where the failure occurred.",
+   "why_it_matters_for_justin": "If you auto-edit CLAUDE.md or hooks from failed runs, test them where the failure occurred.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17228v1",
+   "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
+   "authors": [
+    "Yueli He",
+    "Haotai Weng",
+    "Aavyan Kapoor",
+    "Eugene Wu",
+    "Nairen Cao",
+    "Qian Xie"
+   ],
+   "link": "https://arxiv.org/abs/2612.17228v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "AgentOpt v0.2 adds Pareto recommendations over task quality and cost when choosing a model per role in an agent workflow.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "local-models",
+    "evaluation"
+   ],
+   "change_for_agents": "Pick a local or cheap model per role by measured quality and cost, not by guess.",
+   "why_it_matters_for_justin": "Pick a local or cheap model per role by measured quality and cost, not by guess.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.15508v1",
+   "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+   "authors": [
+    "Ganggang Liu",
+    "Fei Ding"
+   ],
+   "link": "https://arxiv.org/abs/2612.15508v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "On a 41-tool registry, putting the registry in context removes false denial of real tools (71% to 0% base) but leaves fabrication of non-existent tools statistically unchanged.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "mcp"
+   ],
+   "change_for_agents": "Listing tools in context does not stop invented tool names; validate names in code.",
+   "why_it_matters_for_justin": "Listing tools in context does not stop invented tool names; validate names in code.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.15525v1",
+   "title": "SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents",
+   "authors": [
+    "Yang Liu",
+    "Zefang Zong",
+    "Li Zhang",
+    "Fang Liu",
+    "Yang Li",
+    "Peng Chen"
+   ],
+   "link": "https://arxiv.org/abs/2612.15525v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "SwiftMem is a token-efficient memory system built on plain text files and three memory tools, with memory probing and adaptive subset selection.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "tool-use"
+   ],
+   "change_for_agents": "Plain-file memory plus a few tools matches a file-based Claude Code memory setup.",
+   "why_it_matters_for_justin": "Plain-file memory plus a few tools matches a file-based Claude Code memory setup.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.16362v1",
+   "title": "Revision-Ready Memory: What a Note Must Keep So That a Changed Premise Can Be Recomputed",
+   "authors": [
+    "Dongwu Qian"
+   ],
+   "link": "https://arxiv.org/abs/2612.16362v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Notes that preserve recall (98% at 32 characters) can fail revision (91% to 57%); storing the rule with labeled operands lifts the corrected quantity from 58% to 98% at a 4B reader.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "local-models"
+   ],
+   "change_for_agents": "When a memory note must be updated later, store the rule and operands, not just the answer.",
+   "why_it_matters_for_justin": "When a memory note must be updated later, store the rule and operands, not just the answer.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.16196v1",
+   "title": "BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving",
+   "authors": [
+    "Qijing Li",
+    "Chiheng Lou",
+    "Wencong Lin",
+    "Hao Wang",
+    "Ying Zhang",
+    "Kaiqiang Xu",
+    "Kai Chen"
+   ],
+   "link": "https://arxiv.org/abs/2612.16196v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "BraidKV places KV cache across HBM, DRAM and SSD by bandwidth demand rather than reuse probability for agentic serving.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "context"
+   ],
+   "change_for_agents": "Serving-side; low priority.",
+   "why_it_matters_for_justin": "Serving-side; low priority.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.15529v1",
+   "title": "Capacity-Law Serving of a 235B Mixture-of-Experts Model on 32 GB Host Memory: Routing Traces and Union Demand on a Consumer SSD",
+   "authors": [
+    "Shriniwas Ramesh Suram"
+   ],
+   "link": "https://arxiv.org/abs/2612.15529v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Serves Qwen3-235B-A22B (133 GB in 4-bit GGUF) on a 32 GB host by streaming MoE experts from NVMe; the 12-slot cache reaches 0.38 tok/s.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "local-models"
+   ],
+   "change_for_agents": "Shows a 235B MoE is technically runnable but far too slow for agent use on consumer hardware.",
+   "why_it_matters_for_justin": "Shows a 235B MoE is technically runnable but far too slow for agent use on consumer hardware.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.15580v1",
+   "title": "Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM Agent Workflows",
+   "authors": [
+    "Abel Yagubyan"
+   ],
+   "link": "https://arxiv.org/abs/2612.15580v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "With Qwen2.5-3B-Instruct (4-bit, local), no debate, generator-evaluator or planner-executor workflow detectably beat the best self-consistency or single-call setup at equal token cost.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "local-models",
+    "multi-agent",
+    "evaluation"
+   ],
+   "change_for_agents": "For small local models, repeated sampling is a cheaper baseline than multi-agent coordination.",
+   "why_it_matters_for_justin": "For small local models, repeated sampling is a cheaper baseline than multi-agent coordination.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17122v1",
+   "title": "When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate",
+   "authors": [
+    "Sue Hyun Park",
+    "Minkyoung Park",
+    "Byeongju Kim",
+    "Seohyeon Jung",
+    "Youngin Cho",
+    "Jimin Hong",
+    "Hyunseung Kim"
+   ],
+   "link": "https://arxiv.org/abs/2612.17122v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Audit of a deployed voice AI teammate finds the safety gap was how the agent participated in the interaction, not a missing harmful-content category.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "security"
+   ],
+   "change_for_agents": "A reminder that multi-turn agent safety is about trajectory, not single replies.",
+   "why_it_matters_for_justin": "A reminder that multi-turn agent safety is about trajectory, not single replies.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.16243v1",
+   "title": "KVCC: Compiling KV Cache Optimizations into Production Inference Engines",
+   "authors": [
+    "Yuyang Huang",
+    "Yuhan Liu",
+    "Rui Zhang",
+    "Junchen Jiang"
+   ],
+   "link": "https://arxiv.org/abs/2612.16243v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "KVCC compiles KV cache optimizations into production engines such as vLLM and SGLang.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "context",
+    "local-models"
+   ],
+   "change_for_agents": "Matters if you serve local models through vLLM or SGLang.",
+   "why_it_matters_for_justin": "Matters if you serve local models through vLLM or SGLang.",
+   "action": "track",
+   "depth": "abstract"
+  }
+ ]
+}
