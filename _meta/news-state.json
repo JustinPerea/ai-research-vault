@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-12T02:15:07Z",
- "previous_run": "2026-12-11T06:09:21Z",
+ "last_run": "2026-12-13T02:18:56Z",
+ "previous_run": "2026-12-12T02:15:07Z",
  "seen": {
   "anthropic-news:ai-for-science-expands-foundations-research-institutions": "2026-10-29",
   "anthropic-news:alignment-assessment-ukaisi": "2026-10-27",
@@ -282,6 +282,7 @@
   "langchain-blog:https://www.langchain.com/blog/december-2026-langchain-newsletter": "2026-12-12",
   "langchain-blog:https://www.langchain.com/blog/design-agent": "2026-10-28",
   "langchain-blog:https://www.langchain.com/blog/evaluating-openwiki-with-wikibench": "2026-12-06",
+  "langchain-blog:https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group": "2026-12-13",
   "langchain-blog:https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces": "2026-12-06",
   "langchain-blog:https://www.langchain.com/blog/fix-your-coding-agent-bill": "2026-11-20",
   "langchain-blog:https://www.langchain.com/blog/from-tasks-to-goals": "2026-11-17",
@@ -312,6 +313,7 @@
   "langchain-blog:https://www.langchain.com/blog/proactive-agents": "2026-10-29",
   "langchain-blog:https://www.langchain.com/blog/promptim": "2026-11-10",
   "langchain-blog:https://www.langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith": "2026-11-18",
+  "langchain-blog:https://www.langchain.com/blog/second-frontier-of-intelligence": "2026-12-13",
   "langchain-blog:https://www.langchain.com/blog/series-c": "2026-11-17",
   "langchain-blog:https://www.langchain.com/blog/the-agent-lake": "2026-11-25",
   "langchain-blog:https://www.langchain.com/blog/the-art-of-loop-engineering": "2026-10-29",
