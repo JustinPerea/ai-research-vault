@@ -1,0 +1,1080 @@
+{
+ "date": "2026-12-14",
+ "schema_version": 1,
+ "source_listing": "https://arxiv.org/list/cs.AI/recent",
+ "items_count": 35,
+ "records": [
+  {
+   "id": "2612.18323v1",
+   "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+   "authors": [
+    "Teng Wang",
+    "Qiqiang Lin",
+    "Hongjiang Chen",
+    "Jinxiang Xia",
+    "Jiamu Zhou",
+    "Xiaoyun Mo",
+    "Junjie Wu",
+    "Jiaye Wang",
+    "Yingyun Cui",
+    "Heyuan Huang",
+    "Jihong Wang",
+    "Xiangmou Qu",
+    "Jiaxin Yin",
+    "Mingzhi Wang",
+    "Jiadeng Huang",
+    "Yin Zhao",
+    "Haoyu Zhang",
+    "Weiwen Liu",
+    "Zhuosheng Zhang",
+    "Weinan Zhang",
+    "Xingyu Lou",
+    "Jun Wang"
+   ],
+   "link": "https://arxiv.org/abs/2612.18323v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Production mobile GUI agent system (ColorGUI) built on co-evolving the model and its harness, aimed at real-device reliability as apps change.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "harness"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Closest match to a phone-side agent that has to survive app changes; study how the harness adapts.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17453v1",
+   "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+   "authors": [
+    "Donghua Cai",
+    "Yunfei Chu",
+    "Yongheng Deng",
+    "Ruixun Liu",
+    "Yuxuan Wang",
+    "Hongcheng Liu",
+    "Jin Xu",
+    "Ju Ren"
+   ],
+   "link": "https://arxiv.org/abs/2612.17453v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "OmniMemory: unified audiovisual memory for long-horizon interactive assistants whose experience outgrows the context window.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Memory that keeps auditory cues is relevant to a wake-up-screen assistant that sees and hears a day.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.18192v1",
+   "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+   "authors": [
+    "Kaichen He",
+    "Siyuan Cao",
+    "Zihao Wang",
+    "Yitao Liang",
+    "Zilong Zheng",
+    "Yiwu Zhong"
+   ],
+   "link": "https://arxiv.org/abs/2612.18192v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "CoGrow: agentic co-evolution where a planner decomposes tasks into skills and invokes controllers, code or tools.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "skills"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Skill decomposition quality is the weak link for planner-plus-skills stacks like Claude Code skills.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17637v1",
+   "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+   "authors": [
+    "Suman Nath",
+    "Shilpa Prabandham",
+    "Leonardo de Oliveira Nunes",
+    "Ranveer Chandra",
+    "Gabriel Batista de Almeida",
+    "Anita Rajan",
+    "Prakul Gupta",
+    "Aditi Jain",
+    "Loc Huynh",
+    "Angels de Luis Balaguer",
+    "Khushboo Aggarwal",
+    "Alina Zaieva",
+    "Tusher Chakraborty"
+   ],
+   "link": "https://arxiv.org/abs/2612.17637v1",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "claim": "ToolVisor virtualizes tool interfaces so agents can run tool calls speculatively without exposing live side effects.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "security"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Gives a way to dry-run MCP write tools (calendar, email) before committing them.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17878v1",
+   "title": "HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents",
+   "authors": [
+    "Ning Wang",
+    "Zhengxin Zhang",
+    "Maosen Tang",
+    "Sainyam Galhotra",
+    "Claire Cardie"
+   ],
+   "link": "https://arxiv.org/abs/2612.17878v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "HARVEST: self-training language agents on verified trajectories, targeting questions the agent fails to solve.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "evaluation"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Relevant only if you fine-tune local agent models; otherwise a tracking item.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.18401v1",
+   "title": "How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?",
+   "authors": [
+    "Haifeng Sun",
+    "Guojun Li"
+   ],
+   "link": "https://arxiv.org/abs/2612.18401v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Studies how much delegation state an agent must carry across CLI and MCP calls in workflows that mix local tools and remote services.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "mcp",
+    "tool-use",
+    "persistence"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Directly about the CLI-plus-MCP split in the Claude Code stack and what state to persist between calls.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17348v1",
+   "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+   "authors": [
+    "Janghoon Lee"
+   ],
+   "link": "https://arxiv.org/abs/2612.17348v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Shows MetaTool Task2 has the correct tool always first of ten candidates, so small models' tool-selection scores are position-biased.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "evaluation"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Check any tool-selection eval you rely on for candidate-order leakage.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17451v1",
+   "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+   "authors": [
+    "Dongqing Li",
+    "Geoff K. Nicholls",
+    "Songqi Li",
+    "Jeong Lee",
+    "Zheqiao Cheng",
+    "You Luo",
+    "Quyu Kong"
+   ],
+   "link": "https://arxiv.org/abs/2612.17451v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "RPOS: a probabilistic model that infers reusable partial-order skills (boundaries, precedence) from action-labelled agent traces.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "skills"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "A principled way to mine skill files from your own agent logs.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.18158v1",
+   "title": "ActiViM: From Visual Compression to Active Memory for Long-Horizon Agents",
+   "authors": [
+    "Jinyu Li",
+    "Chenhao Hu",
+    "Hao Fang",
+    "Bin Chen",
+    "Shu-Tao Xia"
+   ],
+   "link": "https://arxiv.org/abs/2612.18158v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "ActiViM: active optical (visual) memory for long-horizon agents replacing prescribed compression schedules.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "context"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Alternative to text summaries for compacting growing agent history.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.18117v1",
+   "title": "Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents",
+   "authors": [
+    "Chenyu Wang",
+    "Junkai Chen",
+    "Zhongkai Xue",
+    "Zhetao Guo",
+    "Shu Wu"
+   ],
+   "link": "https://arxiv.org/abs/2612.18117v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Multimodal agent-memory benchmark that spreads images, video and documents across sessions to test specific memory abilities.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "evaluation"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Use to test whether a memory layer handles non-text evidence across days.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.19018v1",
+   "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+   "authors": [
+    "João Viterbo Vieira",
+    "José P. Carvalho",
+    "A. Pedro Aguiar"
+   ],
+   "link": "https://arxiv.org/abs/2612.19018v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "HarnessKG: evolving hypergraph memory for LLM context engineering, motivated by LLMs lacking persistent memory.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "context",
+    "harness"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Hypergraph memory design to compare against your own context assembly.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.18128v1",
+   "title": "VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents",
+   "authors": [
+    "Zhengzhou Cai",
+    "Yuxin Chen",
+    "Siyue Hao",
+    "Ziang Ye",
+    "Zihan Wang",
+    "Zhiyuan Yao",
+    "Fan Wu",
+    "Qi Gu",
+    "Xiang Wang",
+    "An Zhang"
+   ],
+   "link": "https://arxiv.org/abs/2612.18128v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "VEL: verifiable experiential learning so agents extract and reuse knowledge from past attempts.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "agents"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Informs how a day agent could learn from its own earlier runs.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.18640v1",
+   "title": "Flag or Proceed -- Investigating When AI Agents Reach Out to Humans",
+   "authors": [
+    "Kieron Kretschmar",
+    "Thilo Hagendorff"
+   ],
+   "link": "https://arxiv.org/abs/2612.18640v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Investigates when AI agents decide to escalate to a human or outside authority versus proceed autonomously.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "security"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Escalation policy is a core design question for a day-admin agent acting on email and calendar.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17474v1",
+   "title": "Selective Tool-Context Calibration for MCP Agents",
+   "authors": [
+    "Toshiaki Sota",
+    "Mitsuhiro Nakayama",
+    "Takehiko Yamaguchi",
+    "Michiaki Tatsubori"
+   ],
+   "link": "https://arxiv.org/abs/2612.17474v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Training-free calibration that selects tool context for frozen small open-weight LLMs facing large MCP tool pools.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "mcp",
+    "tool-use",
+    "local-models"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Helps local models cope with big MCP tool lists without full-pool prompts.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.18217v1",
+   "title": "ADMIT: Support-Gated Memory-Write Admission for Document QA Agents",
+   "authors": [
+    "Joongmin Shin",
+    "Gyuho Shim",
+    "Hyeonseok Moon",
+    "Jaehyung Seo"
+   ],
+   "link": "https://arxiv.org/abs/2612.18217v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "ADMIT: evidence-constrained memory admission that checks values before an agent reuses them from memory.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "A concrete write-gate for agent memory to stop unverified answers from persisting.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17463v1",
+   "title": "When Should Agents Build Reusable Tools?",
+   "authors": [
+    "Jianyu Xu",
+    "Bryan Wilder",
+    "Aarti Singh"
+   ],
+   "link": "https://arxiv.org/abs/2612.17463v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Frames when an online agent should build a reusable persistent tool versus patching or reusing, under uncertain task recurrence.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "skills"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Decision rule for when to promote a one-off script into a skill or tool.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17804v1",
+   "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
+   "authors": [
+    "Rudrendu Kumar Paul",
+    "Sourav Nandy"
+   ],
+   "link": "https://arxiv.org/abs/2612.17804v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Taxonomy of deployment patterns for moving enterprise LLM systems from chatbots to agent fleets.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "multi-agent"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Background reading; low direct action.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.18321v1",
+   "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
+   "authors": [
+    "Yannis Tzitzikas",
+    "Grigorios Tsagkatakis"
+   ],
+   "link": "https://arxiv.org/abs/2612.18321v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Proposes contract-based, ontology-grounded verifiable governance that bounds what LLM agents can do.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "security"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Capability bounds beyond prompting, relevant to permissioned agent actions.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.18082v1",
+   "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+   "authors": [
+    "CAMEL-AI. org",
+    "Guohao Li",
+    "Wendong Fan",
+    "Ziyi Yang",
+    "Aznaur Aliev",
+    "Ahmed Awelkair",
+    "Canyu Chen",
+    "Hongyi Chen",
+    "Junting Chen",
+    "Linyao Chen",
+    "Zikang Chen",
+    "Ziqi Chen",
+    "Lixue Cheng",
+    "Zifeng Ding",
+    "Yiqun Duan",
+    "Peilin Feng",
+    "Hejia Geng",
+    "Hasan Abed Al Kader Hammoud",
+    "Rui Han",
+    "Hesam Sheikh Hassani",
+    "Yuan He",
+    "Bonian Hu",
+    "Xianglong Hu",
+    "Shengsong Huang",
+    "Hani Itani",
+    "Xiaotian Jin",
+    "Neil Johnson",
+    "Shiyang Lai",
+    "Wenxuan Li",
+    "Yue Li",
+    "Yihan Lin",
+    "Yuzhe Lin",
+    "Lihua Liu",
+    "Yuzhen Mao",
+    "Rishabh",
+    "Jino Rohit",
+    "Yachao Shang",
+    "Parth Sharma",
+    "Qijia Shen",
+    "Xiangyu Shi",
+    "Yunmeng Shu",
+    "Ishneet Sukhvinder Singh",
+    "Zhilong Song",
+    "Tao Sun",
+    "Tanuj Taneja",
+    "Maoquan Wang",
+    "Yifeng Wang",
+    "Keli Wen",
+    "Bowei Xia",
+    "Chengxing Xie",
+    "Yao Xie",
+    "Yuqin Xie",
+    "Yujie Xiong",
+    "Huihui Xu",
+    "Tianqi Xu",
+    "Anjie Yang",
+    "Qianshuo Ye",
+    "Ziyu Ye",
+    "Lei Zhang",
+    "Puzhen Zhang",
+    "Qizheng Zhang",
+    "Tong Zhang",
+    "Wenjun Zhang",
+    "Yuwen Ebony Zhang",
+    "Zaibin Zhang",
+    "Zecheng Zhang",
+    "Zeyu Zhang",
+    "Yue Zhao",
+    "Yunfei Zhao",
+    "Waleed Alzarooni",
+    "Chios Chen",
+    "Liheng Chen",
+    "Sixiang Chen",
+    "Sizhou Chen",
+    "Lawrence Leroy Tze Yao Chieng",
+    "Wuzhenhan Dai",
+    "Tianyu Fu",
+    "Xin Guo",
+    "Zhaoyang Han",
+    "Jonathan Hedley",
+    "Enhao Huang",
+    "Siqi Huang",
+    "Xingyue Huang",
+    "Zhiqi Huang",
+    "Xiangru Jian",
+    "Shufan Jiang",
+    "Can Jin",
+    "Xuanfa Jin",
+    "Komal Kumar",
+    "Yueming Lai",
+    "Yutao Lai",
+    "Huatao Li",
+    "Hao Liang",
+    "Kevin Qinghong Lin",
+    "Tengxuan Liu",
+    "Zhuohan Long",
+    "Samuele Marro",
+    "Wei Pang",
+    "Kanglu Pei",
+    "Siyuan Qian",
+    "Rushi Qiang",
+    "Sisi Qu",
+    "Qiushi Sun",
+    "Ziyan Wang",
+    "Zhenhao Wong",
+    "Minghao Wu",
+    "Mingyan Wu",
+    "Qingpo Wuwu",
+    "Zhiheng Xi",
+    "Xiaofei Xie",
+    "Guochen Yan",
+    "Yingxuan Yang",
+    "Yuhang Yao",
+    "Rui Ye",
+    "Zhenfei Yin",
+    "Jialin Yu",
+    "Jiongchi Yu",
+    "Sukwon Yun",
+    "Boer Zhang",
+    "Guibin Zhang",
+    "Hejia Zhang",
+    "Junming Zhang",
+    "Kevin Zhang",
+    "Liwen Zhang",
+    "Xinnan Zhang",
+    "Zhiyu Zhao",
+    "Dongzhuoran Zhou",
+    "Heng Zhou",
+    "Yang Zhou",
+    "Yuqicheng Zhu",
+    "Zeyu Zhu",
+    "Boualem Benatallah",
+    "Abdelhamid Bouchachia",
+    "Josep Carmona",
+    "Siheng Chen",
+    "Tianlong Chen",
+    "Hisham Cholakkal",
+    "Yali Du",
+    "James Evans",
+    "Yi R. Fung",
+    "Tao Gui",
+    "Xi He",
+    "Ivan Laptev",
+    "Yiming Li",
+    "Francesco Pinto",
+    "Fabio Pizzati",
+    "Chen Qian",
+    "Kui Ren",
+    "Qibing Ren",
+    "Christian Schroeder",
+    "Mike Zheng Shou",
+    "Dacheng Tao",
+    "Athanasios V. Vasilakos",
+    "Benyou Wang",
+    "Yu Wang",
+    "Zhongyu Wei",
+    "Mengyue Yang",
+    "Zhaohui Yang",
+    "Chao Zhang",
+    "Shanghang Zhang",
+    "Weinan Zhang",
+    "Wentao Zhang",
+    "Liang Zheng",
+    "M. Tamer Özsu",
+    "Bernard Ghanem",
+    "Philip Torr"
+   ],
+   "link": "https://arxiv.org/abs/2612.18082v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "CAMEL framework as research infrastructure for scaling agent count, environments and evolution.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "harness"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Reference framework for multi-agent experiments.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17897v1",
+   "title": "When Local Progress Misleads: Reachability Judgment and Premature Completion in Tool-Calling Language Models",
+   "authors": [
+    "Shuyang Zhang",
+    "Zhichen Dong",
+    "Xiangtian Li",
+    "Tianying Ji",
+    "Chao Yang"
+   ],
+   "link": "https://arxiv.org/abs/2612.17897v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Examines reachability judgment and premature completion in tool-calling models using interaction history.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "evaluation"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Explains agents declaring success early; add a completion check in your harness.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17952v1",
+   "title": "TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection",
+   "authors": [
+    "Ruofan Liu",
+    "Yun Lin",
+    "Jin Song Dong"
+   ],
+   "link": "https://arxiv.org/abs/2612.17952v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "TOAST: requirement compilation and trusted refinement defending tool-calling agents against indirect prompt injection in tool outputs.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "tool-use"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Indirect injection is a live risk for an agent reading email and web via tools.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.19026v1",
+   "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+   "authors": [
+    "Dheeraj Vattikonda",
+    "Michael Noukhovitch",
+    "Haolun Wu",
+    "Quan Shi",
+    "Aaron Courville",
+    "Christopher Pal",
+    "Siva Reddy",
+    "Laurent Charlin",
+    "Victor Barres",
+    "Emiliano Penaloza"
+   ],
+   "link": "https://arxiv.org/abs/2612.19026v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "AτA benchmark for multi-agent interaction in agentic economies beyond single-user evaluation.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "evaluation"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Early signal for agents that act among other agents.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.18312v1",
+   "title": "Adaptive-TIR: Mitigating Tool Overuse in Tool-Integrated Reasoning through Latent Knowledge Probing",
+   "authors": [
+    "Dongyeon Kim",
+    "ChangSu Choi",
+    "SunJin Park",
+    "Hoyun Song",
+    "KyungTae Lim"
+   ],
+   "link": "https://arxiv.org/abs/2612.18312v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Adaptive-TIR treats tool use as a routing problem to avoid tool overuse when parametric knowledge suffices.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "local-models"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Cuts tool calls and cost for small local models.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.18054v1",
+   "title": "RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents",
+   "authors": [
+    "Xiangcheng Zhan",
+    "Zile Chen"
+   ],
+   "link": "https://arxiv.org/abs/2612.18054v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "RefCompiler: compiles declarative specs over opaque data references for tool-augmented agents producing data-bound reports.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "agents"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Avoids copying raw data through tokens when generating reports.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17480v1",
+   "title": "On-Device Adaptation of Whisper to East African Accented English for an Offline Personal Assistant",
+   "authors": [
+    "Joseph Walusimbi"
+   ],
+   "link": "https://arxiv.org/abs/2612.17480v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Adapts Whisper tiny/base/small to accent and then to the individual user, with the second step run on the phone for an offline assistant.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "local-models",
+    "agents"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "On-device per-user adaptation precedent for an iOS assistant's speech input.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17984v1",
+   "title": "PACE: Progressive Arbitration of Clicks with Evidence for Training-Free GUI Grounding",
+   "authors": [
+    "Yi Zou",
+    "Shun Zou",
+    "Jinming Yao",
+    "Zhengyang Zhou",
+    "Xu Wang"
+   ],
+   "link": "https://arxiv.org/abs/2612.17984v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "PACE: training-free clicks arbitration with evidence for GUI grounding on dense professional desktop interfaces.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Training-free grounding improvement for computer-use agents.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17924v1",
+   "title": "FABLoc: Forward Alarm Triggering and Backward Error Localization for Online Auditing of Multi-Agent Systems",
+   "authors": [
+    "Taiyu Zhu",
+    "Yifan Wu",
+    "Weilin Jin",
+    "Ying Li"
+   ],
+   "link": "https://arxiv.org/abs/2612.17924v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "FABLoc: online (during-execution) failure alarm and localization for multi-agent systems.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "evaluation"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Runtime monitor idea instead of post-hoc trace review.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.18837v1",
+   "title": "Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation",
+   "authors": [
+    "Yi-Kai Yang",
+    "Pei-Cing Huang",
+    "Ci-Siang Chen",
+    "Chan-Tung Ku",
+    "Yihuang Kang"
+   ],
+   "link": "https://arxiv.org/abs/2612.18837v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Compares eight redaction defenses on 182 ConVerse cases where a second model reviews an agent's outgoing messages.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "agents"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Relevant to an agent sending messages on Justin's behalf.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.18956v1",
+   "title": "Containing Rogue AI Swarms with Defender Agents",
+   "authors": [
+    "Reworr",
+    "Sree Sharvesh",
+    "Sid Black",
+    "Asa Cooper Stickland"
+   ],
+   "link": "https://arxiv.org/abs/2612.18956v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Studies containing rogue AI swarms with defender agents; abstract cites a 2026 incident involving OpenAI agents and Hugging Face.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "security"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Treat the incident claim as unverified (abstract-only).",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17843v1",
+   "title": "Policy-Governed Progressive Autonomy for Vision Agents",
+   "authors": [
+    "Edward C. Cheng",
+    "Shem Cheng"
+   ],
+   "link": "https://arxiv.org/abs/2612.17843v1",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "claim": "Policy-governed progressive autonomy: qualify action classes with human-validated evidence, gate on approval, check at runtime, revoke on failure.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "security"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Maps to graduated permissions for an agent acting on a phone.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.18928v1",
+   "title": "Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges",
+   "authors": [
+    "Suhib Bani Melhem",
+    "Muhammed Golec",
+    "Abdulmalik Alwarafy",
+    "Yaser Khamayseh"
+   ],
+   "link": "https://arxiv.org/abs/2612.18928v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Survey-style look at lifecycles, orchestration and system-level challenges of agentic intelligence at the edge.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "local-models"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Background for on-device agent architecture.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17412v1",
+   "title": "Rhylthyme: A Declarative Language and Agent-Native Runtime for Human-Executed, Resource-Constrained Schedules",
+   "authors": [
+    "Jeremy Leipzig"
+   ],
+   "link": "https://arxiv.org/abs/2612.17412v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Rhylthyme: declarative language and agent-native runtime for human-executed, resource-constrained schedules.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "harness"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Scheduling runtime idea close to day-planning.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17438v1",
+   "title": "The Agentic Task Ecosystem: A Supply-Side Record of Agentic Automation",
+   "authors": [
+    "Zanele Munyikwa",
+    "Campbell Lund",
+    "Thomas Euyang",
+    "Aidan Peppin",
+    "Marzieh Fadaee"
+   ],
+   "link": "https://arxiv.org/abs/2612.17438v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Agentic Task Ecosystem: open tagged dataset of 694,411 deduplicated tools from 123,069 public MCP server listings.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "mcp",
+    "tool-use"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Data on what MCP servers actually offer; mine for gaps and naming.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.17495v1",
+   "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+   "authors": [
+    "Dongkeun Yoon",
+    "Sagnik Das",
+    "Wei Zhu",
+    "Shabnam Ghadar",
+    "Peng Tang"
+   ],
+   "link": "https://arxiv.org/abs/2612.17495v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "MetaEnv scales world complexity (state, rules) in synthesized tool environments for training tool-use agents.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "evaluation"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Training-env realism matters if you build tool-use evals.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.12533v1",
+   "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+   "authors": [
+    "Haowen Gao",
+    "Shasha Guo",
+    "Liang Pang",
+    "Haoran Chen",
+    "Zhaoyang Liu",
+    "Huawei Shen",
+    "Xueqi Cheng"
+   ],
+   "link": "https://arxiv.org/abs/2612.12533v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Adapting tool-using agents to new API ecosystems presents two challenges.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "agents"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "API-guided tool use for data-scarce ecosystems; compare against your tool-use setup.",
+   "action": "compare",
+   "depth": "abstract"
+  }
+ ]
+}

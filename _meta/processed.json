@@ -1,5 +1,215 @@
 [
   {
+    "id": "arxiv:2612.18323",
+    "url": "https://arxiv.org/abs/2612.18323",
+    "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.17453",
+    "url": "https://arxiv.org/abs/2612.17453",
+    "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.18192",
+    "url": "https://arxiv.org/abs/2612.18192",
+    "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.17637",
+    "url": "https://arxiv.org/abs/2612.17637",
+    "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.17878",
+    "url": "https://arxiv.org/abs/2612.17878",
+    "title": "HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.18401",
+    "url": "https://arxiv.org/abs/2612.18401",
+    "title": "How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.17348",
+    "url": "https://arxiv.org/abs/2612.17348",
+    "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.17451",
+    "url": "https://arxiv.org/abs/2612.17451",
+    "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.18158",
+    "url": "https://arxiv.org/abs/2612.18158",
+    "title": "ActiViM: From Visual Compression to Active Memory for Long-Horizon Agents",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.18117",
+    "url": "https://arxiv.org/abs/2612.18117",
+    "title": "Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.19018",
+    "url": "https://arxiv.org/abs/2612.19018",
+    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.18128",
+    "url": "https://arxiv.org/abs/2612.18128",
+    "title": "VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.18640",
+    "url": "https://arxiv.org/abs/2612.18640",
+    "title": "Flag or Proceed -- Investigating When AI Agents Reach Out to Humans",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.17474",
+    "url": "https://arxiv.org/abs/2612.17474",
+    "title": "Selective Tool-Context Calibration for MCP Agents",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.18217",
+    "url": "https://arxiv.org/abs/2612.18217",
+    "title": "ADMIT: Support-Gated Memory-Write Admission for Document QA Agents",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.17463",
+    "url": "https://arxiv.org/abs/2612.17463",
+    "title": "When Should Agents Build Reusable Tools?",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.17804",
+    "url": "https://arxiv.org/abs/2612.17804",
+    "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.18321",
+    "url": "https://arxiv.org/abs/2612.18321",
+    "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.18082",
+    "url": "https://arxiv.org/abs/2612.18082",
+    "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.17897",
+    "url": "https://arxiv.org/abs/2612.17897",
+    "title": "When Local Progress Misleads: Reachability Judgment and Premature Completion in Tool-Calling Language Models",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.17952",
+    "url": "https://arxiv.org/abs/2612.17952",
+    "title": "TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.19026",
+    "url": "https://arxiv.org/abs/2612.19026",
+    "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.18312",
+    "url": "https://arxiv.org/abs/2612.18312",
+    "title": "Adaptive-TIR: Mitigating Tool Overuse in Tool-Integrated Reasoning through Latent Knowledge Probing",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.18054",
+    "url": "https://arxiv.org/abs/2612.18054",
+    "title": "RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.17480",
+    "url": "https://arxiv.org/abs/2612.17480",
+    "title": "On-Device Adaptation of Whisper to East African Accented English for an Offline Personal Assistant",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.17984",
+    "url": "https://arxiv.org/abs/2612.17984",
+    "title": "PACE: Progressive Arbitration of Clicks with Evidence for Training-Free GUI Grounding",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.17924",
+    "url": "https://arxiv.org/abs/2612.17924",
+    "title": "FABLoc: Forward Alarm Triggering and Backward Error Localization for Online Auditing of Multi-Agent Systems",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.18837",
+    "url": "https://arxiv.org/abs/2612.18837",
+    "title": "Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.18956",
+    "url": "https://arxiv.org/abs/2612.18956",
+    "title": "Containing Rogue AI Swarms with Defender Agents",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.17843",
+    "url": "https://arxiv.org/abs/2612.17843",
+    "title": "Policy-Governed Progressive Autonomy for Vision Agents",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.18928",
+    "url": "https://arxiv.org/abs/2612.18928",
+    "title": "Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.17412",
+    "url": "https://arxiv.org/abs/2612.17412",
+    "title": "Rhylthyme: A Declarative Language and Agent-Native Runtime for Human-Executed, Resource-Constrained Schedules",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.17438",
+    "url": "https://arxiv.org/abs/2612.17438",
+    "title": "The Agentic Task Ecosystem: A Supply-Side Record of Agentic Automation",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.17495",
+    "url": "https://arxiv.org/abs/2612.17495",
+    "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+    "date_covered": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2612.12533",
+    "url": "https://arxiv.org/abs/2612.12533",
+    "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+    "date_covered": "2026-12-14"
+  },
+  {
     "id": "arxiv:2612.15697",
     "url": "https://arxiv.org/abs/2612.15697",
     "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
