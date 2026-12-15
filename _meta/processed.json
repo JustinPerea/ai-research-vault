@@ -1,5 +1,275 @@
 [
   {
+    "id": "arxiv:2612.21580",
+    "url": "https://arxiv.org/abs/2612.21580",
+    "title": "Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.20547",
+    "url": "https://arxiv.org/abs/2612.20547",
+    "title": "WorkMem: Evolving Workspace Memory for Long-Horizon Agents",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.21999",
+    "url": "https://arxiv.org/abs/2612.21999",
+    "title": "A Second Opinion for Memory: Label-Free Error Stratification and Selective Repair for Long-Term Conversational Agents",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.20681",
+    "url": "https://arxiv.org/abs/2612.20681",
+    "title": "SSGM: A Framework and Evaluation Protocol for Governed Memory in Agentic AI Systems",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.21492",
+    "url": "https://arxiv.org/abs/2612.21492",
+    "title": "Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.21862",
+    "url": "https://arxiv.org/abs/2612.21862",
+    "title": "Learning What to Remember: Generative Memory Alignment via Downstream Verifiable Rewards",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.20088",
+    "url": "https://arxiv.org/abs/2612.20088",
+    "title": "Let the Request Read the Memory: Affordable Joint Computation for Implicit Memory Retrieval",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.21429",
+    "url": "https://arxiv.org/abs/2612.21429",
+    "title": "LangState: Evaluating What Multilingual Agent Memory Keeps After a Correction",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.21278",
+    "url": "https://arxiv.org/abs/2612.21278",
+    "title": "Notes to self: Dissecting self-written memory in language model planning",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.22551",
+    "url": "https://arxiv.org/abs/2612.22551",
+    "title": "Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.22802",
+    "url": "https://arxiv.org/abs/2612.22802",
+    "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.20495",
+    "url": "https://arxiv.org/abs/2612.20495",
+    "title": "What It Costs to Remember: The Energy of Cached Context in LLM Agents",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.19499",
+    "url": "https://arxiv.org/abs/2612.19499",
+    "title": "Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.19731",
+    "url": "https://arxiv.org/abs/2612.19731",
+    "title": "A Calibrated Canary: Per-Input Verification for Sub-8-Bit KV Compression in On-Device Agents",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.19988",
+    "url": "https://arxiv.org/abs/2612.19988",
+    "title": "Which User Preferences Survive an Agent Migration? A Small Calibration Controller Between the Harness and a Frozen Foundation Model",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.22033",
+    "url": "https://arxiv.org/abs/2612.22033",
+    "title": "ExperienceCompiler: Grounding Agent Experience in Verified Instances",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.19621",
+    "url": "https://arxiv.org/abs/2612.19621",
+    "title": "MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.19887",
+    "url": "https://arxiv.org/abs/2612.19887",
+    "title": "QoSkill: Unifying Skill Selection and Execution for QoS-Aware LLM Agents",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.22756",
+    "url": "https://arxiv.org/abs/2612.22756",
+    "title": "ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.19419",
+    "url": "https://arxiv.org/abs/2612.19419",
+    "title": "ToolHammer: Hijacking Agentic AI Tool-Calls via Rowhammer",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.21382",
+    "url": "https://arxiv.org/abs/2612.21382",
+    "title": "Preprint Open AIRun: A Production Framework for Failure-Driven MCP Tool Evolution",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.20687",
+    "url": "https://arxiv.org/abs/2612.20687",
+    "title": "MSFC: Learning Utility-Aware Context Selection for Tool Calling in Large Language Models",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.19969",
+    "url": "https://arxiv.org/abs/2612.19969",
+    "title": "ToolRoute: QoS-Aware Context Routing for Agent-as-a-Service Runtimes",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.20295",
+    "url": "https://arxiv.org/abs/2612.20295",
+    "title": "How Language Models Use Tools: A Counterfactual Study",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.22220",
+    "url": "https://arxiv.org/abs/2612.22220",
+    "title": "Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.20695",
+    "url": "https://arxiv.org/abs/2612.20695",
+    "title": "Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.20320",
+    "url": "https://arxiv.org/abs/2612.20320",
+    "title": "$α$-Smith: Workflow-Level Fuzzing for Agent Frameworks",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.20095",
+    "url": "https://arxiv.org/abs/2612.20095",
+    "title": "PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.21689",
+    "url": "https://arxiv.org/abs/2612.21689",
+    "title": "Eidolon: Accelerating OS Agent Serving with Speculative Action Execution",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.21785",
+    "url": "https://arxiv.org/abs/2612.21785",
+    "title": "Mining Sparse Intent Prototypes from Desktop Activity for Proactive Agent Intervention",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.20946",
+    "url": "https://arxiv.org/abs/2612.20946",
+    "title": "Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.20339",
+    "url": "https://arxiv.org/abs/2612.20339",
+    "title": "Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.22175",
+    "url": "https://arxiv.org/abs/2612.22175",
+    "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.21585",
+    "url": "https://arxiv.org/abs/2612.21585",
+    "title": "How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.20191",
+    "url": "https://arxiv.org/abs/2612.20191",
+    "title": "When you tell an AI agent to stop, what actually stops? HaltBench and the evidence for permission withdrawal",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.19986",
+    "url": "https://arxiv.org/abs/2612.19986",
+    "title": "Fast Agent-native Filesystem Recovery via Dependency-Guided Rollback with Lancet",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.21776",
+    "url": "https://arxiv.org/abs/2612.21776",
+    "title": "Slurmtainer: Safer Agentic Supercomputer Use in Userland",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.21905",
+    "url": "https://arxiv.org/abs/2612.21905",
+    "title": "From Persuasion to Unauthorized Action: Agent-Targeted Social Engineering in Organizational AI Systems",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.21569",
+    "url": "https://arxiv.org/abs/2612.21569",
+    "title": "From Tasks to Projects: Long-Horizon Software Engineering Agents",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.21445",
+    "url": "https://arxiv.org/abs/2612.21445",
+    "title": "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.22025",
+    "url": "https://arxiv.org/abs/2612.22025",
+    "title": "Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.19624",
+    "url": "https://arxiv.org/abs/2612.19624",
+    "title": "Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.18082",
+    "url": "https://arxiv.org/abs/2612.18082",
+    "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.18501",
+    "url": "https://arxiv.org/abs/2612.18501",
+    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "date_covered": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.18693",
+    "url": "https://arxiv.org/abs/2612.18693",
+    "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+    "date_covered": "2026-12-15"
+  },
+  {
     "id": "arxiv:2612.18323",
     "url": "https://arxiv.org/abs/2612.18323",
     "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
