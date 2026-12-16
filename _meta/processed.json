@@ -1,5 +1,167 @@
 [
   {
+    "id": "arxiv:2612.22969",
+    "url": "https://arxiv.org/abs/2612.22969",
+    "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.22975",
+    "url": "https://arxiv.org/abs/2612.22975",
+    "title": "Retry Safety in LLM Agents: Do Models Use or Misuse Idempotency Keys and Record Lookups?",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.22981",
+    "url": "https://arxiv.org/abs/2612.22981",
+    "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.23265",
+    "url": "https://arxiv.org/abs/2612.23265",
+    "title": "When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.23339",
+    "url": "https://arxiv.org/abs/2612.23339",
+    "title": "Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.23474",
+    "url": "https://arxiv.org/abs/2612.23474",
+    "title": "LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.23508",
+    "url": "https://arxiv.org/abs/2612.23508",
+    "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.23512",
+    "url": "https://arxiv.org/abs/2612.23512",
+    "title": "MemForage: Learning to Forage in Structured Memory via Reinforcement Learning",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.23532",
+    "url": "https://arxiv.org/abs/2612.23532",
+    "title": "CoKV: Accelerating Multi-Agent Serving with KV Page Ownership",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.23635",
+    "url": "https://arxiv.org/abs/2612.23635",
+    "title": "SkillSkepticBench: Auditing Skill Applicability and Precondition Gating via Counterfactual Pairs",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.23645",
+    "url": "https://arxiv.org/abs/2612.23645",
+    "title": "Not Done Yet: Preserving Resource Obligations for Opaque Agent Tools",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.23711",
+    "url": "https://arxiv.org/abs/2612.23711",
+    "title": "CloudFS: An Agent-Native Interface for Cloud Infrastructure Management",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.23799",
+    "url": "https://arxiv.org/abs/2612.23799",
+    "title": "In-Context Skill Libraries (ICSL): A Framework Study for Training-Free Skill Learning from Raw Experiences",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.23840",
+    "url": "https://arxiv.org/abs/2612.23840",
+    "title": "SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.23859",
+    "url": "https://arxiv.org/abs/2612.23859",
+    "title": "Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.23993",
+    "url": "https://arxiv.org/abs/2612.23993",
+    "title": "Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.24182",
+    "url": "https://arxiv.org/abs/2612.24182",
+    "title": "Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.24260",
+    "url": "https://arxiv.org/abs/2612.24260",
+    "title": "WANDER: Bridging Human Workflow and Automated Computer Use via Naturalistic Demonstrations and Enhanced Retrieval",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.24280",
+    "url": "https://arxiv.org/abs/2612.24280",
+    "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.24421",
+    "url": "https://arxiv.org/abs/2612.24421",
+    "title": "ClosurePlan: Executable and Least-Privilege Action-Space Compilation for Multi-Step Tool Planning via AND-OR Precondition Closure",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.24511",
+    "url": "https://arxiv.org/abs/2612.24511",
+    "title": "Less Is More: Modern General Agent Paradigm",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.24625",
+    "url": "https://arxiv.org/abs/2612.24625",
+    "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.24687",
+    "url": "https://arxiv.org/abs/2612.24687",
+    "title": "Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.24730",
+    "url": "https://arxiv.org/abs/2612.24730",
+    "title": "T$^2$-Cache: Selective Procedural Memory Intervention for Search Agents",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.24831",
+    "url": "https://arxiv.org/abs/2612.24831",
+    "title": "Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.25039",
+    "url": "https://arxiv.org/abs/2612.25039",
+    "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+    "date_covered": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.25069",
+    "url": "https://arxiv.org/abs/2612.25069",
+    "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+    "date_covered": "2026-12-16"
+  },
+  {
     "id": "arxiv:2612.21580",
     "url": "https://arxiv.org/abs/2612.21580",
     "title": "Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory",
