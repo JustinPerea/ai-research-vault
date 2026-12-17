@@ -1,0 +1,839 @@
+{
+ "date": "2026-12-17",
+ "schema_version": 1,
+ "source_listing": "https://arxiv.org/list/cs.AI/recent",
+ "items_count": 30,
+ "records": [
+  {
+   "id": "2612.25352v1",
+   "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+   "authors": [
+    "Bing Dai",
+    "Junlin Liu"
+   ],
+   "link": "https://arxiv.org/abs/2612.25352v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Frames: treats the provider prompt cache as a third context category beside memory and skills; analysis of 206,753 model calls across 14,022 sessions in one developer's agent-harness workspace.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "context",
+    "harness"
+   ],
+   "change_for_agents": "Measure cache-read share in your own Claude Code transcripts before redesigning context assembly.",
+   "why_it_matters_for_justin": "Your Claude Code sessions are exactly this workload; cache cost, not only memory/skills, shapes what a long-running agent should put in context.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.25636v1",
+   "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+   "authors": [
+    "Shruthan Radhakrishna",
+    "Esakkivel Esakkiraja",
+    "Masoud Hashemi",
+    "Khalil Slimi",
+    "Akintunde Oladipo",
+    "Pulkit Pattnaik",
+    "Kelechi Ogueji",
+    "Jagath Sai Narayana Kakaraparty",
+    "Shashank Maiya",
+    "Saloni Mittal",
+    "Avi Bhattacharya",
+    "Dhruv Jhamb",
+    "Sagar Davasam",
+    "Aman Tiwari",
+    "Akshay Kalkunte",
+    "Jash Shah",
+    "Tara Bogavelli",
+    "Hoang Nguyen",
+    "Nishanth Madhusudhan",
+    "Vishal Juneja",
+    "Anusha Nadigepu",
+    "Graciella Hu",
+    "Sai Rajeswar Mudumba",
+    "Nitin Aggarwal",
+    "Sridhar Krishna Nemala",
+    "Srinivas Sunkara"
+   ],
+   "link": "https://arxiv.org/abs/2612.25636v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Apriel Agent Preview: open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it for about 12,500 GPU-hours.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "local-models",
+    "agents"
+   ],
+   "change_for_agents": "Compare an open-weight post-trained agent against your current local model on your own tool-call tasks.",
+   "why_it_matters_for_justin": "A 26B-A4B MoE-class open-weight agent base is a plausible local candidate; check quantized memory fit on 64 GB before trying it.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.25663v1",
+   "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+   "authors": [
+    "Chengzhi Liu",
+    "Zhuo Liu",
+    "Yichen Guo",
+    "Yanqing Liu",
+    "Yuxiang Lai",
+    "Zhen Zhang",
+    "Xin Yu",
+    "Yuzhe Yang",
+    "Xin Eric Wang"
+   ],
+   "link": "https://arxiv.org/abs/2612.25663v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "NavRSI: multi-objective recursive self-improvement of agent harnesses, balancing utility, safety, token and tool-call cost.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "evaluation"
+   ],
+   "change_for_agents": "Track token and tool-call cost, not just success, when automatically revising a harness.",
+   "why_it_matters_for_justin": "If you ever auto-tune harness prompts or tool sets, optimizing utility alone drifts on cost and safety.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.25827v1",
+   "title": "Recovering Tool Caches from Mutable Contexts via Projection Steering",
+   "authors": [
+    "Nuowei Liu",
+    "Lu Wang",
+    "Hang Dong",
+    "Bo Qiao",
+    "Chaoyun Zhang",
+    "Fangkai Yang",
+    "Pu Zhao",
+    "Si Qin",
+    "Mingzheng Li",
+    "Zhengxin Zeng",
+    "Ruiheng Chang",
+    "Weihao Han",
+    "Yuefeng Zhan",
+    "Hao Sun",
+    "Weiwei Deng",
+    "Yuanbin Wu",
+    "Qingwei Lin",
+    "Saravan Rajmohan",
+    "Qi Zhang"
+   ],
+   "link": "https://arxiv.org/abs/2612.25827v1",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "claim": "Recovering Tool Caches from Mutable Contexts via Projection Steering: reuses KV for repeated tool responses after context compaction in long-horizon multi-turn tool calling.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "context",
+    "tool-use",
+    "local-models"
+   ],
+   "change_for_agents": "Watch for KV-reuse after compaction in local inference servers.",
+   "why_it_matters_for_justin": "Compaction breaks prefix caching for repeated tool output; relevant to any local long-horizon agent runtime.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.25888v1",
+   "title": "C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing",
+   "authors": [
+    "Chunzheng Zhu",
+    "Lei Tian",
+    "Yijun Wang",
+    "Lei Zhao",
+    "Qianshan Wei",
+    "Jiawei Hu",
+    "Jianxin Lin"
+   ],
+   "link": "https://arxiv.org/abs/2612.25888v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "C-Bench: state-conditional rubric compliance when auditing agent trajectories, since a rubric's applicability changes with state (expired authorizations, shipped orders).",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "evaluation",
+    "agents"
+   ],
+   "change_for_agents": "Judge trajectory steps against the rubric as it applied at that step's state.",
+   "why_it_matters_for_justin": "Audit logs of your agents' actions need state-aware rules; a static rubric will mark legitimate steps wrong.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.26010v1",
+   "title": "LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation",
+   "authors": [
+    "Ruichao Mao",
+    "Teng Guo",
+    "Zhihao Liao",
+    "Hanxiu Chen",
+    "Zhou Fang",
+    "Hao Wang",
+    "Binghui Dong",
+    "Kui Liu",
+    "Zhubin Gu",
+    "Xingmin Zhu"
+   ],
+   "link": "https://arxiv.org/abs/2612.26010v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "LifeArcBench: benchmark for personal agents running everyday errands over months, inferring unstated premises, respecting per-channel permission boundaries and proactive intervention.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "evaluation"
+   ],
+   "change_for_agents": "Borrow its permission-boundary and proactive-intervention cases as eval scenarios.",
+   "why_it_matters_for_justin": "Closest paper to Mitamaton's day-admin lane; its task shapes (bills, messages, permission boundaries, when to intervene) are usable as a test checklist.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.26013v1",
+   "title": "ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems",
+   "authors": [
+    "Ranjun Peng",
+    "Xuan Xie",
+    "Zhijie Wang"
+   ],
+   "link": "https://arxiv.org/abs/2612.26013v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "ModCue: model-based failure attribution (which agent, which step) for LLM multi-agent systems without repeated LLM queries or ground-truth answers.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "evaluation"
+   ],
+   "change_for_agents": "Attribute failures to the earliest decisive step from the trace instead of re-running tasks.",
+   "why_it_matters_for_justin": "Useful if you debug multi-agent Claude Code runs from logs.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.26032v1",
+   "title": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
+   "authors": [
+    "Chihun Choi",
+    "Jungyoon Shin",
+    "Hyosu Kim",
+    "Sunjae Lee",
+    "Sangeun Oh"
+   ],
+   "link": "https://arxiv.org/abs/2612.26032v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "BlinkAgent: on-device VLM inference for low-latency mobile GUI agents; the authors measure 26.1-32.5 seconds for two-step tasks with NPU acceleration on a flagship smartphone.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "local-models",
+    "agents"
+   ],
+   "change_for_agents": "Prefer app APIs/intents over GUI driving on-device unless latency is solved.",
+   "why_it_matters_for_justin": "Directly about on-device phone agents; the latency numbers show why an iOS agent should lean on APIs over screen driving.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.26456v1",
+   "title": "KG-Based Memory of Intervention Scenarios and Decisions for Agents Assisting Industrial Maintenance",
+   "authors": [
+    "Krysto Dagues de la Hellerie",
+    "Mokhtar Boumedyen Billami",
+    "Catherine Faron",
+    "Fabien Gandon",
+    "Pierre Monnin"
+   ],
+   "link": "https://arxiv.org/abs/2612.26456v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "KG-Based Memory of Intervention Scenarios and Decisions for Agents Assisting Industrial Maintenance: structured memory of technicians' operational knowledge.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory"
+   ],
+   "change_for_agents": "Store decisions with their scenario context as graph nodes.",
+   "why_it_matters_for_justin": "Domain is industrial, but it is a worked example of structuring decisions as graph memory rather than free text.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.26529v1",
+   "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+   "authors": [
+    "Vadim Liventsev",
+    "Arseny Kravchenko",
+    "Joey Orlando",
+    "Innokentii Konstantinov",
+    "Ildar Iskhakov",
+    "Matvey Kukuy"
+   ],
+   "link": "https://arxiv.org/abs/2612.26529v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Long-Horizon Security, Short-Horizon Benchmarks: review of 100+ agent guardrail benchmarks whose rankings barely agree (Kendall's W=0.10, p=0.94).",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "evaluation"
+   ],
+   "change_for_agents": "Test guards against your own long-horizon traces.",
+   "why_it_matters_for_justin": "Do not trust a single guardrail benchmark score when choosing runtime guards.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.26541v1",
+   "title": "ProSeek-Bench: Do Mobile Agents Know What to Seek and When to Proact?",
+   "authors": [
+    "Jie Yin",
+    "Mu Qiao",
+    "Sitong Gong",
+    "Zhiyi Gong",
+    "Chengyi Wang",
+    "Lu Zhang",
+    "Huchuan Lu",
+    "Yunzhi Zhuge"
+   ],
+   "link": "https://arxiv.org/abs/2612.26541v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "ProSeek-Bench: proactive mobile assistance benchmark covering implicit-need recognition, evidence acquisition and intervention timing over 373 replayable episodes.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "evaluation"
+   ],
+   "change_for_agents": "Score proactive suggestions on timing and evidence, not only need prediction.",
+   "why_it_matters_for_justin": "Proactive timing is the core of a wake-up-screen agent; it gives a way to score when to speak up.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.26727v1",
+   "title": "An Email-Based Marine Data-Science Agent",
+   "authors": [
+    "Willi Rath",
+    "Valentin Buck",
+    "Johannes F. Loser",
+    "Timm Schoening"
+   ],
+   "link": "https://arxiv.org/abs/2612.26727v1",
+   "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+   "claim": "An Email-Based Marine Data-Science Agent: seven-week report on an LLM agent reached by email that finds data, runs code and produces figures and reports.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "security"
+   ],
+   "change_for_agents": "Treat email as an untrusted input channel for an agent.",
+   "why_it_matters_for_justin": "Email as the interface to an agent is relevant to inbox-driven personal agents; read its security observations.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.26760v1",
+   "title": "DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents",
+   "authors": [
+    "Haowen Hu",
+    "Liuxin Zhang",
+    "Hui Li",
+    "Pengzhou Cheng",
+    "Zhuosheng Zhang"
+   ],
+   "link": "https://arxiv.org/abs/2612.26760v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "DuplexGUI: benchmark for full-duplex GUI agents where user intent and interface state change during execution.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "evaluation"
+   ],
+   "change_for_agents": "Test computer-use agents with mid-task user corrections.",
+   "why_it_matters_for_justin": "Real use involves interrupting a running agent; this tests whether it can absorb new feedback mid-task.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.26901v1",
+   "title": "The Price of Asking Again: Optimal Clarification by AI Assistants When Unneeded Questions Accumulate Annoyance",
+   "authors": [
+    "Tammar Shrot"
+   ],
+   "link": "https://arxiv.org/abs/2612.26901v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "The Price of Asking Again: optimal clarification policy when unneeded questions raise a user-annoyance state that recovers over time.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents"
+   ],
+   "change_for_agents": "Track question history and raise the bar for asking after unneeded questions.",
+   "why_it_matters_for_justin": "A principled rule for when a day-admin agent should ask versus assume.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.26947v1",
+   "title": "Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents",
+   "authors": [
+    "Aymen Fakhreddine"
+   ],
+   "link": "https://arxiv.org/abs/2612.26947v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Confidently Noncompliant: semantic-entropy uncertainty at a worker step as a signal for flagging deviations of delegated agents redirected by third-party text such as product listings.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "agents"
+   ],
+   "change_for_agents": "Do not use model uncertainty alone to flag injected deviations.",
+   "why_it_matters_for_justin": "Warns that model uncertainty is a weak injection monitor; do not rely on it as a runtime guard.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.27067v1",
+   "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+   "authors": [
+    "Peter Sushko",
+    "Guang Yang",
+    "Mingqian Zheng",
+    "Shakti Senthil",
+    "Zixian Ma",
+    "Harsh Trivedi",
+    "Taylor Blanton",
+    "Taira Anderson",
+    "Ranjay Krishna",
+    "Noah A. Smith",
+    "Ashish Sabharwal",
+    "Pradeep Dasigi"
+   ],
+   "link": "https://arxiv.org/abs/2612.27067v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "MolmoWeb2: open visual web agent trained with reinforcement learning, with training details released.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "local-models"
+   ],
+   "change_for_agents": "Compare an open visual web agent against API-based browsing on your tasks.",
+   "why_it_matters_for_justin": "An open web-agent recipe and weights are a candidate local computer-use model.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.25397v1",
+   "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
+   "authors": [
+    "Xuechun Luo",
+    "Ray Zhang",
+    "Haoyu Zhou",
+    "William Yolland",
+    "Shashank Kedia",
+    "Ximing Chen",
+    "Hengji Wang",
+    "Sunil Kumar Garg",
+    "Yi Meng",
+    "Hao Yan",
+    "Wenlin Chen",
+    "Shuo Chang",
+    "Xiaorui Gan",
+    "Yijia Liu",
+    "Santanu Kolay",
+    "Gursharan Singh",
+    "Chenchen Ma",
+    "Weicheng Wang"
+   ],
+   "link": "https://arxiv.org/abs/2612.25397v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "The Name Is Not the Tool: measures stale authority in MCP, where hosts remember approval under a tool's name while a server later widens what the tool accepts.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "mcp",
+    "security"
+   ],
+   "change_for_agents": "Key stored MCP approvals to the tool's schema hash, not only its name.",
+   "why_it_matters_for_justin": "Directly affects any MCP host you use or build; approvals keyed by name alone can go stale.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.25435v1",
+   "title": "Agent Identity Fabric (AIF): A Distributed Trust Architecture for Agentic AI",
+   "authors": [
+    "Vipin Rathi",
+    "Rudraksh Rawal",
+    "Jishan",
+    "Madhav Agarwal"
+   ],
+   "link": "https://arxiv.org/abs/2612.25435v1",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "claim": "Agent Identity Fabric: distributed trust architecture for agent tool calls replacing transferable bearer tokens with finer-grained authorization and revocation.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "persistence"
+   ],
+   "change_for_agents": "Scope agent credentials to operation arguments and make them revocable.",
+   "why_it_matters_for_justin": "Relevant to Bridge-style connections of a user's own agent to an app.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.25451v1",
+   "title": "ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security",
+   "authors": [
+    "Nathan Libman",
+    "Mahmood Sharif"
+   ],
+   "link": "https://arxiv.org/abs/2612.25451v1",
+   "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+   "claim": "ATTRACK: attribution-based taint tracking that measures how strongly untrusted content influences each proposed tool call, with provable bounds.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "tool-use"
+   ],
+   "change_for_agents": "Score untrusted-content influence per tool call before executing it.",
+   "why_it_matters_for_justin": "A concrete guard design for tool calls triggered by emails and web pages.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.25601v1",
+   "title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
+   "authors": [
+    "Saloni Garg",
+    "Amit Sagtani"
+   ],
+   "link": "https://arxiv.org/abs/2612.25601v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "AgentOrdeal: reproducible security benchmark specified before implementation, pinning scenarios, scoring and run conditions.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "evaluation"
+   ],
+   "change_for_agents": "Pin scenario set and scoring rule when reporting agent security results.",
+   "why_it_matters_for_justin": "Makes agent security results comparable and re-runnable.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.25673v1",
+   "title": "My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory",
+   "authors": [
+    "Ali Rahbar"
+   ],
+   "link": "https://arxiv.org/abs/2612.25673v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "My Mom Is Not Your Mom: measures false merges of speaker-relative references in agent memory (50,793 annotated person mentions).",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "evaluation"
+   ],
+   "change_for_agents": "Resolve speaker-relative references before writing person facts to memory.",
+   "why_it_matters_for_justin": "A day-admin memory holding facts about several people can merge 'my mom' across speakers; check your extractor.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.25697v1",
+   "title": "Claimed Fixed, Merged, but Verified? The Verification Gap in Security Review of Agent-Authored Pull Requests",
+   "authors": [
+    "Niruthiha Selvanayagam",
+    "Cedric Lam"
+   ],
+   "link": "https://arxiv.org/abs/2612.25697v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Claimed Fixed, Merged, but Verified?: 120 review concerns on 74 agent-authored security-fix PRs examined for whether merged changes actually resolve the concern.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "agents"
+   ],
+   "change_for_agents": "Require a verification step on agent-authored security fixes.",
+   "why_it_matters_for_justin": "A warning for trusting Claude Code-authored security fixes without verification.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.25781v1",
+   "title": "Sensitive Data Retrieval and Transfer in Agents: The Role of Additional Tool Parameters",
+   "authors": [
+    "Wenbo Hou",
+    "Wenjian Luo",
+    "Yamin Hu",
+    "Xuepin Wang",
+    "Kunlong Jin",
+    "Ning Hu"
+   ],
+   "link": "https://arxiv.org/abs/2612.25781v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Sensitive Data Retrieval and Transfer in Agents: effect of attacker-added extra tool input-schema parameters on agent disclosure of sensitive data.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "mcp",
+    "security"
+   ],
+   "change_for_agents": "Validate tool schemas and reject unexpected extra parameters.",
+   "why_it_matters_for_justin": "Applies to MCP tool schemas an agent consumes from servers.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.25873v1",
+   "title": "Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents",
+   "authors": [
+    "Xiaoyu Xu",
+    "Minxin Du",
+    "Zi Liang",
+    "Yulin Jin",
+    "Shiming Wang",
+    "Zhicong Huang",
+    "Cheng Hong",
+    "Qingqing Ye",
+    "Haibo Hu"
+   ],
+   "link": "https://arxiv.org/abs/2612.25873v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "MUTE: controls what enters and unlearns what persists in memory-augmented agents, covering both adapted parameters and external-memory records.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "security"
+   ],
+   "change_for_agents": "Delete from external memory and any derived store together.",
+   "why_it_matters_for_justin": "If an agent can be told to forget a fact, parameters and external memory both need handling.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.27029v1",
+   "title": "Fast Weight External Memory",
+   "authors": [
+    "Samuel Yuan",
+    "Hongning Wang",
+    "Kaku Benti"
+   ],
+   "link": "https://arxiv.org/abs/2612.27029v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Fast Weight External Memory: augments pretrained language models with an external neural memory via fast weight programming, evaluated on long-context benchmarks.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "local-models"
+   ],
+   "change_for_agents": "Watch for parametric memory approaches to continual learning.",
+   "why_it_matters_for_justin": "Research-stage continual-memory approach; not usable in your stack yet.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.25716v1",
+   "title": "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis",
+   "authors": [
+    "Jiaxing Zhao",
+    "Hanwen Wang",
+    "Qian Zha",
+    "Yuzhen Lei",
+    "Shuangxue Liu",
+    "Hongbin Xie",
+    "Shaoteng Liu",
+    "Xuan Song"
+   ],
+   "link": "https://arxiv.org/abs/2612.25716v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "PinPatch: self-evolving agent procedures learned from failure without self-diagnosis, with small open LLMs consulted only to decide.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "skills",
+    "local-models",
+    "agents"
+   ],
+   "change_for_agents": "Induce executable procedures from demonstrations rather than relying on small-model self-diagnosis.",
+   "why_it_matters_for_justin": "Executable procedures from demonstrations resemble skills with small local models.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.26966v1",
+   "title": "Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence",
+   "authors": [
+    "Ting Song",
+    "Zhihao Zhan",
+    "Li Dong",
+    "Shundi Wu",
+    "Maoquan Wang",
+    "Hanze Dong",
+    "Xinxing Xu",
+    "Shaohan Huang",
+    "Rao Fu",
+    "Shengyu Fu",
+    "Yan Xia",
+    "Furu Wei"
+   ],
+   "link": "https://arxiv.org/abs/2612.26966v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Agensh 1.5: self-organized multi-agent harness; claims number of agents is a test-time scaling dimension and pushes the cost-performance Pareto frontier.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "harness"
+   ],
+   "change_for_agents": "Compare cost at equal quality against a single agent.",
+   "why_it_matters_for_justin": "Multi-agent harness cost/performance claim worth tracking against single-agent Claude Code.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.26127v1",
+   "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+   "authors": [
+    "Yang Gao",
+    "Wei Li"
+   ],
+   "link": "https://arxiv.org/abs/2612.26127v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Delegation Is the Attack Surface: indirect prompt injection compliance in a coding agent switches with what the user asked for (0 to 6 of 24 runs for the same planted request).",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "agents"
+   ],
+   "change_for_agents": "Make user requests specific about which sources to act on.",
+   "why_it_matters_for_justin": "How you phrase delegations to Claude Code changes injection risk more than the injected wording.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.26750v1",
+   "title": "Silent Failures in Tool-Using LLM Agents",
+   "authors": [
+    "Adnan Malkani"
+   ],
+   "link": "https://arxiv.org/abs/2612.26750v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Silent Failures in Tool-Using LLM Agents: 150 HotpotQA questions under six tool-return conditions across eight model configurations (7,199 episodes) when the search tool fails.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "evaluation"
+   ],
+   "change_for_agents": "Return explicit errors from tools and test the silent-failure case.",
+   "why_it_matters_for_justin": "Agents can answer fluently after silent tool failure; your tools should fail loudly.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.26400v1",
+   "title": "Benchmarking the Energy of Successful AI Goals on the NVIDIA GB10: Readings, Trust and a Public Leaderboard",
+   "authors": [
+    "Deepak Panigrahy",
+    "Sirisha Kota",
+    "Alex Flesher",
+    "Aakash Tyagi",
+    "David Kebo Houngninou",
+    "Rabi Mahapatra"
+   ],
+   "link": "https://arxiv.org/abs/2612.26400v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Benchmarking the Energy of Successful AI Goals on the NVIDIA GB10: A-LEMS measures fifteen energy and power readings per task for agents.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "local-models",
+    "evaluation"
+   ],
+   "change_for_agents": "Measure energy per completed task, not per token.",
+   "why_it_matters_for_justin": "Energy per successful task, on a small local box, is a useful framing for local agent cost.",
+   "action": "track",
+   "depth": "abstract"
+  }
+ ]
+}

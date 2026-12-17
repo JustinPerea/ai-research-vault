@@ -1,5 +1,185 @@
 [
   {
+    "id": "arxiv:2612.25352",
+    "url": "https://arxiv.org/abs/2612.25352",
+    "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.25636",
+    "url": "https://arxiv.org/abs/2612.25636",
+    "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.25663",
+    "url": "https://arxiv.org/abs/2612.25663",
+    "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.25827",
+    "url": "https://arxiv.org/abs/2612.25827",
+    "title": "Recovering Tool Caches from Mutable Contexts via Projection Steering",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.25888",
+    "url": "https://arxiv.org/abs/2612.25888",
+    "title": "C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.26010",
+    "url": "https://arxiv.org/abs/2612.26010",
+    "title": "LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.26013",
+    "url": "https://arxiv.org/abs/2612.26013",
+    "title": "ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.26032",
+    "url": "https://arxiv.org/abs/2612.26032",
+    "title": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.26456",
+    "url": "https://arxiv.org/abs/2612.26456",
+    "title": "KG-Based Memory of Intervention Scenarios and Decisions for Agents Assisting Industrial Maintenance",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.26529",
+    "url": "https://arxiv.org/abs/2612.26529",
+    "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.26541",
+    "url": "https://arxiv.org/abs/2612.26541",
+    "title": "ProSeek-Bench: Do Mobile Agents Know What to Seek and When to Proact?",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.26727",
+    "url": "https://arxiv.org/abs/2612.26727",
+    "title": "An Email-Based Marine Data-Science Agent",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.26760",
+    "url": "https://arxiv.org/abs/2612.26760",
+    "title": "DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.26901",
+    "url": "https://arxiv.org/abs/2612.26901",
+    "title": "The Price of Asking Again: Optimal Clarification by AI Assistants When Unneeded Questions Accumulate Annoyance",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.26947",
+    "url": "https://arxiv.org/abs/2612.26947",
+    "title": "Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.27067",
+    "url": "https://arxiv.org/abs/2612.27067",
+    "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.25397",
+    "url": "https://arxiv.org/abs/2612.25397",
+    "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.25435",
+    "url": "https://arxiv.org/abs/2612.25435",
+    "title": "Agent Identity Fabric (AIF): A Distributed Trust Architecture for Agentic AI",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.25451",
+    "url": "https://arxiv.org/abs/2612.25451",
+    "title": "ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.25601",
+    "url": "https://arxiv.org/abs/2612.25601",
+    "title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.25673",
+    "url": "https://arxiv.org/abs/2612.25673",
+    "title": "My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.25697",
+    "url": "https://arxiv.org/abs/2612.25697",
+    "title": "Claimed Fixed, Merged, but Verified? The Verification Gap in Security Review of Agent-Authored Pull Requests",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.25781",
+    "url": "https://arxiv.org/abs/2612.25781",
+    "title": "Sensitive Data Retrieval and Transfer in Agents: The Role of Additional Tool Parameters",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.25873",
+    "url": "https://arxiv.org/abs/2612.25873",
+    "title": "Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.27029",
+    "url": "https://arxiv.org/abs/2612.27029",
+    "title": "Fast Weight External Memory",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.25716",
+    "url": "https://arxiv.org/abs/2612.25716",
+    "title": "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.26966",
+    "url": "https://arxiv.org/abs/2612.26966",
+    "title": "Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.26127",
+    "url": "https://arxiv.org/abs/2612.26127",
+    "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.26750",
+    "url": "https://arxiv.org/abs/2612.26750",
+    "title": "Silent Failures in Tool-Using LLM Agents",
+    "date_covered": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.26400",
+    "url": "https://arxiv.org/abs/2612.26400",
+    "title": "Benchmarking the Energy of Successful AI Goals on the NVIDIA GB10: Readings, Trust and a Public Leaderboard",
+    "date_covered": "2026-12-17"
+  },
+  {
     "id": "arxiv:2612.22969",
     "url": "https://arxiv.org/abs/2612.22969",
     "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
