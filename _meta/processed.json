@@ -1,5 +1,245 @@
 [
   {
+    "id": "arxiv:2612.28175",
+    "url": "https://arxiv.org/abs/2612.28175",
+    "title": "WeLA: Everything as Evidence for Local Personal Agents",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.29160",
+    "url": "https://arxiv.org/abs/2612.29160",
+    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.27884",
+    "url": "https://arxiv.org/abs/2612.27884",
+    "title": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.27996",
+    "url": "https://arxiv.org/abs/2612.27996",
+    "title": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.28144",
+    "url": "https://arxiv.org/abs/2612.28144",
+    "title": "Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.28038",
+    "url": "https://arxiv.org/abs/2612.28038",
+    "title": "Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.29384",
+    "url": "https://arxiv.org/abs/2612.29384",
+    "title": "Self-Induced Livelock in LLM Agent Harnesses",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.28833",
+    "url": "https://arxiv.org/abs/2612.28833",
+    "title": "SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving Agents",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.28569",
+    "url": "https://arxiv.org/abs/2612.28569",
+    "title": "CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.29076",
+    "url": "https://arxiv.org/abs/2612.29076",
+    "title": "Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.28911",
+    "url": "https://arxiv.org/abs/2612.28911",
+    "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.27983",
+    "url": "https://arxiv.org/abs/2612.27983",
+    "title": "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.28330",
+    "url": "https://arxiv.org/abs/2612.28330",
+    "title": "FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.28614",
+    "url": "https://arxiv.org/abs/2612.28614",
+    "title": "Substrate Before Synthesis: Facts, Abstractions, Perspectives, and Goals as a Provenance-Typed Memory for Agent Continuity",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.27839",
+    "url": "https://arxiv.org/abs/2612.27839",
+    "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.29028",
+    "url": "https://arxiv.org/abs/2612.29028",
+    "title": "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.29081",
+    "url": "https://arxiv.org/abs/2612.29081",
+    "title": "From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.29118",
+    "url": "https://arxiv.org/abs/2612.29118",
+    "title": "Quantifying Modality Contribution in Continuous User Memory",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.28115",
+    "url": "https://arxiv.org/abs/2612.28115",
+    "title": "Retrieval-Augmented Memory Is Not Enough: The Monotonic Retrieval Paradox in Long-Term Conversations",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.27248",
+    "url": "https://arxiv.org/abs/2612.27248",
+    "title": "Compile-on-Read or Compile-on-Write? A Hybrid Context Graph for Agentic Retrieval",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.27532",
+    "url": "https://arxiv.org/abs/2612.27532",
+    "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.27552",
+    "url": "https://arxiv.org/abs/2612.27552",
+    "title": "acumen: optimizing package-specific agentic skills",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.28888",
+    "url": "https://arxiv.org/abs/2612.28888",
+    "title": "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.27703",
+    "url": "https://arxiv.org/abs/2612.27703",
+    "title": "Harness engineering as a capacity substitute for small language models on commodity hardware",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.28109",
+    "url": "https://arxiv.org/abs/2612.28109",
+    "title": "Theory of Agent: The Science of Internalization and Externalization for LLM-based Agents",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.28759",
+    "url": "https://arxiv.org/abs/2612.28759",
+    "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.28783",
+    "url": "https://arxiv.org/abs/2612.28783",
+    "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.28010",
+    "url": "https://arxiv.org/abs/2612.28010",
+    "title": "ODFuse: Observation-Dependency-Guided Step Fusion for Efficient Tool-Use Agents",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.28359",
+    "url": "https://arxiv.org/abs/2612.28359",
+    "title": "Old-Unit Tool Histories and First-Call Encoding Errors After a Contract Upgrade",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.28658",
+    "url": "https://arxiv.org/abs/2612.28658",
+    "title": "Agents Recognize Source Inconsistency but Rarely Act on It: Decision-Time Mediation for Grounded Resolution",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.27678",
+    "url": "https://arxiv.org/abs/2612.27678",
+    "title": "Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.27492",
+    "url": "https://arxiv.org/abs/2612.27492",
+    "title": "Algorithmic Stability of LTL Safety Specification Mining for LLM Agent Runtime Monitors",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.29325",
+    "url": "https://arxiv.org/abs/2612.29325",
+    "title": "Negotiation-Based Attacks on Language Model Agents",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.29291",
+    "url": "https://arxiv.org/abs/2612.29291",
+    "title": "Coordinating AI Agent Emergency Shutdowns",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.28044",
+    "url": "https://arxiv.org/abs/2612.28044",
+    "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.29124",
+    "url": "https://arxiv.org/abs/2612.29124",
+    "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.27705",
+    "url": "https://arxiv.org/abs/2612.27705",
+    "title": "From Heterogeneous Agents to Production Workflows: Designing and Deploying AGENTBOX",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.28910",
+    "url": "https://arxiv.org/abs/2612.28910",
+    "title": "GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.28037",
+    "url": "https://arxiv.org/abs/2612.28037",
+    "title": "How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use",
+    "date_covered": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.27611",
+    "url": "https://arxiv.org/abs/2612.27611",
+    "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+    "date_covered": "2026-12-18"
+  },
+  {
     "id": "arxiv:2612.25352",
     "url": "https://arxiv.org/abs/2612.25352",
     "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
