@@ -1,5 +1,197 @@
 [
   {
+    "id": "arxiv:2612.29976",
+    "url": "https://arxiv.org/abs/2612.29976",
+    "title": "OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.31089",
+    "url": "https://arxiv.org/abs/2612.31089",
+    "title": "ProvMem: An Authority-to-Commit Monitor for Persistent-Memory LLM Agents",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.30095",
+    "url": "https://arxiv.org/abs/2612.30095",
+    "title": "IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.30884",
+    "url": "https://arxiv.org/abs/2612.30884",
+    "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.30181",
+    "url": "https://arxiv.org/abs/2612.30181",
+    "title": "MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.29645",
+    "url": "https://arxiv.org/abs/2612.29645",
+    "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.20556",
+    "url": "https://arxiv.org/abs/2612.20556",
+    "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.30302",
+    "url": "https://arxiv.org/abs/2612.30302",
+    "title": "Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.29884",
+    "url": "https://arxiv.org/abs/2612.29884",
+    "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.30710",
+    "url": "https://arxiv.org/abs/2612.30710",
+    "title": "Baton: Cross-Model Cache Reuse for Hybrid Language Models",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.30721",
+    "url": "https://arxiv.org/abs/2612.30721",
+    "title": "Breaking the Dependency Wall: Scaling Agent Swarms via Speculative Execution",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.30670",
+    "url": "https://arxiv.org/abs/2612.30670",
+    "title": "Learning to Resist Poisoned Memories: An Empirical Analysis",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.29904",
+    "url": "https://arxiv.org/abs/2612.29904",
+    "title": "AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.30197",
+    "url": "https://arxiv.org/abs/2612.30197",
+    "title": "Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.30297",
+    "url": "https://arxiv.org/abs/2612.30297",
+    "title": "Written Under Policy, Executed Later: Tool-Written Files and What It Takes to Stop Them",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.31265",
+    "url": "https://arxiv.org/abs/2612.31265",
+    "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.29781",
+    "url": "https://arxiv.org/abs/2612.29781",
+    "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.30089",
+    "url": "https://arxiv.org/abs/2612.30089",
+    "title": "AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.30091",
+    "url": "https://arxiv.org/abs/2612.30091",
+    "title": "When Does Reranking Resolve Conflicts in Conversational Memory?",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.30014",
+    "url": "https://arxiv.org/abs/2612.30014",
+    "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.30546",
+    "url": "https://arxiv.org/abs/2612.30546",
+    "title": "InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.30224",
+    "url": "https://arxiv.org/abs/2612.30224",
+    "title": "Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.29806",
+    "url": "https://arxiv.org/abs/2612.29806",
+    "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.29776",
+    "url": "https://arxiv.org/abs/2612.29776",
+    "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.29911",
+    "url": "https://arxiv.org/abs/2612.29911",
+    "title": "Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.28863",
+    "url": "https://arxiv.org/abs/2612.28863",
+    "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.30917",
+    "url": "https://arxiv.org/abs/2612.30917",
+    "title": "Beyond AI for Software Engineering: When Agent Skills Leave the Codebase",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.29803",
+    "url": "https://arxiv.org/abs/2612.29803",
+    "title": "iMS Priority: A Resilient Scheduler for Chains of Intelligent Microservices",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.29724",
+    "url": "https://arxiv.org/abs/2612.29724",
+    "title": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.30707",
+    "url": "https://arxiv.org/abs/2612.30707",
+    "title": "EvoLog: Tracking Knowledge Evolution with Logs for Retrieval-Augmented Generation",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.30628",
+    "url": "https://arxiv.org/abs/2612.30628",
+    "title": "From Deterministic Routing to Agentic Systems: Operational Trade-offs in a Voicebot",
+    "date_covered": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.31103",
+    "url": "https://arxiv.org/abs/2612.31103",
+    "title": "Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference",
+    "date_covered": "2026-12-21"
+  },
+  {
     "id": "arxiv:2612.28175",
     "url": "https://arxiv.org/abs/2612.28175",
     "title": "WeLA: Everything as Evidence for Local Personal Agents",
