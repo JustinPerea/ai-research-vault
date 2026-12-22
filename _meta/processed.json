@@ -1,5 +1,269 @@
 [
   {
+    "id": "arxiv:2612.33814",
+    "url": "https://arxiv.org/abs/2612.33814",
+    "title": "Taps Are Not Tasks: AI-Phone Agents Need Intent-Bound Authorization",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.32569",
+    "url": "https://arxiv.org/abs/2612.32569",
+    "title": "PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.32538",
+    "url": "https://arxiv.org/abs/2612.32538",
+    "title": "The Cost of Forgetting: Joint Execution and Context Optimization for Secure Computer-Using Agents",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.34304",
+    "url": "https://arxiv.org/abs/2612.34304",
+    "title": "O-Machine: Asynchronous Agent Harnesses for Persistent Intelligence",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.32428",
+    "url": "https://arxiv.org/abs/2612.32428",
+    "title": "Measuring Trust in Persistent AI Memory: Access, Currency, Recall, and Private Memory for Teams of People and Agents",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.34037",
+    "url": "https://arxiv.org/abs/2612.34037",
+    "title": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.33038",
+    "url": "https://arxiv.org/abs/2612.33038",
+    "title": "AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.34169",
+    "url": "https://arxiv.org/abs/2612.34169",
+    "title": "SOLM: Self-Organizing Lattice Memory for LLM Agents",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.34056",
+    "url": "https://arxiv.org/abs/2612.34056",
+    "title": "Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.34253",
+    "url": "https://arxiv.org/abs/2612.34253",
+    "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.32931",
+    "url": "https://arxiv.org/abs/2612.32931",
+    "title": "MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.34986",
+    "url": "https://arxiv.org/abs/2612.34986",
+    "title": "Rashomon Recall: What Makes a Memory System Win, Architecture or Benchmark?",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.33143",
+    "url": "https://arxiv.org/abs/2612.33143",
+    "title": "Recall Is Not Enough: Two Small-Scale Diagnostics of Unprompted Personal-Memory Use in LLMs",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.31782",
+    "url": "https://arxiv.org/abs/2612.31782",
+    "title": "Prompt Injection That Survives Recovery in LLM Agents",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.32876",
+    "url": "https://arxiv.org/abs/2612.32876",
+    "title": "Security Challenges and Malicious Skills in AI Agent Ecosystems",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.32722",
+    "url": "https://arxiv.org/abs/2612.32722",
+    "title": "When Visible Rules Fail: Rule Violations and Safeguards in Self-Evolving Agents",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.33934",
+    "url": "https://arxiv.org/abs/2612.33934",
+    "title": "Self-Reinforcing Safety Failures in LLM Agents: When Models Confirm Themselves",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.32842",
+    "url": "https://arxiv.org/abs/2612.32842",
+    "title": "Stale Cache Weakens Live Safety Interventions",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.33864",
+    "url": "https://arxiv.org/abs/2612.33864",
+    "title": "S1Skills: Selecting Agent Skills with LLM-Judge Accuracy at Retrieval Speed",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.33911",
+    "url": "https://arxiv.org/abs/2612.33911",
+    "title": "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.33053",
+    "url": "https://arxiv.org/abs/2612.33053",
+    "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.35114",
+    "url": "https://arxiv.org/abs/2612.35114",
+    "title": "CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.33451",
+    "url": "https://arxiv.org/abs/2612.33451",
+    "title": "Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.34628",
+    "url": "https://arxiv.org/abs/2612.34628",
+    "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.31619",
+    "url": "https://arxiv.org/abs/2612.31619",
+    "title": "Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.32083",
+    "url": "https://arxiv.org/abs/2612.32083",
+    "title": "Linden: Linear-Typed Agent Collaboration",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.31379",
+    "url": "https://arxiv.org/abs/2612.31379",
+    "title": "Filesystems for AI Agents: A Survey of Architectural Patterns and Open Design Questions",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.32416",
+    "url": "https://arxiv.org/abs/2612.32416",
+    "title": "DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.32383",
+    "url": "https://arxiv.org/abs/2612.32383",
+    "title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.35428",
+    "url": "https://arxiv.org/abs/2612.35428",
+    "title": "Intellect-4",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.34327",
+    "url": "https://arxiv.org/abs/2612.34327",
+    "title": "BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.33776",
+    "url": "https://arxiv.org/abs/2612.33776",
+    "title": "TRIPWIRE: Risk-Calibrated Commitment for Tool-Using Agents",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.32088",
+    "url": "https://arxiv.org/abs/2612.32088",
+    "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.32317",
+    "url": "https://arxiv.org/abs/2612.32317",
+    "title": "Recovering Apple's Prompt-Engineering Layer: Architecture and Security Analysis of On-Device Foundation Models",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.32392",
+    "url": "https://arxiv.org/abs/2612.32392",
+    "title": "NodeSnap: Pointing Priors and Element Tokens for Small Web Agents",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.34054",
+    "url": "https://arxiv.org/abs/2612.34054",
+    "title": "When Tool-Using Agents Write After Verification",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.31933",
+    "url": "https://arxiv.org/abs/2612.31933",
+    "title": "The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.31834",
+    "url": "https://arxiv.org/abs/2612.31834",
+    "title": "Optimizing Latency and Mitigating Context Rot in Asynchronous Recursive Language Models",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.31866",
+    "url": "https://arxiv.org/abs/2612.31866",
+    "title": "Reading the Plan: Multi-Horizon Future-Action Prediction from Frozen Hidden States in LLM Agents",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.32309",
+    "url": "https://arxiv.org/abs/2612.32309",
+    "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.34920",
+    "url": "https://arxiv.org/abs/2612.34920",
+    "title": "Broken Promises: Agent Abuse in the ERC-8004 Ecosystem",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.35219",
+    "url": "https://arxiv.org/abs/2612.35219",
+    "title": "Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.35119",
+    "url": "https://arxiv.org/abs/2612.35119",
+    "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
+    "date_covered": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.34404",
+    "url": "https://arxiv.org/abs/2612.34404",
+    "title": "ZipBack: Agentic LLM Serving with Lossless KV Compression and Write-Back",
+    "date_covered": "2026-12-22"
+  },
+  {
     "id": "arxiv:2612.29976",
     "url": "https://arxiv.org/abs/2612.29976",
     "title": "OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World",

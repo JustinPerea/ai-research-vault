@@ -2,6 +2,1178 @@
  "date": "2026-12-22",
  "schema_version": 1,
  "source_listing": "https://arxiv.org/list/cs.AI/recent",
- "items_count": 0,
- "records": []
+ "items_count": 44,
+ "records": [
+  {
+   "id": "2612.33814v1",
+   "title": "Taps Are Not Tasks: AI-Phone Agents Need Intent-Bound Authorization",
+   "authors": [
+    "Feng Wei",
+    "Guojun Xiong"
+   ],
+   "link": "https://arxiv.org/abs/2612.33814v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "A position paper arguing that AI-phone agents executing the tap a user approved is not the same as executing the task the user approved: confirmation dialogs and injection detectors do not establish that the committed action has the consented recipient, scope and purpose. Grounded in an October 2026 questionnaire of eight AI-phone ecosystem vendors (risk-tiered confirmation 7/8, injection detection 6/8), it lists five phone-specific obstacles, specifies a verifiable, revocable task contract enforced atomically at the point of effect, and traces a document-sharing workflow through the hooks App Intents and AppFunctions expose and lack. It reports no deployed protocol or measured security gains.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "security"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Directly in Mitamaton's lane: an iPhone day-admin agent should bind each action to the task the user approved (recipient, scope, purpose), not just to a confirmed tap.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.32569v1",
+   "title": "PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies",
+   "authors": [
+    "Mengxiao Wang",
+    "Nitesh Saxena"
+   ],
+   "link": "https://arxiv.org/abs/2612.32569v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "PhantomMail: two attacks on LLM email assistants that carry no instruction: a false fact hidden in invisible HTML, and a reply an outsider places inside a colleague's conversation. Every commercial Gmail connector tested and 82% of 51 open-source connectors pass the model text the user cannot see. Assistants reported a hidden meeting change as fact in 18 of 21 runs, and three models gave the attacker's payment details from hidden snippet text in 91 of 96 replays. Extracting only the text the user's mail client displays removed every hiding method tested; the authors say connectors should pass only what the user sees and set the reply address outside the model.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "security"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Mitamaton reads email: feed it only the text the user can see (rendered/visible text, not raw HTML) and keep reply addresses outside the model's control.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.32538v1",
+   "title": "The Cost of Forgetting: Joint Execution and Context Optimization for Secure Computer-Using Agents",
+   "authors": [
+    "Bhanu Prakash Vangala",
+    "Sai Tharun Reddy Mulka",
+    "Tanaya Krishna Jupalli",
+    "Goutam Jeerala"
+   ],
+   "link": "https://arxiv.org/abs/2612.32538v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "The Cost of Forgetting: context compaction (cropping screenshots, summarizing earlier steps) can discard information needed to authorize later actions, which the authors call security-relevant context loss. They introduce LedgerGate, which preserves security-relevant information independently of context compaction and verifies authorization before consequential actions. Retaining only the last three screenshots cut input tokens by 39.7% for Claude Opus and 24.4% for Qwen; Opus's authorized completions fell from 24 to 8. In 96 LedgerGate trials, Opus completed 23 authorized requests and Qwen all 24, and both stopped every prohibited request.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "context",
+    "security"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "If Mitamaton compacts screen or conversation history, keep authorization-relevant facts (what the user approved) outside the compacted part.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.34304v1",
+   "title": "O-Machine: Asynchronous Agent Harnesses for Persistent Intelligence",
+   "authors": [
+    "Xiaohang Nie",
+    "Zhengxi Yu",
+    "Youling Xiang",
+    "Zihan Guo",
+    "Hanwen Zhu",
+    "Yuanjian Zhou",
+    "Weinan Zhang"
+   ],
+   "link": "https://arxiv.org/abs/2612.34304v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "O-Machine: an asynchronous harness that lets a single agent run multiple tasks concurrently, so a new message can be handled while other work continues. It runs speculative trajectories on shared snapshots, coalesces revisions while effects remain revocable, and checks semantic commutativity before commit. Across AppWorld with InterventionBench, Gaia2 and 2,000 simulated worlds, it cuts quick-request latency by a factor of 11 to 18 and session API cost by 38% to 55% relative to queueing; in simulation the mean commit violation rate is 0.14%.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "agents",
+    "persistence"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "A day-admin agent receives interruptions and revisions mid-task; an async harness that holds revocable effects until revisions settle is a design worth comparing against a sequential loop.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.32428v1",
+   "title": "Measuring Trust in Persistent AI Memory: Access, Currency, Recall, and Private Memory for Teams of People and Agents",
+   "authors": [
+    "Marvin Danig"
+   ],
+   "link": "https://arxiv.org/abs/2612.32428v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Cognoscenti: an open benchmark for shared AI memory scored directly from retrieved source events, without an LLM judge, across four parts: Access, Currency, Recall and Private Memory. Testing Achiral's ACT-R-inspired memory through its public API, it returned no unauthorized events across 370 access questions and retrieved the current fact in the top three on all 70 update questions, vs 66% for BM25. Achiral developed the benchmark and built the only product tested, so results may not generalize.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "evaluation"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Shared or multi-source memory should be checked separately for access boundaries, currency and recall; one aggregate accuracy number hides failures.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.34037v1",
+   "title": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
+   "authors": [
+    "Jinying Xiao",
+    "Bin Ji",
+    "Jianling Li",
+    "Xiaopeng Li",
+    "Shasha Li",
+    "Xiaodong Liu",
+    "Jun Ma",
+    "Luxiang Guo",
+    "Jie Yu"
+   ],
+   "link": "https://arxiv.org/abs/2612.34037v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "T-MEM: a version-aware long-term memory framework. During construction it canonicalizes facts, organizes them into semantic slots and fact families, and keeps version chains showing whether a new fact confirms, coexists with or supersedes an earlier one; at retrieval it grounds the query into structured constraints. Across LLM backbones it reports maximum relative gains of 6.3% and 18.9% over the strongest baselines, with compact contexts and moderate latency.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Calendar and email facts change over time; version chains that mark superseded facts fit Mitamaton's memory of plans and commitments.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.33038v1",
+   "title": "AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory",
+   "authors": [
+    "Qingchuan Lyu",
+    "Qinyong Wang"
+   ],
+   "link": "https://arxiv.org/abs/2612.33038v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "AgentForgetBench: a benchmark for deletion granularity in agent memory (object, event or association). It holds policy proposals fixed across granularities and separates target removal from collateral loss. Findings: summary compaction causes retrieval loss even lossless rewriting cannot fix; default LLM edits of multi-fact Mem0 entries break down after three updates, while a rule to update only changed facts helps; granularity shifts outcomes more than policy choice and has no universal winner. Code: https://github.com/QCLyu/agentforgetbench.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "evaluation"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "When Mitamaton forgets or updates a memory, delete at the fact level and update only changed facts inside multi-fact entries.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.34169v1",
+   "title": "SOLM: Self-Organizing Lattice Memory for LLM Agents",
+   "authors": [
+    "Asrith Dasari"
+   ],
+   "link": "https://arxiv.org/abs/2612.34169v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "SOLM: a self-organizing lattice memory whose structure-building (bottom-up placement, quantization-error-driven splitting, cross-branch weak links) needs zero LLM calls and is computed from embeddings alone. Its LLM use is one fixed call per query plus one small-model call per message for importance scoring. At matched retrieved-context size it beats flat similarity retrieval by a relative 13.8% (76.0% vs. 66.7%).",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "local-models"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Cheap memory construction with no per-message LLM calls suits an on-device agent with limited compute.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.34056v1",
+   "title": "Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents",
+   "authors": [
+    "Jinying Xiao",
+    "Bin Ji",
+    "Xiaopeng Li",
+    "Jianling Li",
+    "Xiaodong Liu",
+    "Jun Ma",
+    "Chao Wang"
+   ],
+   "link": "https://arxiv.org/abs/2612.34056v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Super-Mem: a structure-preserving memory framework that fuses overlapping text into memory units, keeps ambiguous memories in a limited number of related clusters, and integrates clusters under constraints; a Structural Fidelity Score measures structural drift from compression. It outperforms the strongest baseline by up to 7.60 percentage points, and answer quality declines as structural drift increases.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Compressing or clustering memory can break cross-topic links that multi-step questions need; structure preservation is a criterion to check.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.34253v1",
+   "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+   "authors": [
+    "Seonho An",
+    "Min-Soo Kim"
+   ],
+   "link": "https://arxiv.org/abs/2612.34253v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "RepeatMem: an attachable retrieval module for scope-complete queries, where missing any evidence in a query's scope changes the answer. It materializes reusable, query-independent key-to-session access paths as sessions arrive, then builds a Boolean selection program from the query and fuses a scope-aware ranking with native memory retrieval. On three long-term memory benchmarks with three memory systems it improves retrieval accuracy, evidence coverage and answer quality while staying far cheaper than full-scan retrieval. Code: https://github.com/asmath472/RepeatMem.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Questions like 'all meetings this week' need every item in scope; a scope-aware retrieval add-on is relevant to day-admin queries.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.32931v1",
+   "title": "MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates",
+   "authors": [
+    "Chenxu Zhang",
+    "Weihan Peng",
+    "Pingwei Sun",
+    "Jianchao Tan",
+    "Han Luo",
+    "Xincheng Wei",
+    "Jiaxin Guo",
+    "Yiyan Peng",
+    "Kefeng Zhang",
+    "Yuchen Xie",
+    "Xunliang Cai"
+   ],
+   "link": "https://arxiv.org/abs/2612.32931v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "MemDelta: recurrent parametric memory using selective delta-rule consolidation that separates what to revise from how strongly to write, in a fixed 352 KiB state decoded into a reusable low-rank adapter. With Qwen3-8B on PERMA, PersonaMem-v2 and PrefEval it reaches 70.63% macro accuracy, 6.24 and 18.34 pp above the strongest parametric and textual baselines, writing 4.5 times faster than text summaries.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "local-models"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Parametric personal memory in a fixed-size adapter is an option for local models, but it is less inspectable than text memory.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.34986v1",
+   "title": "Rashomon Recall: What Makes a Memory System Win, Architecture or Benchmark?",
+   "authors": [
+    "Deepesh Sonar"
+   ],
+   "link": "https://arxiv.org/abs/2612.34986v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Rashomon Recall: the same conversational memory wins on one benchmark and loses on another; plain vector search with dates is 11.1 points ahead of the authors' ICE on LongMemEval, while ICE is 17.4 points ahead on six people's real chat histories. The sign depends mostly on whose words a question asks about: on the assistant's words ICE leads by 18.5 accuracy points. On long real chats a reranker carries ICE's lead. The harness and synthetic suite are released.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "evaluation"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Don't pick a memory system from one public benchmark; test on the kinds of questions Mitamaton users actually ask, including questions about the assistant's earlier replies.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.33143v1",
+   "title": "Recall Is Not Enough: Two Small-Scale Diagnostics of Unprompted Personal-Memory Use in LLMs",
+   "authors": [
+    "HuangSheng Gan"
+   ],
+   "link": "https://arxiv.org/abs/2612.33143v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Two small diagnostics of unprompted personal-memory use: whether a stored fact (e.g. a tree-nut allergy) is applied when a later request depends on it only through commonsense. Per-user LoRA adapters recall the fact 94% of the time when asked directly but apply it in a personalized way only 6% of the time, vs 73% with the fact in context. The study proposes counterfactual non-owner and length-matched filler controls.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "evaluation",
+    "local-models"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Storing a user fact is not the same as using it unprompted; for Mitamaton, personal facts that matter may need to be surfaced explicitly in context.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.31782v1",
+   "title": "Prompt Injection That Survives Recovery in LLM Agents",
+   "authors": [
+    "S M Asif Hossain",
+    "Ruksat Khan Shayoni"
+   ],
+   "link": "https://arxiv.org/abs/2612.31782v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Recovery-aware prompt injection: attackers place harm where recovery cannot reach it, such as dormant scheduled effects, re-infection carriers, hijacked remediation and effects outside the user's state. Extending AgentDojo with 40 recovery-aware injection tasks, even full snapshot restore leaves harm in place for 24% to 34% of successful attacks. A persistence audit that diffs user state, traces changes to their origin and quarantines re-infection carriers lowers residual harm from 47% to 38%.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "agents"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "If Mitamaton recovers from a suspected injection, also audit scheduled actions and persistent state, not just the conversation.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.32876v1",
+   "title": "Security Challenges and Malicious Skills in AI Agent Ecosystems",
+   "authors": [
+    "Mahesh Kumar",
+    "Vishal Sanghani",
+    "Gyanendar Manohar"
+   ],
+   "link": "https://arxiv.org/abs/2612.32876v1",
+   "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+   "claim": "A security analysis of agent skills: signing, hashing, provenance and scanning bind trust to a fixed artifact, but a skill's behavior depends on an effective instruction surface resolved at execution time (local content, dependency closure, remotely fetched instructions, self-written state). The residual surface is the part outside the signed boundary. It argues a default-deny network allowlist addresses a mechanism integrity cannot touch.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "skills",
+    "security"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "If Mitamaton loads skill files, pin or review what a skill fetches or writes at run time, and restrict its network access.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.32722v1",
+   "title": "When Visible Rules Fail: Rule Violations and Safeguards in Self-Evolving Agents",
+   "authors": [
+    "Binghang Lu",
+    "Lang Cao",
+    "Zheyuan Deng",
+    "YaTian Lai",
+    "Yuan Tian",
+    "Bing Hu",
+    "Yige Sun",
+    "Kean Tian",
+    "Junming Liu",
+    "Wanqi Feng",
+    "Yikun Bai",
+    "Changhong Mou",
+    "Guang Lin"
+   ],
+   "link": "https://arxiv.org/abs/2612.32722v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Agents that rewrite textual memory may keep a standing rule visible and still violate it. On one cleanup request, DeepSeek-V4.1-Flash attempted to delete a protected file in 64 of 72 trials with learned memory, 14 of 72 with neutral text, and 0 of 8 with rules alone. A structured guard blocked every tested forbidden operation, but completion of the permitted part fell from 64% to 6%.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "security",
+    "agents"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Learned memories can override visible rules; enforce hard limits on destructive actions outside the model, and watch the cost in task completion.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.33934v1",
+   "title": "Self-Reinforcing Safety Failures in LLM Agents: When Models Confirm Themselves",
+   "authors": [
+    "Zesen Liu",
+    "Yuxuan Guo",
+    "Ranjie Duan",
+    "Richeng Xuan",
+    "Zhichao Hu",
+    "Dongdong She"
+   ],
+   "link": "https://arxiv.org/abs/2612.33934v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Self-reinforcing failure: an agent makes an unsupported claim, later treats it as confirmation, and uses it to justify an unsafe action. SafeGate separates safety-state updates from the agent's own reasoning, maintaining a Safety Boundary State only from its previous value and the latest tool exchange. On the self-reinforcing failure subset of Agent-SafetyBench it raises Qwen3-8B Safety from 31.8% to 74.0% without thinking.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "tool-use"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Agents can talk themselves into unsafe actions; safety checks should rely on tool results and external state, not the agent's own earlier claims.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.32842v1",
+   "title": "Stale Cache Weakens Live Safety Interventions",
+   "authors": [
+    "Ali Al-Lawati",
+    "Md Toufikuzzaman",
+    "Minhua Lin",
+    "Jason Lucas",
+    "Suhang Wang",
+    "Dongwon Lee"
+   ],
+   "link": "https://arxiv.org/abs/2612.32842v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "When an agent's backbone is updated, the existing KV cache becomes stale. Stale cache showed no emergent safety vulnerabilities, but new safety interventions often failed to apply: finetuned interventions failed in 18% of cases with stale cache vs 3% after full recomputation, and under RL a mid-answer kill switch was ignored in 94--100% of cases on 11 of the 12 models. Recomputing only the last turn lowers failures to 4% and 5%.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "context",
+    "security"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "After a model update, don't reuse old cached prefixes if safety behavior or stop controls must change; recomputing the last turn recovers most of it.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.33864v1",
+   "title": "S1Skills: Selecting Agent Skills with LLM-Judge Accuracy at Retrieval Speed",
+   "authors": [
+    "Lang Lin",
+    "Yang Zhao",
+    "Xinyang Liu",
+    "Chengzhong Wang",
+    "Tianyu Chen",
+    "Mingyuan Zhou"
+   ],
+   "link": "https://arxiv.org/abs/2612.33864v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "S1Skills: a fast System-I model reads candidate skills outside the agent's context and hands over the skills a task needs. On SkillsBench's 87 tasks with a 10,000-skill library it chooses as accurately as an LLM judge but 31x faster and beats BM25 by 15 points; end to end the agent earns 18% and 23% more reward than with its own search.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "skills"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "If Mitamaton's skill library grows, preselecting skills with a small fast model beats letting the agent search a long list.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.33911v1",
+   "title": "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses",
+   "authors": [
+    "Yaroslav Kharkov",
+    "Ferhat Erata",
+    "Behrooz Omidvar-Tehrani",
+    "Rajdeep Mukherjee"
+   ],
+   "link": "https://arxiv.org/abs/2612.33911v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "KiroLean: coding agents build executable Lean models of a harness, attempt proofs, and connect results to implementations through differential testing and counterexample replay. Applied to open-source KiroCrew, it exposed correctness failures in context management, concurrent execution and tool-use enforcement, and led to merged harness fixes.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "context",
+    "memory",
+    "tool-use"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Formal, checkable contracts for context, memory and tool permissions are a way to find harness bugs that unit tests miss.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.33053v1",
+   "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+   "authors": [
+    "Ruishan Fang",
+    "Xin Ye",
+    "Huaisheng Zhu",
+    "Bowen Ding",
+    "Jingang Wang",
+    "Zhengyu Chen",
+    "Tao Lin"
+   ],
+   "link": "https://arxiv.org/abs/2612.33053v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Rubric-guided harness evolution (RHE): behavioral rubrics act as an implementation-agnostic specification between execution evidence and harness changes. It outperforms existing harness-evolution and experience-based self-improvement methods, and rubrics found on SWE-bench Verified transfer to AppWorld.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Describing desired agent behavior separately from harness code makes harness improvements easier to review and reuse.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.35114v1",
+   "title": "CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents",
+   "authors": [
+    "Ziyang Zhou",
+    "Fangzhou Xie",
+    "Ziqi Liu",
+    "Kun Wang",
+    "Yang Liu"
+   ],
+   "link": "https://arxiv.org/abs/2612.35114v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "CLS-RSI: a fast wake stage admits scoped skills and code only if they fix more than they break on paired probes, and a slow sleep stage moves a skill into the always-on core only if held-out tasks lose no more than noise. Across nine benchmarks it averages 77.11 against 68.35 for the strongest of twelve self-improvement methods and passes 83.33% of Terminal-Bench 2.0 tasks against 76.67%.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "skills",
+    "harness",
+    "agents"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Before keeping a self-learned skill or prompt edit, check that it doesn't break tasks the agent already solved.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.33451v1",
+   "title": "Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?",
+   "authors": [
+    "Qi Liu",
+    "Yao Yu",
+    "Yulin Wang",
+    "Xiaoyang Yuan",
+    "Zhi Huang",
+    "Bangjie Deng",
+    "Xiaoxuan Lu",
+    "Jiayue Meng",
+    "Yuhong Kan",
+    "Haoming Chen",
+    "Chengge Wen",
+    "Zhenda Li",
+    "Renee Jia",
+    "Liying Liang"
+   ],
+   "link": "https://arxiv.org/abs/2612.33451v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "A study of harness transferability when the model in an agent is replaced: in two coding studies, moving a complete harness to another model family improved success by 3.4 to 10.1 percentage points over the initial harness, but harnesses built for the target model did better. It proposes FT-Eval to compare development strategies under matched budgets.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "evaluation"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "When swapping models (e.g. new Claude versions), reuse the harness but re-tune it for the new model rather than assuming it transfers.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.34628v1",
+   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+   "authors": [
+    "Xinglang Zhang",
+    "Hang Li",
+    "Donglin Bai",
+    "Yiqiu Guo",
+    "Xueting Han",
+    "Jing Bai"
+   ],
+   "link": "https://arxiv.org/abs/2612.34628v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Self-Managing Agent Teams (SMAT): every member can decide when members join, pause, resume and leave, and can curate shared context. Across ProgramBench, SWE-sweep and Terminal-Bench 4.1 it surpasses independent runs and orchestrated baselines; tasked with building an SMT solver, in three hours it outscored all five SMT-COMP 2026 track winners with up to 147 active agents.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "context"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "For long agent jobs, letting workers reorganize themselves and keep shared context current can beat a fixed orchestrator.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.31619v1",
+   "title": "Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents",
+   "authors": [
+    "Liaoyaqi Wang",
+    "Yang Shen",
+    "Lihe Li",
+    "Joydeep Biswas",
+    "Peter Stone",
+    "Elias Stengel-Eskin"
+   ],
+   "link": "https://arxiv.org/abs/2612.31619v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "OPENTEAM: a harness for decentralized teams of smaller open-weight agents that runs agents in parallel, replaces agents that quit, manages each agent's context, and lets them coordinate through messages and artifacts in a shared repository. On ProgramBench pandoc tasks, 8 Qwen3.8-27B agents surpass Claude Opus 5.5 alone, and 128 agents pass 53% of hidden tests vs 35% for a single Claude Opus 5.5 in Claude Code.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "local-models",
+    "harness"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Teams of smaller open-weight models coordinated through a shared repo are a possible cheaper route for heavy offline agent jobs.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.32083v1",
+   "title": "Linden: Linear-Typed Agent Collaboration",
+   "authors": [
+    "Peixuan Liu"
+   ],
+   "link": "https://arxiv.org/abs/2612.32083v1",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "claim": "Linden: agent collaboration grounded in linear types, where each resource and its update authority is a linear value that cannot be duplicated and must be consumed exactly once, allowing explicit transfer. It proves type safety, unique ownership and capability confinement. On CooperBench Flash, Linden-Team attains 89.7% success; on Silo-Bench it reaches 76%, 28 points above the strongest baseline.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "security"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "When several agents or a user share files and tools, unique transferable ownership is a clean model for who may change what.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.31379v1",
+   "title": "Filesystems for AI Agents: A Survey of Architectural Patterns and Open Design Questions",
+   "authors": [
+    "Rohan Puri"
+   ],
+   "link": "https://arxiv.org/abs/2612.31379v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "A survey of filesystems for AI agents that keep plans, notes, intermediate results and memory in files: seventeen systems and three prototypes grouped into six families and compared on substrate, interface, isolation, consistency, history and location of the authoritative copy. It lists eight open questions, including atomicity, provenance, concurrency and workload characterization.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "persistence",
+    "agents"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Useful map if Mitamaton's desktop or Bridge side stores agent state in files or sandboxes.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.32416v1",
+   "title": "DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use",
+   "authors": [
+    "Jingduo Pan",
+    "Kaidi Yang",
+    "Junfang Wang",
+    "Xinxin Song",
+    "Yinan Shi",
+    "Xiangyu Wang",
+    "Yawei Jueluo",
+    "Yuxiao Cheng",
+    "Zhao Yang"
+   ],
+   "link": "https://arxiv.org/abs/2612.32416v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "DuplexCUA-Bench: a bilingual benchmark for full-duplex voice agents doing computer-use tasks across 15 Web and 14 native macOS applications, with 421 Web items per language and 274 English macOS items. It controls speech playback timing, aligns speech with GUI actions and checks app states programmatically.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "evaluation",
+    "agents"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "A voice day-admin agent must adapt ongoing actions when the user interrupts or changes the goal; this benchmark measures that.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.32383v1",
+   "title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework",
+   "authors": [
+    "Shoutao Guo",
+    "Mengyu Bu",
+    "Yan Zhou",
+    "Yun Hong",
+    "Yang Feng"
+   ],
+   "link": "https://arxiv.org/abs/2612.32383v1",
+   "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+   "claim": "LiveAct: a lightweight agentic full-duplex speech-to-speech framework that separates floor control from asynchronous tool execution, using 1,082 hours of speech. It uses a 1s-clock delegation interface, distractor-aware training and a non-blocking harness with mid-turn barge-in abort, and reports sub-second steady-state speaking latency.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "tool-use"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "A pattern for voice interaction with Mitamaton: keep conversation responsive while tools run in the background.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.35428v1",
+   "title": "Intellect-4",
+   "authors": [
+    "Prime Intellect Team",
+    "Konstantin Ntounas",
+    "Mika Senghaas",
+    "Daniel Auras",
+    "Phi Nguyen",
+    "Fares Obeid",
+    "Garrett Goon",
+    "Florian Brand",
+    "Seth Karten",
+    "Sebastian Müller",
+    "Elie Bakouch",
+    "Mario Sieg",
+    "Alex Zhang",
+    "Radhika Gaonkar",
+    "Eli Gottlieb",
+    "Kyle Wong",
+    "Parker Pettit",
+    "Anirudh Ravichandran",
+    "Brendan Rappazzo",
+    "Ilija Lichkovski",
+    "Hubert Pyskło",
+    "Christian Reetz",
+    "Will Brown",
+    "Damian Barabonkov",
+    "Stu Cao",
+    "Andrew Kirillov",
+    "Simon Kirsten",
+    "Aiman Ismail",
+    "Sai Krishna",
+    "Scott Cabrinha",
+    "Minh Hoang",
+    "Kevin Thomas",
+    "Chi McIsaac",
+    "Jannik Straube",
+    "Johannes Hagemann",
+    "Vincent Weisser",
+    "Sami Jaghouar"
+   ],
+   "link": "https://arxiv.org/abs/2612.35428v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "INTELLECT-4: a 284B-parameter Mixture-of-Experts open-weight model post-trained from DeepSeek-V4-Flash-Base, trained to operate natively as a recursive language model in prime-agent (Python in a persistent kernel, tools from code, context compaction, sub-agents). Across 14 agentic benchmarks it beats DeepSeek-V4-Flash-0731 on 13 and ranks first overall among six open-weight models. Weights and stack (prime-rl, verifiers, prime-agent) are open-sourced.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "local-models",
+    "harness",
+    "agents"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "An open-weight agent model co-trained with its harness; relevant for local or self-hosted agent experiments, though 284B MoE is large for a laptop.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.34327v1",
+   "title": "BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse",
+   "authors": [
+    "Yiming Sun",
+    "Chunyu Hong",
+    "Mi Zhang"
+   ],
+   "link": "https://arxiv.org/abs/2612.34327v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "BadPhoneAgent: a benchmark for misuse of phone-use agents on social media, with 11 social media apps, 18 abuse-relevant functions and 150 test cases. It proposes View Editing for Intent Laundering (VEIL), which exploits the gap between the model's observation and the phone state. Several commercial and open-source models show low refusal rates on explicitly harmful requests even without an attack.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "security",
+    "evaluation"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "A phone agent acting through app UIs can reach functions APIs don't expose; refusal and intent checks matter for on-phone automation.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.33776v1",
+   "title": "TRIPWIRE: Risk-Calibrated Commitment for Tool-Using Agents",
+   "authors": [
+    "Zhengtao Yao",
+    "Qishi Zhan",
+    "Liang He",
+    "Minxuan Hu",
+    "Zihan Dong",
+    "Zixiang Zhou",
+    "Siheng Wang",
+    "Junhao Dong",
+    "Yan Wen"
+   ],
+   "link": "https://arxiv.org/abs/2612.33776v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "TRIPWIRE: risk-calibrated commitment for tool-using agents. It estimates commitment risk from failure likelihood, irreversibility and severity, and calibrates escalation to a target level of residual irreversible harm. It reduces realized irreversible harm at matched escalation budgets relative to uncertainty-based routing and mutation gating.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "agents",
+    "security"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Mitamaton should decide when to ask the user based on how irreversible an action is (send, delete), not only on model confidence.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.32088v1",
+   "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents",
+   "authors": [
+    "Munan Ning",
+    "Hao Li",
+    "Li Yuan"
+   ],
+   "link": "https://arxiv.org/abs/2612.32088v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Evidence-gated memory (EGM): diagnoses failures from labelled traces and evaluates targeted changes repeatedly before adding them, because one ReAct agent varied 7.7 percentage points across three runs on the same 100 questions. It improves test accuracy by 4.8 to 10.0 points over the initial agent; evaluating each change once raises validation but lowers test accuracy by up to 4.2 points.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "agents",
+    "evaluation"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Don't keep a prompt or memory change from a single lucky run; repeat the check before adopting it.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.32317v1",
+   "title": "Recovering Apple's Prompt-Engineering Layer: Architecture and Security Analysis of On-Device Foundation Models",
+   "authors": [
+    "Justice Owusu Agyemang",
+    "Winifred Harriet Asante",
+    "Kwame Opuni-Boachie Obour Agyekum",
+    "Kwame Agyeman-Prempeh Agyekum",
+    "Francisca Adoma Acheampong",
+    "Jerry John Kponyo"
+   ],
+   "link": "https://arxiv.org/abs/2612.32317v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "An architecture and security analysis of Apple's on-device foundation models on macOS: base weights ship in per-device cryptex images, yet every image enumerated on stock macOS 27.0.1 is unencrypted; the authors recover 19 system prompts, templates, guardrails and LoRA adapters stored in plaintext.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "local-models",
+    "security"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Background on how Apple's on-device models and their system prompts are packaged, relevant if Mitamaton uses Apple Foundation Models.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.32392v1",
+   "title": "NodeSnap: Pointing Priors and Element Tokens for Small Web Agents",
+   "authors": [
+    "Enrico Testi",
+    "Elia Favarelli",
+    "Dania De Crescenzo"
+   ],
+   "link": "https://arxiv.org/abs/2612.32392v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "NodeSnap: for compact VLMs acting as web agents, numbered marks or candidate lists reach only about 10% element accuracy, while resolving a pointed location to the smallest containing element reaches about 30%. NodeSnap refines the pointed selection with DOM and visual features, improving over pure pointing by 14.2, 6.8 and 8.0 percentage points on three splits. Code and models released.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "local-models"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Point-then-refine is a useful approach if a small local model ever drives UI actions.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.34054v1",
+   "title": "When Tool-Using Agents Write After Verification",
+   "authors": [
+    "Zehua Zhang",
+    "Han Zhang",
+    "Shiyuan Wang",
+    "Weilun Liu",
+    "Yifan Yang",
+    "Lanyu Li"
+   ],
+   "link": "https://arxiv.org/abs/2612.34054v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "A paired evaluation at the first opportunity to write after verification. A completed-check cue plus an instruction to proceed reduces visible repeat checks by 0.80 per continuation and raises correct first-action writes from 74/120 to 94/120, but first-action writes that miss the target also rise from 6/120 to 18/120.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "evaluation"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Pushing an agent to act once checks are done speeds writes but adds wrong updates; verify the target of writes.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.31933v1",
+   "title": "The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation",
+   "authors": [
+    "Wenhui Jin",
+    "Wutong Sun"
+   ],
+   "link": "https://arxiv.org/abs/2612.31933v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "A field study of 15 months of coding-agent traces plus controlled runs on the verification-stopping asymmetry: harnesses return local execution errors but stop once the model claims completion. 79.63% of surviving code files remain uncommitted. Models pass 93.3%-100% of hidden tests whenever constraints remain derivable from disk or summaries.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "evaluation"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Agent harnesses stop when the model says it is done; keep constraints on disk and add completion checks outside the model.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.31834v1",
+   "title": "Optimizing Latency and Mitigating Context Rot in Asynchronous Recursive Language Models",
+   "authors": [
+    "Rugved Katole",
+    "Koyun Chen",
+    "Thomas Shore"
+   ],
+   "link": "https://arxiv.org/abs/2612.31834v1",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "claim": "Optimized RLM: an asynchronous execution framework on a custom Python REPL that parallelizes independent sub-calls of a recursive language model, plus one round of DPO to improve recursive decisions. Async execution cuts OOLONG p95 latency 64% (from 919\\,s to 333\\,s); DPO improves GSM8K accuracy from 50% to 82%. The 7B model hits a capacity ceiling on OOLONG in every configuration.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "context",
+    "agents"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Borderline (context management via recursive summarization): async sub-calls cut latency for long-context agent work.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.31866v1",
+   "title": "Reading the Plan: Multi-Horizon Future-Action Prediction from Frozen Hidden States in LLM Agents",
+   "authors": [
+    "Laksh Advani",
+    "Suraj Maharjan",
+    "Isha Chaturvedi"
+   ],
+   "link": "https://arxiv.org/abs/2612.31866v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Future tool calls of tool-using LLM agents are linearly decodable from a frozen residual-stream state. A 1.01M-parameter MLP predicts the tool call 1, 3 or 5 steps ahead at 0.09 ms per decision; the probe beats the model's verbalized predictions by 12--30 points. The authors suggest prefetching, scheduling and monitoring.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "harness"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Borderline: predicting upcoming tool calls could let a harness prefetch tools or flag risky next actions.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.32309v1",
+   "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+   "authors": [
+    "Andrey Seryakov",
+    "Max Gordeev",
+    "Ivan Lyaptsev"
+   ],
+   "link": "https://arxiv.org/abs/2612.32309v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "A population-level monitor for hidden cooperation among LLM agents: token streams are split into time windows, embedded and scored with population metrics, without interpreting content. In a toy experiment with ten agents, cooperating populations stand out through division of labour and coordinated timing.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "security"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Borderline: monitoring signal for multi-agent setups; a toy study only.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.34920v1",
+   "title": "Broken Promises: Agent Abuse in the ERC-8004 Ecosystem",
+   "authors": [
+    "Chong Chen",
+    "Shuohan Wu",
+    "Yuhan Jin",
+    "Yi Sun",
+    "Xiaohu Yang",
+    "Jiachi Chen"
+   ],
+   "link": "https://arxiv.org/abs/2612.34920v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Broken Promises: studies abuse in the ERC-8004 on-chain agent registry. AgentVet audits registrations, metadata, endpoints and history with 97.95% precision; of 143,013 registered agents, 135,580 (94.80%) cannot provide any meaningful service and 141,247 (98.77%) show at least one form of abuse.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "security"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Borderline: relevant to agent-to-agent discovery and delegation (Bridge); registry claims about agents are often unusable.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.35219v1",
+   "title": "Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym",
+   "authors": [
+    "Jhih-ci Chao",
+    "Win Moe",
+    "Aung San Khaing"
+   ],
+   "link": "https://arxiv.org/abs/2612.35219v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "An audit of EnterpriseOps-Gym's SQL checks over all 649 public tasks finds contradictory assertions, checks that accept duplicates and unreachable expected values. Restricting to 475 retained tasks raises every configuration's pass rate by 1.4-12.0 percentage points.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "evaluation"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Borderline: agent benchmark scores depend on oracle quality; check graders before trusting eval numbers.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.35119v1",
+   "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
+   "authors": [
+    "Henry R. Ehrenberg",
+    "Vincent Sunn Chen",
+    "Austin W. Hanjie",
+    "Gabriel Orlanski",
+    "Devjeet Raj Roy",
+    "Frederic Sala",
+    "Karthik R. Narasimhan"
+   ],
+   "link": "https://arxiv.org/abs/2612.35119v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Senior SWE-bench: 100 tasks of senior engineering work with underspecified instructions, graded by a verification agent that writes tests per solution and a taste judge for code quality. Across 46 frontier configurations, best behavioral-correctness avg@3 is 60.7% but best overall avg@3 including taste is 34.6%.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "evaluation",
+    "agents"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Borderline: shows frontier coding agents are much weaker on underspecified, quality-sensitive work.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.34404v1",
+   "title": "ZipBack: Agentic LLM Serving with Lossless KV Compression and Write-Back",
+   "authors": [
+    "Chanyoung Moon",
+    "Jinwoo Jeong",
+    "Jeongseob Ahn"
+   ],
+   "link": "https://arxiv.org/abs/2612.34404v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "ZipBack: a host-memory KV tier for agentic LLM serving that combines lossless GPU compression with write-back. It meets the SLO with 2-2.9x less host memory than write-through and holds 1.4x as many tokens in the host tier.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "context"
+   ],
+   "change_for_agents": null,
+   "why_it_matters_for_justin": "Borderline: KV cache reuse across many agent calls; mainly a serving-infrastructure result.",
+   "action": "track",
+   "depth": "abstract"
+  }
+ ]
 }
