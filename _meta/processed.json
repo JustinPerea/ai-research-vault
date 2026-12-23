@@ -1,5 +1,227 @@
 [
   {
+    "id": "arxiv:2612.36465",
+    "url": "https://arxiv.org/abs/2612.36465",
+    "title": "ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.37049",
+    "url": "https://arxiv.org/abs/2612.37049",
+    "title": "MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.35593",
+    "url": "https://arxiv.org/abs/2612.35593",
+    "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36607",
+    "url": "https://arxiv.org/abs/2612.36607",
+    "title": "Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36899",
+    "url": "https://arxiv.org/abs/2612.36899",
+    "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36092",
+    "url": "https://arxiv.org/abs/2612.36092",
+    "title": "Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.35587",
+    "url": "https://arxiv.org/abs/2612.35587",
+    "title": "LegitOnEdge: A Reliability Benchmark for Agentic LLMs on Edge Devices",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36145",
+    "url": "https://arxiv.org/abs/2612.36145",
+    "title": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.37536",
+    "url": "https://arxiv.org/abs/2612.37536",
+    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36217",
+    "url": "https://arxiv.org/abs/2612.36217",
+    "title": "BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36431",
+    "url": "https://arxiv.org/abs/2612.36431",
+    "title": "Community-Grounded Memory: Cold-Start Personalization for LLM Assistants from User Attributes",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36782",
+    "url": "https://arxiv.org/abs/2612.36782",
+    "title": "A Lesson Is a Hypothesis: Gated Counterfactual Memory for Co-Evolving LLM Game Agents",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.37377",
+    "url": "https://arxiv.org/abs/2612.37377",
+    "title": "Experience-Guided Behavior Adaptation for Large Language Models",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.35584",
+    "url": "https://arxiv.org/abs/2612.35584",
+    "title": "From Package Hash to Governed Release: Two Fail-Closed Evidence Surfaces for Aethmere-OS",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36903",
+    "url": "https://arxiv.org/abs/2612.36903",
+    "title": "Beyond Initial Skills: Contrast-Guided Skill Evolution for Robust Learning in LLM Agents",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.37318",
+    "url": "https://arxiv.org/abs/2612.37318",
+    "title": "Self-Improving Skills from Failure: Learning to Recover, Remember, and Evolve",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36154",
+    "url": "https://arxiv.org/abs/2612.36154",
+    "title": "LEAH: Jointly Training LLM Agents to Act and Revise Their Harness",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36225",
+    "url": "https://arxiv.org/abs/2612.36225",
+    "title": "ProcEvo: Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36633",
+    "url": "https://arxiv.org/abs/2612.36633",
+    "title": "Discovering Recurring Tasks in Language Model Agent Logs by Clustering Execution Traces",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.37611",
+    "url": "https://arxiv.org/abs/2612.37611",
+    "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.37651",
+    "url": "https://arxiv.org/abs/2612.37651",
+    "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.35583",
+    "url": "https://arxiv.org/abs/2612.35583",
+    "title": "ETHOGRAM: Clustering Tool-Use Traces by Executable Behavior",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.35696",
+    "url": "https://arxiv.org/abs/2612.35696",
+    "title": "Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36176",
+    "url": "https://arxiv.org/abs/2612.36176",
+    "title": "Human-Grounded User Dynamics for Evaluating and Training Tool-Calling Agents",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36912",
+    "url": "https://arxiv.org/abs/2612.36912",
+    "title": "Learning to Surpass: Training Tool-Using Agents with Anchored Feedback",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36015",
+    "url": "https://arxiv.org/abs/2612.36015",
+    "title": "HoneyAgent: When Do Deception Tripwires Reveal Hijacked LLM Agents?",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36131",
+    "url": "https://arxiv.org/abs/2612.36131",
+    "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36512",
+    "url": "https://arxiv.org/abs/2612.36512",
+    "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36128",
+    "url": "https://arxiv.org/abs/2612.36128",
+    "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36177",
+    "url": "https://arxiv.org/abs/2612.36177",
+    "title": "Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self-Improving LLM Agents",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36803",
+    "url": "https://arxiv.org/abs/2612.36803",
+    "title": "InsightLeak: Shared Reasoning Traces Reveal Private Tasks in Multi-Agent Federation",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.35695",
+    "url": "https://arxiv.org/abs/2612.35695",
+    "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.35756",
+    "url": "https://arxiv.org/abs/2612.35756",
+    "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36911",
+    "url": "https://arxiv.org/abs/2612.36911",
+    "title": "KV Revisit --- Write Less, Reuse More on Multi-User Ascend Appliances",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.37607",
+    "url": "https://arxiv.org/abs/2612.37607",
+    "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36294",
+    "url": "https://arxiv.org/abs/2612.36294",
+    "title": "Aligning Rule-Governed Agents and Their Evaluation",
+    "date_covered": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.36344",
+    "url": "https://arxiv.org/abs/2612.36344",
+    "title": "How Much of Agent-Benchmark Progress Is Certifiable?",
+    "date_covered": "2026-12-23"
+  },
+  {
     "id": "arxiv:2612.33814",
     "url": "https://arxiv.org/abs/2612.33814",
     "title": "Taps Are Not Tasks: AI-Phone Agents Need Intent-Bound Authorization",
