@@ -1,5 +1,233 @@
 [
   {
+    "id": "arxiv:2612.37536",
+    "url": "https://arxiv.org/abs/2612.37536",
+    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.39690",
+    "url": "https://arxiv.org/abs/2612.39690",
+    "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.39739",
+    "url": "https://arxiv.org/abs/2612.39739",
+    "title": "The Harness: One Agent Harness for Anything that Acts",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38463",
+    "url": "https://arxiv.org/abs/2612.38463",
+    "title": "Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38570",
+    "url": "https://arxiv.org/abs/2612.38570",
+    "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.37982",
+    "url": "https://arxiv.org/abs/2612.37982",
+    "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38062",
+    "url": "https://arxiv.org/abs/2612.38062",
+    "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38409",
+    "url": "https://arxiv.org/abs/2612.38409",
+    "title": "When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38590",
+    "url": "https://arxiv.org/abs/2612.38590",
+    "title": "Judge Before You Reuse: Experience Management with Decision Models for LLM Agents",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38351",
+    "url": "https://arxiv.org/abs/2612.38351",
+    "title": "AdaMem: Adaptive Memory Selection and Ordering for LLM Agents via Reinforcement Learning",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38711",
+    "url": "https://arxiv.org/abs/2612.38711",
+    "title": "CoMATE: Consolidating Memory Across Trajectories for Long-Horizon Interactive Exploration",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38377",
+    "url": "https://arxiv.org/abs/2612.38377",
+    "title": "Trace Bilevel Skills: Learning Reusable Agent Skills from Execution Traces",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38798",
+    "url": "https://arxiv.org/abs/2612.38798",
+    "title": "Interrogate, Then Read: Selective Observation Access for LLM Agents",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38033",
+    "url": "https://arxiv.org/abs/2612.38033",
+    "title": "Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38115",
+    "url": "https://arxiv.org/abs/2612.38115",
+    "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.39352",
+    "url": "https://arxiv.org/abs/2612.39352",
+    "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.37946",
+    "url": "https://arxiv.org/abs/2612.37946",
+    "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38059",
+    "url": "https://arxiv.org/abs/2612.38059",
+    "title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38804",
+    "url": "https://arxiv.org/abs/2612.38804",
+    "title": "Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38895",
+    "url": "https://arxiv.org/abs/2612.38895",
+    "title": "Securing Agentic AI with OS-Level Intent-Driven Capabilities",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.39241",
+    "url": "https://arxiv.org/abs/2612.39241",
+    "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38997",
+    "url": "https://arxiv.org/abs/2612.38997",
+    "title": "When Tools Drift: Learning Self-Recovery in Multimodal Agents",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.39366",
+    "url": "https://arxiv.org/abs/2612.39366",
+    "title": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.39625",
+    "url": "https://arxiv.org/abs/2612.39625",
+    "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38630",
+    "url": "https://arxiv.org/abs/2612.38630",
+    "title": "ERP-JEPA: A Latent World Model for Planning in Enterprise Software",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.39754",
+    "url": "https://arxiv.org/abs/2612.39754",
+    "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.39766",
+    "url": "https://arxiv.org/abs/2612.39766",
+    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.37838",
+    "url": "https://arxiv.org/abs/2612.37838",
+    "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38017",
+    "url": "https://arxiv.org/abs/2612.38017",
+    "title": "Small Language Models as Autonomous Operational Agents",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38007",
+    "url": "https://arxiv.org/abs/2612.38007",
+    "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.39085",
+    "url": "https://arxiv.org/abs/2612.39085",
+    "title": "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38128",
+    "url": "https://arxiv.org/abs/2612.38128",
+    "title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.39676",
+    "url": "https://arxiv.org/abs/2612.39676",
+    "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38334",
+    "url": "https://arxiv.org/abs/2612.38334",
+    "title": "FormaMem: Quality-Cost Trade-offs in Mixed Text-Image Memory",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38416",
+    "url": "https://arxiv.org/abs/2612.38416",
+    "title": "Exploiting Long-Horizon Temporal Redundancy in Video Streams to Build Compact Visual Memory for Intelligent Assistants",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38175",
+    "url": "https://arxiv.org/abs/2612.38175",
+    "title": "TopicGate: Data Minimization through Knowledge Delegation for Remote LLM Inference",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38505",
+    "url": "https://arxiv.org/abs/2612.38505",
+    "title": "Model and Harness: Execution Repairs and Policy Adaptation in Pac-M",
+    "date_covered": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.38321",
+    "url": "https://arxiv.org/abs/2612.38321",
+    "title": "How Do We Know the Evaluator Didn't Complete the Task Itself? Two simulated handoffs in which the evaluator obtained the code but credited the agent under test",
+    "date_covered": "2026-12-24"
+  },
+  {
     "id": "arxiv:2612.36465",
     "url": "https://arxiv.org/abs/2612.36465",
     "title": "ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation",
