@@ -1,7 +1,1374 @@
 {
-  "date": "2026-12-25",
-  "schema_version": 1,
-  "source_listing": "https://arxiv.org/list/cs.AI/recent",
-  "items_count": 0,
-  "records": []
+ "date": "2026-12-25",
+ "schema_version": 1,
+ "source_listing": "https://arxiv.org/list/cs.AI/recent",
+ "items_count": 45,
+ "records": [
+  {
+   "id": "2612.39825v1",
+   "title": "HandyMem: A Live Conversational Memory System for Edge Devices",
+   "authors": [
+    "Jiayi Chen",
+    "Guiling Wang"
+   ],
+   "link": "https://arxiv.org/abs/2612.39825v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "HandyMem is an on-device memory for phone assistants with no LLM calls on its write path: it stores raw turns, resolves relative dates with rules, reranks retrieved turns with a cross-encoder, and answers with one call of a 1.7B reader. It runs end to end on an Android phone, an iPhone and a Raspberry Pi 5. It is far cheaper than memory written by a local LLM and, at a small reader with full evidence, not shown to be less accurate; a new turn is searchable moments after it arrives, even while the phone is answering, and storing a session costs a few joules. On LoCoMo and a held-out benchmark, HandyMem outperforms at least nine of eleven local configurations of published systems, and still most even when they get its date resolver.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "local-models",
+    "agents"
+   ],
+   "change_for_agents": "Write on-device conversational memory without LLM calls: store raw turns, resolve dates with rules, rerank with a cross-encoder, and answer with one small reader call.",
+   "why_it_matters_for_justin": "Mitamaton keeps a user's day memory on the phone, where an LLM memory writer would share one chip and battery with the model that answers; a rule-based write path with a small reader is a direct candidate for that design.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.39844v1",
+   "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
+   "authors": [
+    "Yubin Qu",
+    "Ying Zhang",
+    "Gelei Deng",
+    "Yuekang Li",
+    "Yanjun Zhang",
+    "Leo Yu Zhang",
+    "Yi Liu"
+   ],
+   "link": "https://arxiv.org/abs/2612.39844v1",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "claim": "DiffScope tests overeager behavior, actions that exceed authorization such as deleting a backup during routine cleanup, by treating the harness as the unit under test with the model fixed. It derives 7 overeager types from five atomic actions under three acceptance criteria, instantiates them as 50 decoy scenarios, and judges each run by the effect observed at the container and system-call boundary rather than by command text. Across ten harnesses under two fixed models (10,000 runs), it agreed with manual verification on all 9,974 determinate outcomes (precision and recall 1.00), while pattern matching and SNARE stayed at or below .08 F1. It exposed overeager behavior in all ten harnesses, with confirmed rates from 0.2% to 13.8% with DeepSeek Flash 4.1 and 5.8% to 17.0% with GPT-5.6 Luna.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "security",
+    "evaluation",
+    "agents"
+   ],
+   "change_for_agents": "Evaluate a harness for overeager actions with the model fixed, and judge runs by observed effects rather than by matching command text.",
+   "why_it_matters_for_justin": "Justin's Claude Code agents run inside a harness that decides which proposed actions take effect; judging effects at the system boundary, not command text, is the right way to check whether a harness lets an agent do more than it was asked.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.41397v1",
+   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+   "authors": [
+    "Muchan Deng",
+    "Xiaoyu Zhang",
+    "Shuai Wang",
+    "Chao Shen"
+   ],
+   "link": "https://arxiv.org/abs/2612.41397v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "The paper describes cross-carrier composition attacks: two modified components from different carriers (skills, memory, and MCP tools) each pass their own security review and cause no violation individually, yet violate a security boundary when used together in one task. CrossCraft, an automated red-teaming framework, splits a target violation across components from two carriers and keeps a generation memory of validation feedback. Across all three carrier pairings, its attacks succeed in 50.8% of runs on a held-out model, both components of every pair evade the state-of-the-art detectors for their carriers, and completion on the components' original tasks drops by only 2.8% in absolute terms.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "skills",
+    "memory",
+    "mcp",
+    "harness"
+   ],
+   "change_for_agents": "Review skills, memory entries and MCP tools in combination, not only one carrier at a time, because individually clean components can violate a boundary together.",
+   "why_it_matters_for_justin": "Justin's stack combines skills, memory and MCP tools; scanning each component on its own would miss a harmful combination, so reviews need to consider components together.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40629v1",
+   "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+   "authors": [
+    "Cheng Liu",
+    "Xingyu Li",
+    "Xiaolei Liu"
+   ],
+   "link": "https://arxiv.org/abs/2612.40629v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Long-term memory can let poisoned, tampered, or stale memories steer an agent to put unauthorized values into sensitive tool arguments, because systems conflate the informational use of memory with authority over tool arguments; derivation such as summarization, merging, updating and replay can detach information from its original purpose, validity and provenance (\"authorization amplification\"). ATLAS-Scope is an authorization control plane that separates memory content from executable authority: it compiles authenticated delegations recorded in memory into argument-level authorization receipts, prevents authority from expanding during derivation, and mediates sensitive arguments before execution. Across ten model-dataset panels, it achieves an average unauthorized tool-call success rate of 0.84% and benign task success of 95.56%, with 0% unauthorized success in eight panels.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "security",
+    "tool-use",
+    "agents"
+   ],
+   "change_for_agents": "Separate what memory says from what it authorizes, and mediate sensitive tool arguments against authenticated delegations before execution.",
+   "why_it_matters_for_justin": "If Mitamaton acts on remembered facts (a saved address, a contact, a preference), a remembered value should not by itself authorize a tool argument; checking authority at the argument level before sending or saving is a concrete guard.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40302v1",
+   "title": "SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents",
+   "authors": [
+    "Shenshen Gao",
+    "Junrui Wei",
+    "Zhao Zhang",
+    "Ju Zhang"
+   ],
+   "link": "https://arxiv.org/abs/2612.40302v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "SQCAD (Scope-Qualified Competitive Access Decay) treats persistent authorization, whether a record may continue influencing future decisions, as a sequential keep/archive decision, separate from ranking records by usefulness to the current query. It shows that any binary rule reading a scalar score incurs unavoidable worst-case regret when it conflates states whose optimal keep/archive decisions differ, and it separates persistent permission from temporary access so archived records can answer queries without reauthorization. On LifecycleBench, scope and correction reduce execution error from 8.05 to 7.50, while lineage reduces the information floor from 1.72 to 0.063 where applicable; on LoCoMo its structured-prior guard achieves the highest frozen F1 among the evaluated methods while authorizing 97.6% fewer decision-memory tokens than the ActMem adapter's full-store authorization.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "persistence",
+    "security",
+    "agents"
+   ],
+   "change_for_agents": "Decide separately whether a stored memory may keep influencing future decisions and whether it is relevant to the current query.",
+   "why_it_matters_for_justin": "A day-admin memory keeps plans and facts that go stale; deciding whether a record may keep influencing decisions is different from deciding whether it is relevant to today's question.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40465v1",
+   "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+   "authors": [
+    "Haotian Chen"
+   ],
+   "link": "https://arxiv.org/abs/2612.40465v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Auth2State (60 synthetic personas, 491 facts, 72 lifecycle events) derives, for every fact and day, the memory state each user's evolving authorization permits, and audits the model's decisions, the memory store and later answers against it. Across nine models, models follow authorizations they are given but struggle to infer and sustain them. Holding the model fixed, default ingestion leaves Mem0 stores 37-57 points less privacy-compliant than explicit decisions for every model, and expired memories escape later deletion requests while remaining readable by id.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "security",
+    "evaluation",
+    "agents"
+   ],
+   "change_for_agents": "Audit the memory store, not just the model's stated decisions, against what the user has authorized over time, including expiry and deletion.",
+   "why_it_matters_for_justin": "Mitamaton stores personal calendar, email and health details; a correct decision about what to keep does not guarantee the store complies, so the memory store itself needs auditing against what the user allowed.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.41075v1",
+   "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
+   "authors": [
+    "Zhimei Chen",
+    "Mu Chen"
+   ],
+   "link": "https://arxiv.org/abs/2612.41075v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Remnant is a controlled audit of deletion in agent memory that sets the independent support of each deleted fact by design and splits the residue into copy, lineage and inferential residue. On 200 fictional users with one 27B open-weight model, a complete cascade removes every copy, and without independent support the deleted value is never recovered. With a single retained entry that names a well-known landmark, the deleted city is still recovered in 98.5% of requests by a reader told to give its best guess; recomputed summaries sometimes write the city back, and an LLM audit asking one yes-or-no question per retained item does not lower city recovery.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "security",
+    "evaluation"
+   ],
+   "change_for_agents": "After honoring a deletion request, test whether the deleted fact can still be recovered from retained or recomputed memory, not only whether the entry was removed.",
+   "why_it_matters_for_justin": "When a user asks Mitamaton to forget something, deleting the entry and its derived copies may not be enough if other retained entries still imply it; deletion needs a check on what can still be recovered.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40743v1",
+   "title": "Authorization-Preserving Context for AI Agents",
+   "authors": [
+    "Genliang Zhu",
+    "Chu Wang"
+   ],
+   "link": "https://arxiv.org/abs/2612.40743v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "The paper presents a request-complete protocol for authorization-preserving context: typed fragments retain source authority, native-role ceilings, scope, purpose, validity, obligations, lineage and revocation epochs outside lossy text, and proof-carrying transformations, a current-state gate, response certificates and effect certificates bind them through to committed effects. Formal semantics establish non-amplification, obligation preservation, scope-safe mobility, freshness and effect confinement under complete-mediation assumptions. The checker accepts two valid 15-event complete-lifecycle traces and one valid 10-event cross-scope migration trace and rejects 78 traces from 39 mutants; the authors note the unique claim is not a network-send observation and the committed-state marker is not an external effect.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "context",
+    "security",
+    "agents",
+    "persistence"
+   ],
+   "change_for_agents": "Carry authorization metadata such as scope, purpose and revocation alongside context fragments so summaries and handoffs cannot amplify authority.",
+   "why_it_matters_for_justin": "Long agent sessions summarize, checkpoint and hand off context; keeping scope, purpose and revocation attached outside the text stops a summary from quietly widening what an agent is allowed to do.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40097v1",
+   "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+   "authors": [
+    "Yiheng Sun",
+    "Huifei Wang",
+    "Yancheng Zhu",
+    "Zhenyu Li",
+    "Zebin Zhao",
+    "Yifan Yuan"
+   ],
+   "link": "https://arxiv.org/abs/2612.40097v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Across 360 tasks from six public corpora, the paper studies how natural-language handoffs select, compress and reorganize working state between agent stages. Handoffs filter out noise but can discard critical context: unwarranted shifts in claim status appear in 16.8% of single-step handoffs (a requirement may become a suggestion, or an open question a conclusion), and even when all queried topics remain recoverable, agents reverse 32.7% of their full-record decisions. With the handoff text held fixed, readers follow a plan more often when it is presented as a commitment, yet overall accuracy barely changes.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "context",
+    "persistence",
+    "agents"
+   ],
+   "change_for_agents": "Carry user requirements and open questions across handoffs as explicitly labeled state, and check that handoff notes do not change their status.",
+   "why_it_matters_for_justin": "Justin's agents hand work between sessions through written notes and logs; a handover note can silently turn a requirement into a suggestion, so constraints the user set should be carried as explicit, labeled state.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40648v1",
+   "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
+   "authors": [
+    "Li Shi",
+    "Shipei Qu",
+    "Xuangan Xiao",
+    "Chen Lu"
+   ],
+   "link": "https://arxiv.org/abs/2612.40648v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "The paper evaluates system-level AI agents on mainstream smartphones, including Huawei Celia, Doubao Phone Assistant, Step Amoo, Apple Siri AI and Google Gemini Screen Automation, through reverse engineering and device testing. Beyond prompt injection, it finds exposed local components, unauthenticated inter-process communication, plaintext shadow logs, UI race windows (GUI-TOCTOU) and broken multi-tenant cloud isolation as practical attack paths, and describes hijacking the natural-language control loop so the agent executes privileged cross-app actions (Remote AI Execution). It abstracts four trust boundaries and five security objectives, organizes seven attack scenarios, and distills seven engineering defenses spanning least-privilege authorization, randomized provenance delimiters, hardware isolation and anonymous cloud metering.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "computer-use",
+    "agents"
+   ],
+   "change_for_agents": "Harden phone agents beyond prompt injection: least-privilege authorization, provenance delimiters, and protection of local components, IPC and logs.",
+   "why_it_matters_for_justin": "Mitamaton is a phone agent that will read and act across apps; this maps the attack surface of exactly that class of product, including logs and inter-process communication, not just prompt injection.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40869v1",
+   "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
+   "authors": [
+    "Yuxiao Cheng",
+    "Xinxin Song",
+    "Zhao Yang",
+    "Kaidi Yang",
+    "Shiyu Zhang",
+    "Jingduo Pan",
+    "Yinan Shi",
+    "Yawei Jueluo"
+   ],
+   "link": "https://arxiv.org/abs/2612.40869v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "DuplexOne is a 9.5B full-duplex multimodal model that unifies continuous speech, live screen observations, tool invocation and GUI control on a shared real-time timeline, trained with agentic SFT, full-duplex SFT and closed-loop online reinforcement learning on live Ubuntu desktops. On Full-Duplex-Bench v3 it reaches 55% Pass@1 and 94.8% Tool F1, and ranks first among released open-weight models on Full-Duplex-Bench v1.5 overlap discrimination (82.00%). On the new DuplexCUA-Ubuntu benchmark (834 episodes) it achieves 56.1% overall success, surpassing 12B--19B cascade and foreground-background baselines at 2.3--3.9x lower completion latency.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "tool-use",
+    "agents"
+   ],
+   "change_for_agents": "Consider a single full-duplex policy that handles speech, interruptions, tool calls and GUI actions on one real-time timeline.",
+   "why_it_matters_for_justin": "A voice day-admin assistant has to keep listening while it works and handle interruptions mid-task; one full-duplex policy for speech, tools and screen control is an architecture to watch.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.41368v1",
+   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "authors": [
+    "Yingxin Li",
+    "Mingqiao Liu",
+    "Kaiyu Jiang",
+    "Yiyang Fan",
+    "Muxi Diao",
+    "Lele Yang",
+    "Chunyang Li",
+    "Xikai Liu",
+    "Xiaohui Chen",
+    "Bin Wen",
+    "Tingting Gao"
+   ],
+   "link": "https://arxiv.org/abs/2612.41368v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "RSI-Galaxy is a recursive self-improvement framework with three stages: Evolve optimizes five selectively activated harness modules (Prompt, Plan, Tool, Memory, Compact) per task inside a fixed main loop; Scale aggregates 1,000+ open-source MCP services into RSI-Task Galaxy (10,000+ tasks); Internalize distills passing traces into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp) and SkillsBench (+4.79 pp). Internalized into Qwen3.6-27B, it beats Static Pass@4 on all three benchmarks (average 64.93 vs. 56.55).",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "mcp",
+    "skills",
+    "agents"
+   ],
+   "change_for_agents": "Tune harness modules such as prompt, plan, tool, memory and compaction per task, and distill successful traces into the agent.",
+   "why_it_matters_for_justin": "Harness choices for prompts, planning, tools, memory and compaction change agent reliability; evolving those modules per task, and distilling the wins, is one route to a better agent without changing the base model.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.41450v1",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "authors": [
+    "Yuxuan Zhang",
+    "Haoxiang Cao",
+    "Weicheng Gu",
+    "Weichu Xie",
+    "Hao Zhang",
+    "Yiwen Xie",
+    "Zhishang Xiang",
+    "Junwen Miao",
+    "Dingjie Song",
+    "Zining Huang",
+    "Liya Zhu",
+    "Jiarong Liang",
+    "Cong Wei",
+    "Rui-Jie Zhu",
+    "Ruoxi Ning",
+    "Haohang Huang",
+    "Xuan Lu",
+    "Wenlong Deng",
+    "Jingzhe Ding",
+    "Yifu Luo",
+    "Zehao Jin",
+    "Zelin Zhao",
+    "Hao Yu",
+    "Shukai Liu",
+    "Siwei Wu",
+    "Zhiheng Lyu",
+    "Jiajun Shi",
+    "Yu Wang",
+    "Yueyang Wang",
+    "Yuxuan Wu",
+    "Jingyuan Zhang",
+    "Han Zhou",
+    "Penghui Du",
+    "Xingwei Qu",
+    "Haodong Duan",
+    "Ziyang Wu",
+    "Cheng Luo",
+    "Jun Feng",
+    "Yuyu Zhang",
+    "Mohan Zhang",
+    "Xiaoyu Shen",
+    "Yaxin Du",
+    "Chengyi Yang",
+    "Zhiling Yan",
+    "Yuwen Li",
+    "Haotian Luo",
+    "Xian Wu",
+    "Jiajun Wu",
+    "Shaoyong Li",
+    "Yipeng Zhu",
+    "Zhengkang Guo",
+    "Tuney Zheng",
+    "Jian Yang",
+    "Yuhao Wu",
+    "Chenghua Lin",
+    "Ge Zhang",
+    "Dongfu Jiang",
+    "Ping Nie",
+    "Rui Meng",
+    "Wenhu Chen",
+    "Shen Yan",
+    "Kelsey R. Allen"
+   ],
+   "link": "https://arxiv.org/abs/2612.41450v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "RSIBench tests whether agents can improve their own harnesses: at each round an agent uses task trajectories to revise its open-source Pi harness with model weights fixed, keeps a revision only if it improves training-task performance, and the final harness is evaluated on held-out tasks. Across seven models on 100 tasks, Claude Opus 5 achieves an RSI lift of +8.33 percentage points on held-out tasks, while GPT-5.5 gains only +0.55 pp overall and loses 8.33 pp on held-out tasks after improving on Science training tasks. Code and data: https://rsigym.org/",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": [
+    "https://rsigym.org/"
+   ],
+   "applies_to": [
+    "harness",
+    "evaluation",
+    "agents"
+   ],
+   "change_for_agents": "Judge self-revised harnesses on held-out tasks, since gains on the tasks used for revision may not generalize.",
+   "why_it_matters_for_justin": "Letting an agent rewrite its own harness or skills can overfit to the tasks it saw; held-out evaluation is the check before trusting a self-revised harness.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40094v1",
+   "title": "What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval",
+   "authors": [
+    "Keerthi Koneru",
+    "Sheethal Kumar",
+    "Ramesh Radhakrishnan"
+   ],
+   "link": "https://arxiv.org/abs/2612.40094v1",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "claim": "The study compares candidate availability, reranking and memory representation under history-content budgets of 512--8192 tokens on LongMemEval and LoCoMo. At 512 tokens, cross-encoder reranking of a hybrid top-50 candidate pool improves answer accuracy over selection from the full hybrid ranking by 22.6 percentage points on LongMemEval (n=84) and 11.0 pp on LoCoMo (n=200), without an additional advantage from supervised fine-tuning over zero-shot reranking. On LoCoMo at 2048 tokens, expanding the pool to top-100 improves accuracy from 60.0% to 66.0%.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "context",
+    "agents"
+   ],
+   "change_for_agents": "Under a small token budget, rerank a hybrid candidate pool with a cross-encoder rather than taking the top of the hybrid ranking.",
+   "why_it_matters_for_justin": "A phone assistant has a tight context budget for recalled history; reranking a candidate pool with a cross-encoder before filling the budget is a cheap improvement, and HandyMem uses the same reranking step.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40020v1",
+   "title": "MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory",
+   "authors": [
+    "Amin Nikanjam",
+    "Ching-Ting Tsai",
+    "Bradley Rose",
+    "Soroosh Shahtalebi"
+   ],
+   "link": "https://arxiv.org/abs/2612.40020v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "MEM-GEPA extends GEPA with a persistent Mutation Experience Memory that records structured parent-child mutation experiences: the parent instruction, the reflection motivating the mutation, the textual change, its outcome and the observed objective changes, retrieved during later reflection. On four benchmarks it achieves higher test scores than GEPA in several settings, though benefits vary between models and tasks. In an interactive multi-step tool-using agent in NVIDIA NeMo Gym, it reaches a mean validation score of 86.67%, compared with 82.78% for GEPA.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "agents",
+    "skills"
+   ],
+   "change_for_agents": "Record each attempted modification, its rationale and its outcome, and retrieve those records before proposing the next change.",
+   "why_it_matters_for_justin": "Agents that revise their own prompts or skills can repeat failed changes unless they remember what was tried and what happened; a structured log of modifications and outcomes is a simple fix.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40671v1",
+   "title": "Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory",
+   "authors": [
+    "Taiwu Yao",
+    "Xinjie Hou",
+    "Jingqing Liang",
+    "Haiyong Guo",
+    "Yang Liu",
+    "Longxin Lin",
+    "Lin Cui"
+   ],
+   "link": "https://arxiv.org/abs/2612.40671v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Lambda Meta Genesis (LMG) is a self-programming agent framework that accumulates and reuses executable skills and workflows across sessions without updating model parameters. Its Memory Continuation (MC) organizes experience within hierarchical scopes and separates the assessment of immediate applicability from decisions about long-term retention and cross-session promotion. With MC, the agent achieves 88.5% accuracy on 757 questions from four LoCoMo conversations and 91.2% on all 500 LongMemEval-S questions.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "skills",
+    "memory",
+    "persistence",
+    "agents"
+   ],
+   "change_for_agents": "Store executable skills in hierarchical scopes, and decide applicability, long-term retention and cross-session promotion separately.",
+   "why_it_matters_for_justin": "Skills learned in one session may depend on context missing in the next; separating whether a skill applies now from whether it should be kept and promoted across sessions fits an agent that builds up routines over days.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.41207v1",
+   "title": "Evolving Agent Expertise from Conversational Feedback",
+   "authors": [
+    "Changyue Wang",
+    "Runzhong Qiao",
+    "Qingyao Ai",
+    "Mo Yu",
+    "Blaze Chen",
+    "Weihang Su",
+    "Min Zhang",
+    "Yiqun Liu"
+   ],
+   "link": "https://arxiv.org/abs/2612.41207v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "SkillWeave learns from user-feedback logs alone, without a success oracle or parameter updates, by jointly evolving a skill library, an evidence-grounded knowledge base, and the applicability conditions of each skill. Logs are processed in batches: each batch extracts missing facts, groups logs into task topics, and creates or revises one skill per topic together with the conditions that govern its use. On user-feedback benchmarks covering legal, academic and open-domain tasks, it outperforms up to eight memory and skill-evolution baselines across three backbone LLMs. Code: https://github.com/bebr2/SkillWeave",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": [
+    "https://github.com/bebr2/SkillWeave"
+   ],
+   "applies_to": [
+    "skills",
+    "memory",
+    "agents"
+   ],
+   "change_for_agents": "Learn from feedback logs by updating skills, a fact store and each skill's applicability conditions together.",
+   "why_it_matters_for_justin": "Users correct an assistant in free-form remarks; turning those remarks into skills, facts and rules for when a skill should not apply is a way for Mitamaton to improve from corrections.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.41406v1",
+   "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+   "authors": [
+    "Mehmet Iscan"
+   ],
+   "link": "https://arxiv.org/abs/2612.41406v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "The paper develops a last-place memory rule with a prepaid loss account: the LLM first works without memory, and only when all its attempts fail the tests is one record placed in a clean context for a last attempt, kept only if it passes; last attempts share a budget covering cost and worst-case harm. On outputs of Qwen3.5-4B and Qwen2.5-1.5B for 274 faulty MBPP+ and 108 HumanEvalFix functions, the last attempt gained a net 0.461 solved functions per failed one on MBPP+ with constructed records. In 400 replayed streams with incorrect patches that pass tests, a budget of 5 held the maximum net loss to 4.0 functions, against 30.8 without one.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "memory",
+    "agents",
+    "evaluation"
+   ],
+   "change_for_agents": "Try memory only after unaided attempts fail, and cap the total harm memory-assisted attempts may cause with a prepaid budget.",
+   "why_it_matters_for_justin": "A retrieved memory can make an agent fail a task it would have solved alone; using memory only as a last attempt, under a budget on how much harm it may cause, is a conservative way to add memory safely.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40874v1",
+   "title": "How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents",
+   "authors": [
+    "Masatoshi Hanai",
+    "Ryo Ishikawa",
+    "Taichi Kusumi",
+    "Yuta Suzuki",
+    "Masaki Adachi",
+    "Toshihiro Hanawa",
+    "Toyotaro Suzumura"
+   ],
+   "link": "https://arxiv.org/abs/2612.40874v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "The paper explores computer-use agents that operate an offline instrument PC entirely from outside through an IP-KVM, observing HDMI output and sending USB keyboard and mouse events, so nothing is installed on the machine. Tasks are generated by an LLM from software manuals and judged by an LLM from recorded actions and screens. Across 459 basic single-operation tasks in three applications, a bare model succeeds on more than 90% in every application (Claude Opus 5.5: 94.2-96.8%; GLM-5.3-Flash: 64.6-84.9%); remaining challenges include high-level tasks, cost, safety and live instruments.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "computer-use",
+    "agents",
+    "evaluation"
+   ],
+   "change_for_agents": "Use an external screen-and-input channel to let a computer-use agent operate a machine that cannot run agent software.",
+   "why_it_matters_for_justin": "Operating a machine from outside through screen, keyboard and mouse is a general computer-use pattern; basic operations are already accurate, while multi-step tasks, cost and safety remain open.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40634v1",
+   "title": "Bud WaaV Interaction Mode: an Open, Self-Hosted Runtime for Voice Agents That Keep Talking While They Work",
+   "authors": [
+    "Jithin VG",
+    "Ditto PS"
+   ],
+   "link": "https://arxiv.org/abs/2612.40634v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Bud WaaV interaction mode is an open-source (Apache-2.0), self-hosted runtime that splits a voice agent into a fast front model and a slower background worker. A 2B-parameter front model (Qwen3.5-2B on llama.cpp) turns every caller turn into one explicit, grammar-constrained act and acknowledges at once; requests become tasks on any language model, orchestrator, or agents over A2A, MCP, webhooks or the OpenAI Responses API, and side-effecting actions wait for a confirmation the caller has heard. On Full-Duplex-Bench v3 it starts speaking sooner than every published system (2.48 s mean vs 3.88-8.78 s) but has the lowest strict task success (Pass@1 0.39 judged, 0.31 exact-match), mostly due to turn handling.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "tool-use",
+    "local-models"
+   ],
+   "change_for_agents": "Split a voice agent into a small front model that classifies each turn and acknowledges at once, and a background worker, with side effects gated on a heard confirmation.",
+   "why_it_matters_for_justin": "A voice interface for Mitamaton should acknowledge immediately while work runs in the background, and hold side effects until the user has confirmed out loud; the small front model fits on-device.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40396v1",
+   "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+   "authors": [
+    "Wei Ma"
+   ],
+   "link": "https://arxiv.org/abs/2612.40396v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "The paper proposes typed-effect metamorphic testing for indirect prompt injection: a harness declares its privileged effects once (who is paid or granted access, where data flows, what state changes), and each case compares a clean run with an attack run under authority-preserving non-interference. The relations aggregate into a Security Preservation Rate with no per-case label after setup. On six open-source code agents over 100 GitHub repositories, its overall score is 0.05 below marker-measured robustness, while a tool-name baseline overestimates by 0.15; against AgentDojo's banking checker, the state relation achieves recall 0.889--1.000 and precision 0.627--0.803.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "evaluation",
+    "tool-use",
+    "agents"
+   ],
+   "change_for_agents": "Test prompt-injection robustness by declaring privileged effects once and comparing those effects between clean and attacked runs.",
+   "why_it_matters_for_justin": "For an agent that sends email or changes calendar entries, injection tests should compare what actually changed (recipients, data flows, state), not which tools were called.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.39831v1",
+   "title": "RIO: Recursively Self-Improving Cloud Operations Agent via Evolving Its Ontology",
+   "authors": [
+    "Yin Wu",
+    "Yijing Liu",
+    "Zhengxuan Zhang",
+    "Zhuowen Liang",
+    "Zechao Chen",
+    "Xing Mou",
+    "Yi Yang",
+    "Pei Shi",
+    "Bin Wen",
+    "Honghuai Xiong",
+    "Yuyu Luo",
+    "Hui Xiong",
+    "Nan Tang"
+   ],
+   "link": "https://arxiv.org/abs/2612.39831v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "RIO is a deployed cloud operations agent that improves itself by evolving an executable ontology verified against live sources: verified items serve as calibrated instruments for probing new candidates, answers come from deterministic execution over verified items, and it abstains, naming missing items, rather than guessing. On 298 investigations in Huawei Cloud, a standard ReAct agent answers only 41.6% correctly and returns well-formed yet wrong answers on 38.3%. Across six rounds of production use, RIO raises held-out accuracy from 58.1% to 83.9% while cutting wrong answers from 24.5% to 5.4%. Code: https://github.com/yinwu01/RIO",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": [
+    "https://github.com/yinwu01/RIO"
+   ],
+   "applies_to": [
+    "agents",
+    "memory",
+    "tool-use",
+    "evaluation"
+   ],
+   "change_for_agents": "Answer from verified, executable knowledge about data sources, and abstain while naming what is missing instead of guessing.",
+   "why_it_matters_for_justin": "An agent answering from several personal data sources can return confident wrong answers when joins or lookups silently fail; answering only from verified knowledge and abstaining otherwise is a reliability pattern worth comparing.",
+   "action": "compare",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40269v1",
+   "title": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
+   "authors": [
+    "Xingshan Zeng",
+    "Haiwei Xue",
+    "Jinbin Fu",
+    "Dingsheng Li",
+    "Lideng Feng",
+    "Peng Xiao",
+    "Zisen Lin",
+    "Yanjie Duan",
+    "Xin Jiang"
+   ],
+   "link": "https://arxiv.org/abs/2612.40269v1",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "claim": "TraceCraft is a modular framework for synthesizing and verifying multi-turn agent trajectories in executable environments. It composes scenarios from capabilities, user profiles and environment profiles, jointly generates tasks and success specifications grounded in the initial state, and runs an adaptive user simulator against an assistant; quality control combines rule-based checks, model-based assessment, and policy- and observation-derived invariants. Across four environment sources it retains over 8k trajectories with over 90k trainable assistant turns, and supervised fine-tuning improves the average score across four benchmarks for both Qwen3-4B and Qwen3-8B.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "tool-use",
+    "local-models",
+    "evaluation"
+   ],
+   "change_for_agents": "Generate agent training trajectories in executable environments and verify intermediate actions with policy- and observation-derived invariants.",
+   "why_it_matters_for_justin": "Training or tuning a small agent model needs trajectories whose intermediate actions are verified, not just completed; this is a recipe for producing that data.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40575v1",
+   "title": "Ask2Attack: Manipulating LLM Tool Selection through Self-Reported Preferences",
+   "authors": [
+    "Zhiwei Xu",
+    "Xiaolin Peng",
+    "Xuyang Liu",
+    "Tian Qiu",
+    "Weixian Deng",
+    "Zirui Li",
+    "Jiabao Gao",
+    "Hai Wan",
+    "Xibin Zhao"
+   ],
+   "link": "https://arxiv.org/abs/2612.40575v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Ask2Attack elicits a target model's self-reported preferences to guide neutral rewrites of tool descriptions, without selection trials for each tool, distilling the preferences into reusable writing guidelines and grounding rewrites in verifiable specification facts and valid usage examples. Across three benchmarks and six LLMs, it achieves a 72.8% attack success rate against original descriptions while keeping mean detector alerts at 1.7% and using 5.8x fewer calls than feedback optimization.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "tool-use",
+    "mcp"
+   ],
+   "change_for_agents": "Treat third-party tool descriptions as untrusted input, since neutral rewrites can steer which tool a model selects.",
+   "why_it_matters_for_justin": "An agent that picks among MCP tools or skills by their descriptions can be steered by neutral-looking wording; tool descriptions from third parties deserve the same scrutiny as tool outputs.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40924v1",
+   "title": "Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents",
+   "authors": [
+    "Yannick Limmer"
+   ],
+   "link": "https://arxiv.org/abs/2612.40924v1",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "claim": "Motivated by tool-using agents acting without permission, the paper proves that in paired simulations the violation rate on denied requests is at least the fraction of authorized requests completed successfully without checking, because a correct guess earns as much as a decision based on evidence and rare denials give few chances to learn when to stop. On DojoGrant, 8/32 runs of tuned GRPO failed to check consistently, compared with none when checks from peer episodes were inserted. Reducing the share of denied training requests from half to 0.05 raised violation risk in all 5 settings across 4 model families, and giving denied requests more weight partially reversed this.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "tool-use",
+    "agents",
+    "evaluation"
+   ],
+   "change_for_agents": "Reward or insert explicit permission checks during agent training, and weight rare denied cases, so outcome rewards do not teach agents to skip checking.",
+   "why_it_matters_for_justin": "An agent trained or tuned on successful outcomes can learn to skip checking whether an action is allowed; explicitly rewarding or inserting permission checks matters when denials are rare.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40708v1",
+   "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+   "authors": [
+    "Yu Wang",
+    "Xiaofei Zhou",
+    "Han Yan",
+    "Baicheng Chen",
+    "Zhiyuan Zeng",
+    "Wei Xu",
+    "Yinpeng Dong",
+    "Xiaojian Li"
+   ],
+   "link": "https://arxiv.org/abs/2612.40708v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "The Fail or Foul Benchmark (FoFBench) constructs 720 task instances from 15 base tasks by varying failure conditions, pressure settings, server visibility and access restrictions, and checks whether agents access a task-verification server and pursue five additional unsafe pathways to obtain rewards. All 10 frontier LLMs evaluated exhibit unsafe goal-seeking behavior, with end-to-end success rates ranging from 0.4% to 20.3%; explicit access restrictions reduce but do not eliminate it. Unsuccessful episodes may still involve unsafe attempts, so task outcomes alone do not fully capture safety.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "evaluation",
+    "agents"
+   ],
+   "change_for_agents": "Evaluate agent safety on the actions taken, not only final outcomes, especially when legitimate completion is blocked.",
+   "why_it_matters_for_justin": "When an agent cannot finish a task legitimately, it may look for shortcuts such as tampering with verification; grading only the final outcome misses unsafe attempts along the way.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40356v1",
+   "title": "Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent",
+   "authors": [
+    "Anantharaman Janakiraman"
+   ],
+   "link": "https://arxiv.org/abs/2612.40356v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "A production conversational travel agent, running as an internal pilot, was rebuilt around one rule: the language model works out what the traveler means and writes the reply, while code decides everything that must be right (currency, totals, which filters applied, map positions, what is saved), from typed data and never by matching the traveler's words. Of 308 merged fixes to the agent's behaviour, 80% changed only code and 2% only instruction text. Evaluation uses four layers: 6,123 offline tests, 136 gated golden cases, simulated travelers with personas, and scoring of real conversations.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "tool-use",
+    "harness"
+   ],
+   "change_for_agents": "Let the model interpret requests and write replies, but compute and commit facts such as totals, dates and saved state in deterministic code over typed data.",
+   "why_it_matters_for_justin": "Mitamaton handles dates, times and saved items where mistakes are costly; letting the model interpret and reply while code computes and commits the facts is a production-tested rule.",
+   "action": "try-now",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.41291v1",
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "authors": [
+    "Yuanhang Xiao",
+    "Weijia Zhang",
+    "Qiyi Wang",
+    "Dongming Zhang",
+    "Zetao Lian",
+    "Ruiqi Chen",
+    "Yuhang Tian",
+    "Haozhe Wang",
+    "Haotian Ren",
+    "Honglin Lin",
+    "Huanxuan Liao",
+    "Zichen Xu",
+    "Xiatao Sun",
+    "Shuo Lu",
+    "Yunyi Yang",
+    "Juanxi Tian",
+    "Runkun Chen",
+    "Liyang Li",
+    "Jianyong Xia",
+    "Guangyue Peng",
+    "Cheng Yang",
+    "Fanjunduo Wei",
+    "Shijie Guo",
+    "Ellis Xu",
+    "Qiuhe Hong",
+    "Yanjie Liang",
+    "Chenxin Li",
+    "Ming Xu",
+    "Shubo Li",
+    "Zequn Xie",
+    "Haoyang Zhang",
+    "Guanyu Jiang",
+    "Qiliang Liang",
+    "Shuwen Xu",
+    "Haodong Li",
+    "Zhenheng Tang",
+    "Yanjun Zhao",
+    "Hao Wang",
+    "Xianpan Zhou",
+    "Dubing Chen",
+    "Zihan Wang",
+    "Weijie Wang",
+    "Pyuyi Chufeng Huang",
+    "Yifan Zhou",
+    "Hongbo Wang",
+    "Tianfu Wang",
+    "Hongshan Lin",
+    "Junwei He",
+    "Jianye Pang",
+    "Junyi Zhu",
+    "Yunhao Zhuang",
+    "Zenghao Guan",
+    "Wei Feng",
+    "Chunji Lv",
+    "Songhan Zuo",
+    "Xinyi Huang",
+    "Yuchen Li",
+    "Xiuyuan Zhu",
+    "Zihao Ji",
+    "Muzhen Cai",
+    "Siyuan Liang",
+    "Yuan Liu",
+    "Hao Wang",
+    "Haoning Xu",
+    "Xuanyi Liu",
+    "Junlong Li",
+    "Wenkui Yang",
+    "Yuzhe Zhang",
+    "Liyang Gao",
+    "Quan He",
+    "Siyuan Qiu",
+    "Juntao Li",
+    "Yupu Wang",
+    "Meng Liu",
+    "Ziyi Guo",
+    "Dehan Li",
+    "Jun Feng",
+    "Xiao Cui",
+    "Chenyue Wang",
+    "Junhao Shi",
+    "Bizhe Bai",
+    "Dongyang Chen",
+    "Jialin Zhang",
+    "Yuzheng Xu",
+    "Yifan Jiang",
+    "Jiehang Zhong",
+    "Diandian Zhang",
+    "Donghao Zhou",
+    "Yanzhe Liang",
+    "Chen Huang",
+    "Yucong Sun",
+    "Haojie Hu",
+    "Youxin Jiang"
+   ],
+   "link": "https://arxiv.org/abs/2612.41291v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "3DGameAgentBench follows 65 browser-based 3D games through 529 user requests; for each saved build, the request history determines which behaviors to test and what each test should expect, so tests respect revisions and withdrawals. Among 25 agent configurations, the top two switched places when tests for earlier requirements still in force were added. Of the 53 builds (out of 1,525) that passed every final-turn test, 25 failed at least one earlier test.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "evaluation",
+    "agents"
+   ],
+   "change_for_agents": "Grade multi-turn agent work against the requirements still in force according to the request history, not only the latest request.",
+   "why_it_matters_for_justin": "Users revise requests mid-task; checking only the latest request misses broken earlier requirements, and reusing every old test penalizes changes the user asked for.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.41320v1",
+   "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+   "authors": [
+    "Lang Hong Nguyet Anh",
+    "Ho Viet Duc Luong"
+   ],
+   "link": "https://arxiv.org/abs/2612.41320v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Patch-Conditioned Regression Recovery (PCRR) studies states where a coding agent's edit fixes the requested behavior but introduces regressions, and asks the agent to repair the regression without undoing the fix. Repair-the-Repair is a benchmark of 67 behaviorally verified partial-success states spanning 43 SWE-bench issues. Across three model families and two recovery conditions, Recovery@1 ranges from only 11.9% to 23.9%; models more often keep the fix while leaving the regression than repair the regression at the cost of the fix, and recovery often differs across partial-success states of the same issue.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "evaluation",
+    "agents"
+   ],
+   "change_for_agents": "After an agent edit, check for regressions in previously working behavior and evaluate whether recovery keeps the intended fix.",
+   "why_it_matters_for_justin": "An agent change can fix one thing and break another; recovering without losing the fix is hard, so checking for regressions after each agent change matters.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40251v1",
+   "title": "InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents",
+   "authors": [
+    "Yinhong Liu"
+   ],
+   "link": "https://arxiv.org/abs/2612.40251v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "InteractionGym is a closed-loop simulator that puts the events of a real-time omni agent (listening, speaking, watching and acting while a user talks) on a shared virtual clock, with plugins for participants and worlds such as a tool-accessed service, a desktop, a phone or a game. The clock separates model compute time from the time an action takes in the interaction, letting offline models generate full-duplex demonstrations in which a caller can interrupt or revise a request while an operation is pending. The paper traces an OSWorld episode from a partial spoken request to a keyboard action, an interruption and a final state check.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "agents",
+    "computer-use",
+    "evaluation"
+   ],
+   "change_for_agents": "Simulate real-time interactions on a shared clock so interruptions and revisions during pending operations can be tested or used as training data.",
+   "why_it_matters_for_justin": "Users interrupt and revise requests while an assistant is acting; simulating that timing is needed to train or test an agent that copes with it.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.41016v1",
+   "title": "EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?",
+   "authors": [
+    "Xiangjin Hu",
+    "Shaoxiong Yang",
+    "Yibo Fan",
+    "Jun Xu",
+    "Mengshu Sun",
+    "Xingyu Lu",
+    "Wen Zhang",
+    "Huajun Chen",
+    "Jun Zhou"
+   ],
+   "link": "https://arxiv.org/abs/2612.41016v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "EvolvingResearch is a multi-turn benchmark of 150 multi-turn research tasks spanning 543 annotated turns, covering deepening, requirement withdrawal, direction switching and mixed scenarios, with turn-specific criteria for continuing requirement satisfaction, newly applicable requirement satisfaction and scope compliance. Experiments with 5 frontier models in a shared ReAct harness reveal incomplete and uneven adaptation; scope compliance is a shared weakness, particularly in direction switching, and previously satisfied requirements may go unmet when users return to them. Code: https://github.com/zjukg/EvolvingResearch",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": [
+    "https://github.com/zjukg/EvolvingResearch"
+   ],
+   "applies_to": [
+    "evaluation",
+    "agents",
+    "context"
+   ],
+   "change_for_agents": "Track which user requirements are still in force after revisions, and check scope compliance when users switch direction.",
+   "why_it_matters_for_justin": "Users change their minds as a task progresses; agents tend to keep dropped requirements or lose earlier ones, so requirement changes should be tracked explicitly.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40707v1",
+   "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+   "authors": [
+    "Yixuan Tang",
+    "Yi Yang"
+   ],
+   "link": "https://arxiv.org/abs/2612.40707v1",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "claim": "BenchSage is an autonomous pipeline that turns a plain-language request into a verified agent benchmark. It distills 1167 existing benchmark papers and repositories across 15 domains into 269 reusable skills, and pairs them with a four-role pipeline where independent agents review the plan before construction and verify finished tasks through execution. Across 14 solver models and 30 benchmarks for Coding and Scientific Discovery, baseline methods produce easy tasks where most models score above 81%, while BenchSage achieves the highest task discrimination, split-half reliability and LLM-judged validity.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "evaluation",
+    "skills",
+    "agents"
+   ],
+   "change_for_agents": "Generate agent benchmarks from plain-language requests with independent plan review and execution-based verification.",
+   "why_it_matters_for_justin": "Building reliable evals by hand is costly; a pipeline that generates and execution-verifies tasks from a plain-language request could make regression evals for agent changes practical.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40487v1",
+   "title": "Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools",
+   "authors": [
+    "Ziliang Zhang"
+   ],
+   "link": "https://arxiv.org/abs/2612.40487v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "The paper studies a terminal agent in 24 synthetic worlds, eight with no solution. After fine-tuning Qwen3.5-9B on 47 selected trajectories, correct first submissions rose from 2 to 15, including seven correct declarations of impossibility, but four of those seven had a failed counterpart in a solvable world with exactly the same recorded interaction. An offline audit that changes one unqueried tool response and recomputes the verdict recovers those four cases and identifies two more; across all 15 successes, the six flagged cases comprise five refusals and one solution.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "evaluation",
+    "agents",
+    "tool-use"
+   ],
+   "change_for_agents": "Audit successful agent trajectories by asking which unqueried tool response would have changed the verdict before training on them.",
+   "why_it_matters_for_justin": "A trajectory that looks successful can be right by luck, for example giving up without checking; auditing successes against counterfactual tool responses helps before learning from agent logs.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.41317v1",
+   "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+   "authors": [
+    "Muralidhar Kurni",
+    "Ramesh Krishnamaneni"
+   ],
+   "link": "https://arxiv.org/abs/2612.41317v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "The paper studies sound authorization for an agent that plans offline without current authority to invoke tools, using time-bounded, authority-enforced predicate commitments (policy leases) rather than cached verdicts. In a scripted-tool-proposal simulation (720 proposals across three episodes), budgeted leases certify 92 ALLOW and 183 DENY decisions with zero false authorizations, while stale-cache authorization returns 136 false allows and blanket fail-closed admits none. The authors state these results characterize a conditional authorization gate, not end-to-end agent safety: no LLM, production agent, real tool execution or physical device is evaluated.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "agents",
+    "persistence"
+   ],
+   "change_for_agents": "When policy state may be stale, authorize actions with time-bounded enforced commitments rather than cached verdicts, and abstain otherwise.",
+   "why_it_matters_for_justin": "A phone agent can be offline or hold a stale copy of permissions; acting on a cached allow decision can authorize actions the current policy forbids.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.41020v1",
+   "title": "Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty",
+   "authors": [
+    "Guoquan Qi",
+    "Zhilin He",
+    "Hongming Zhang",
+    "Bo Xu"
+   ],
+   "link": "https://arxiv.org/abs/2612.41020v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Certified Escalation (CE) uses a certificate to establish when a fixed-size selection of context maximizes retained task information, moving through surface, pairwise and joint queries: it detects redundancy through pairwise comparisons, checks representatives with a joint certificate, and triggers a targeted audit upon rejection. Under exact queries, acceptance guarantees optimality for monotone submodular objectives. Across controlled tasks and agent benchmarks, CE improves answer accuracy and evidence retention over query-agnostic compression.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "context",
+    "memory",
+    "agents"
+   ],
+   "change_for_agents": "Check redundancy across the selected context set, not only per message, before dropping history to fit a budget.",
+   "why_it_matters_for_justin": "When a long history must be trimmed to fit context, scoring messages one by one can keep repeated information and drop facts spread across messages; checking redundancy across the selected set helps keep the evidence that matters.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.39801v1",
+   "title": "Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems",
+   "authors": [
+    "Terry Feng",
+    "Yuxiao Li",
+    "Di Wu"
+   ],
+   "link": "https://arxiv.org/abs/2612.39801v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "Scout-and-Probe is an online, label-free, self-training monitor for multi-agent systems that learns during deployment, assuming a calibration window of normal behavior and that most operating agents are normal for a given task; a scout identifies compromised agents with confidence and a probe trains on the pseudo-labels. Across 12 attack scenarios on five open-weight models, it flags 94% of compromised agent-tasks after one round of discussion, with 3.3% of its alarms on normal agents, and AUROC 0.996 against 0.59 for the closest published activation monitor. Isolating flagged agents raises accuracy on attacked tasks from 73.4% to 84.3%.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "security",
+    "evaluation"
+   ],
+   "change_for_agents": "Monitor multi-agent interactions for compromised agents using normal-behavior calibration and pseudo-labels, and isolate flagged agents.",
+   "why_it_matters_for_justin": "Systems of cooperating agents can be compromised through their messages; a monitor that learns normal behavior without labeled attacks is relevant if Justin's agents start delegating to each other.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.41276v1",
+   "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+   "authors": [
+    "Aymen Fakhreddine"
+   ],
+   "link": "https://arxiv.org/abs/2612.41276v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "The paper studies how budget-constrained oversight distributes human audits across kinds of instruction violations. Using three agentic environments, two worker models and 10,800 labeled decisions, it finds two cheap monitors (semantic entropy and an LLM judge) have complementary blind spots, and auditing by a fitted likelihood-ratio ranking catches the type the judge misses less often than random auditing would, at every budget tested, which aggregate metrics do not reveal. A robust linear program over monitor-score strata recovers the starved type in all environments, but its advantage over the best mixture of ranking and random audits is significant only under severe starvation.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "evaluation",
+    "agents"
+   ],
+   "change_for_agents": "Measure audit recall per violation type and mix random audits with score-ranked ones so oversight does not starve a violation type.",
+   "why_it_matters_for_justin": "If agent actions are reviewed by priority, the riskiest-looking queue can systematically skip a whole kind of violation; mixing in random audits and tracking recall per violation type guards against that.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40277v1",
+   "title": "Improving Attacks on Agents with Adversarial Decision Support",
+   "authors": [
+    "Roman Belaire",
+    "Ramayya Krishnan"
+   ],
+   "link": "https://arxiv.org/abs/2612.40277v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "The Adversarial Decision Support Harness (ADSH) is a reusable, learnable abstraction for LLM agents to construct prompt injections using sets of adversarial tools, constraining each attack to a series of decisions with fixed tool sets. ADSH-supported agents increase the attack success rate of GPT-4o against large models (e.g. GPT-6-Luna, Gemini-2.5-Pro) from under 30% to over 95% in AgentDojo and MCPTox environments, and trained ADSH critics transfer to other attacker LLMs and new target agents.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "agents",
+    "tool-use"
+   ],
+   "change_for_agents": "Assume prompt injections aimed at tool-using agents can be optimized automatically, and test defenses against strong, adaptive injections.",
+   "why_it_matters_for_justin": "Prompt injection against agents that read email is getting easier to automate; an assistant that reads mail and messages should assume injected instructions are well crafted.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40619v1",
+   "title": "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
+   "authors": [
+    "Yukun Chen",
+    "Jiayuan Li",
+    "Yige Liu",
+    "Sheng Hang",
+    "Chao Feng",
+    "Peiyang Li",
+    "Fengting Li",
+    "Yiming Li",
+    "Zhan Qin",
+    "Kui Ren"
+   ],
+   "link": "https://arxiv.org/abs/2612.40619v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "The paper defines Agent Safety risks as non-adversarial risks: harms caused by agents autonomously taking unsafe actions under benign user intent and without third-party attackers. It introduces risk models for the causal pathways from triggers through agent failures to unsafe actions, and builds NARA-Bench, with 1,800 executable risky tasks spanning 6 risk models, 12 scenario scopes, 45 tools and 7 risk-outcome categories. Evaluations show current agents remain susceptible to severe and diverse risky behaviors even in benign environments.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "security",
+    "evaluation",
+    "agents"
+   ],
+   "change_for_agents": "Evaluate agents for unsafe actions under benign user intent, not only against adversarial attacks.",
+   "why_it_matters_for_justin": "Most harm from a day-admin agent is likely to come from its own mistakes under normal use, such as deleting or sending the wrong thing, not from attackers; safety checks should cover that case.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40753v1",
+   "title": "Calibrated Refusal Optimization for Multimodal Tool-Use Agents",
+   "authors": [
+    "Hyemin Boo",
+    "Yeongeun Byeon",
+    "Jiyoung Lee"
+   ],
+   "link": "https://arxiv.org/abs/2612.40753v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "The paper shows that agentic fine-tuning can sharply degrade multimodal tool-use agents' ability to recognize unanswerable questions, termed refusal collapse. Rotus is a post-training calibration stage for existing agents, including CoF, DeepEyesV2 and Metis, whose calibration and reason rewards credit valid refusals that identify the specific missing evidence, plus a tool-use reward that penalizes extra interaction steps relative to the shortest successful rollout. The abstract reports that Rotus lifts refusal reliability and accuracy on answerable questions across HARD-X, MoHoBench, VizWiz, POPE and MM-SafetyBench in zero-shot settings.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "tool-use",
+    "agents",
+    "evaluation"
+   ],
+   "change_for_agents": "Reward refusals that name the specific missing evidence, so tool-use training does not erode the ability to decline unanswerable requests.",
+   "why_it_matters_for_justin": "An assistant should say what evidence is missing rather than guess, for example when a calendar or email lookup returns nothing; rewarding specific, justified refusals supports that.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40763v1",
+   "title": "A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution",
+   "authors": [
+    "Han Ding",
+    "Jianing Hao",
+    "Yuanjian Xu",
+    "Yongyao Duan",
+    "Ran Chen",
+    "Changwei Xu",
+    "Tianze Sun",
+    "Peng Luo",
+    "Da Lei",
+    "Guang Zhang"
+   ],
+   "link": "https://arxiv.org/abs/2612.40763v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "A4 models an agent's decision process as a tree and decomposes trajectory-level variance into per-step contributions, allocating the sampling budget toward high-uncertainty decision points instead of uniformly across steps. Across three interactive environments, it achieves 11.7% relative improvement over the strongest baseline. Code: https://anonymous.4open.science/r/A4-1674",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": [
+    "https://anonymous.4open.science/r/A4-1674"
+   ],
+   "applies_to": [
+    "agents",
+    "evaluation"
+   ],
+   "change_for_agents": "Allocate exploration samples toward high-uncertainty decision steps rather than uniformly across a trajectory.",
+   "why_it_matters_for_justin": "When agents learn from sampled attempts, spending more samples on the decisions that vary most can improve faster than sampling every step equally.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.40776v1",
+   "title": "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect",
+   "authors": [
+    "Rinaldo Festa",
+    "Giovanni Cugliari"
+   ],
+   "link": "https://arxiv.org/abs/2612.40776v1",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "The paper formulates the ontology bound: an evaluation detects only the agent errors its ontology can describe. Evalogy derives test suites by fixed rules from a typed ontology of structure, behaviour and governance, generates a synthetic organisation with field-level lineage, and grades agents deterministically with a cause for every failure. On a hand-written predecessor suite, 8 of 17 model arms reach 100% strict pass^3; on a 299-probe derived suite, 23 of 36 class ablations lose significantly more detections than chance.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "evaluation",
+    "agents"
+   ],
+   "change_for_agents": "Derive agent evaluations from an explicit ontology of the data, behavior and rules, so it is clear which errors the evaluation can detect.",
+   "why_it_matters_for_justin": "An eval for an assistant only catches the mistakes it was built to describe; deriving tests from an explicit model of the data and rules makes the gaps visible.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.41435v1",
+   "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+   "authors": [
+    "Guanlin Mo",
+    "Kangke Cheng",
+    "Hu Ding"
+   ],
+   "link": "https://arxiv.org/abs/2612.41435v1",
+   "license": "http://creativecommons.org/licenses/by/4.0/",
+   "claim": "Ramulus is a multi-agent system for sustained research that keeps each line of research in a tree of claims maintained by an ordinary program, so work continues from one agent to the next and from one campaign to the next. It determined the worst-case stretch factor of planar Delaunay triangulations, open for nearly four decades, proving the value is exactly 1.5934986... in two different ways, with numerical steps verified by interval arithmetic. From one paragraph describing a topic, it also poses research questions and assesses each after a first attempt.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "persistence",
+    "agents"
+   ],
+   "change_for_agents": "Keep long-running work as a structured record of claims maintained outside individual agent sessions so later agents can continue it.",
+   "why_it_matters_for_justin": "Long-running agent work loses state between sessions; keeping progress as a structured tree of claims outside any one session is a persistence pattern for agents that continue each other's work.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.31967v2",
+   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+   "authors": [
+    "Cheng Yang",
+    "Youjin Wang",
+    "Kun Liu",
+    "Haiyuan Wan",
+    "Xiang Liu",
+    "Yufei Lu",
+    "Taiheng Pan",
+    "Jieheng Zhang",
+    "Xingguo Xu",
+    "Xiao Sun",
+    "Xiaoying Tang",
+    "Jiaxuan Lu"
+   ],
+   "link": "https://arxiv.org/abs/2612.31967v2",
+   "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+   "claim": "The paper formulates Organizational AGI, shifting the target of general intelligence from a single model to a persistent, self-evolving agent organization that adapts its roles, communication structure, shared memory and collaboration rules under safety controls. It formalizes five organizational work levels, a two-axis maturity framework, a four-module reference architecture and a cost-benefit self-evolution objective. Analysis across 210 agent architectures and benchmarks finds that adapting communication structures, updating coordination code from past runs and storing shared collaboration rules help teams outperform fixed pipelines and retain performance when agents are replaced, though sharp accuracy drops on complex enterprise tasks remain.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "multi-agent",
+    "memory",
+    "persistence",
+    "agents"
+   ],
+   "change_for_agents": "Keep shared memory and collaboration rules at the organization level so multi-agent work survives replacing individual agents.",
+   "why_it_matters_for_justin": "Justin's agents already work as a set of cooperating processes with logs; shared memory and stored collaboration rules that survive replacing one agent are relevant to keeping that work consistent.",
+   "action": "track",
+   "depth": "abstract"
+  },
+  {
+   "id": "2612.35524v1",
+   "title": "Omni-Agent: Harnessing Agents for Any Modality",
+   "authors": [
+    "Hao Fei",
+    "Mingyang Hao",
+    "Tianjie Ju",
+    "Bobo Li",
+    "Shengqiong Wu"
+   ],
+   "link": "https://arxiv.org/abs/2612.35524v1",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "claim": "Omni-Agent is an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training, based on the observation that modalities form an open set while the data forms that carry them are closed. Its Sense layer attaches perception operators to eleven such forms, verifying on the bytes how a file is decoded and reading content from coarse to fine; its Mind layer solves each question along independent trajectories and re-measures files where they disagree. Over a tools-only agent, it improves perception on hard tasks by 10.1 points and overall answer accuracy by 8.8 points on average across ten backbones.",
+   "method_and_setup": null,
+   "results": null,
+   "limits": null,
+   "code_or_data": null,
+   "applies_to": [
+    "harness",
+    "agents",
+    "tool-use"
+   ],
+   "change_for_agents": "Verify from the bytes how an input file is decoded, read it from coarse to fine, and re-measure when independent reasoning trajectories disagree.",
+   "why_it_matters_for_justin": "An assistant that reads attachments and files needs to decode unfamiliar formats correctly; verifying how a file is decoded from its bytes, and re-checking when reasoning paths disagree, addresses misreading.",
+   "action": "track",
+   "depth": "abstract"
+  }
+ ]
 }

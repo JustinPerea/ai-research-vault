@@ -1,5 +1,275 @@
 [
   {
+    "id": "arxiv:2612.39825",
+    "url": "https://arxiv.org/abs/2612.39825",
+    "title": "HandyMem: A Live Conversational Memory System for Edge Devices",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.39844",
+    "url": "https://arxiv.org/abs/2612.39844",
+    "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.41397",
+    "url": "https://arxiv.org/abs/2612.41397",
+    "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40629",
+    "url": "https://arxiv.org/abs/2612.40629",
+    "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40302",
+    "url": "https://arxiv.org/abs/2612.40302",
+    "title": "SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40465",
+    "url": "https://arxiv.org/abs/2612.40465",
+    "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.41075",
+    "url": "https://arxiv.org/abs/2612.41075",
+    "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40743",
+    "url": "https://arxiv.org/abs/2612.40743",
+    "title": "Authorization-Preserving Context for AI Agents",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40097",
+    "url": "https://arxiv.org/abs/2612.40097",
+    "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40648",
+    "url": "https://arxiv.org/abs/2612.40648",
+    "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40869",
+    "url": "https://arxiv.org/abs/2612.40869",
+    "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.41368",
+    "url": "https://arxiv.org/abs/2612.41368",
+    "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.41450",
+    "url": "https://arxiv.org/abs/2612.41450",
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40094",
+    "url": "https://arxiv.org/abs/2612.40094",
+    "title": "What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40020",
+    "url": "https://arxiv.org/abs/2612.40020",
+    "title": "MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40671",
+    "url": "https://arxiv.org/abs/2612.40671",
+    "title": "Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.41207",
+    "url": "https://arxiv.org/abs/2612.41207",
+    "title": "Evolving Agent Expertise from Conversational Feedback",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.41406",
+    "url": "https://arxiv.org/abs/2612.41406",
+    "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40874",
+    "url": "https://arxiv.org/abs/2612.40874",
+    "title": "How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40634",
+    "url": "https://arxiv.org/abs/2612.40634",
+    "title": "Bud WaaV Interaction Mode: an Open, Self-Hosted Runtime for Voice Agents That Keep Talking While They Work",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40396",
+    "url": "https://arxiv.org/abs/2612.40396",
+    "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.39831",
+    "url": "https://arxiv.org/abs/2612.39831",
+    "title": "RIO: Recursively Self-Improving Cloud Operations Agent via Evolving Its Ontology",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40269",
+    "url": "https://arxiv.org/abs/2612.40269",
+    "title": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40575",
+    "url": "https://arxiv.org/abs/2612.40575",
+    "title": "Ask2Attack: Manipulating LLM Tool Selection through Self-Reported Preferences",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40924",
+    "url": "https://arxiv.org/abs/2612.40924",
+    "title": "Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40708",
+    "url": "https://arxiv.org/abs/2612.40708",
+    "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40356",
+    "url": "https://arxiv.org/abs/2612.40356",
+    "title": "Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.41291",
+    "url": "https://arxiv.org/abs/2612.41291",
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.41320",
+    "url": "https://arxiv.org/abs/2612.41320",
+    "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40251",
+    "url": "https://arxiv.org/abs/2612.40251",
+    "title": "InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.41016",
+    "url": "https://arxiv.org/abs/2612.41016",
+    "title": "EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40707",
+    "url": "https://arxiv.org/abs/2612.40707",
+    "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40487",
+    "url": "https://arxiv.org/abs/2612.40487",
+    "title": "Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.41317",
+    "url": "https://arxiv.org/abs/2612.41317",
+    "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.41020",
+    "url": "https://arxiv.org/abs/2612.41020",
+    "title": "Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.39801",
+    "url": "https://arxiv.org/abs/2612.39801",
+    "title": "Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.41276",
+    "url": "https://arxiv.org/abs/2612.41276",
+    "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40277",
+    "url": "https://arxiv.org/abs/2612.40277",
+    "title": "Improving Attacks on Agents with Adversarial Decision Support",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40619",
+    "url": "https://arxiv.org/abs/2612.40619",
+    "title": "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40753",
+    "url": "https://arxiv.org/abs/2612.40753",
+    "title": "Calibrated Refusal Optimization for Multimodal Tool-Use Agents",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40763",
+    "url": "https://arxiv.org/abs/2612.40763",
+    "title": "A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.40776",
+    "url": "https://arxiv.org/abs/2612.40776",
+    "title": "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.41435",
+    "url": "https://arxiv.org/abs/2612.41435",
+    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.31967",
+    "url": "https://arxiv.org/abs/2612.31967",
+    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+    "date_covered": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.35524",
+    "url": "https://arxiv.org/abs/2612.35524",
+    "title": "Omni-Agent: Harnessing Agents for Any Modality",
+    "date_covered": "2026-12-25"
+  },
+  {
     "id": "arxiv:2612.37536",
     "url": "https://arxiv.org/abs/2612.37536",
     "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
