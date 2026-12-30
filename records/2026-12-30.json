@@ -1,0 +1,1149 @@
+{
+  "date": "2026-12-30",
+  "schema_version": 1,
+  "source_listing": "https://arxiv.org/list/cs.AI/recent",
+  "items_count": 44,
+  "records": [
+    {
+      "id": "2612.46397v1",
+      "title": "Continual Self-Improvement for Personal Agents",
+      "authors": [
+        "Junming Liu",
+        "Zhicheng Zhang",
+        "Gongsheng Li",
+        "Yuze Zhao",
+        "Yingda Chen"
+      ],
+      "link": "https://arxiv.org/abs/2612.46397v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "An open-source framework for data-free agentic recursive self-improvement.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "memory"
+      ],
+      "change_for_agents": "An open-source framework for data-free agentic recursive self-improvement.",
+      "why_it_matters_for_justin": "Mitamaton is a personal agent; a self-improvement loop that uses user context without a hand-written task set is directly in that lane, and the paper also records memory-module trade-offs.",
+      "action": "try-now",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46686v1",
+      "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+      "authors": [
+        "Shuyang Xie",
+        "Shuxiao Xie",
+        "Dezhi Ran",
+        "Wei Yang",
+        "Tao Xie"
+      ],
+      "link": "https://arxiv.org/abs/2612.46686v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "When a stop, crash, or timeout interrupts a tool call, the resumed model sees only what the harness recorded.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "harness",
+        "tool-use",
+        "agents"
+      ],
+      "change_for_agents": "When a stop, crash, or timeout interrupts a tool call, the resumed model sees only what the harness recorded.",
+      "why_it_matters_for_justin": "Claude Code and similar harnesses can repeat a deploy, paid API call, or send if an interrupted call is recorded as a failure. Keeping the started call and saying the outcome is unknown is a concrete harness rule.",
+      "action": "try-now",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.45906v1",
+      "title": "HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents",
+      "authors": [
+        "Yinbo Yu",
+        "Jiehao Zhang",
+        "Jing Fang",
+        "Sai Xu",
+        "Chunwei Tian",
+        "Qi Zhu"
+      ],
+      "link": "https://arxiv.org/abs/2612.45906v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Persistent agents act across tasks, sessions, worker handoffs, and failures, so authorization depends on prior approvals, protected accesses, and cumulative resource use.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "persistence",
+        "security",
+        "mcp"
+      ],
+      "change_for_agents": "Persistent agents act across tasks, sessions, worker handoffs, and failures, so authorization depends on prior approvals, protected accesses, and cumulative resource use.",
+      "why_it_matters_for_justin": "A day-admin agent that retries tools or hands work across sessions can authorize against the wrong history. Binding approvals to the policy's scope, including MCP retries, is the failure this checks.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46553v1",
+      "title": "The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems",
+      "authors": [
+        "Abhishek Chauhan",
+        "Jawid Baktash"
+      ],
+      "link": "https://arxiv.org/abs/2612.46553v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Memory systems that let code keep one current value per key depend on the keys.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "memory",
+        "agents"
+      ],
+      "change_for_agents": "Memory systems that let code keep one current value per key depend on the keys.",
+      "why_it_matters_for_justin": "If Mitamaton memory overwrites by key, a schema that names slots without saying whether a slot is a list can delete valid memories. Multiplicity and aliases belong in the schema.",
+      "action": "try-now",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47105v1",
+      "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+      "authors": [
+        "Xiangru Jian",
+        "Zhiang Wu",
+        "Lingwei Gu",
+        "Wei Pang",
+        "Jimmy Lin",
+        "Hong Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.47105v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Computer-use agents alternate between multimodal model calls and waits for the interface to update.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "computer-use",
+        "agents"
+      ],
+      "change_for_agents": "Computer-use agents alternate between multimodal model calls and waits for the interface to update.",
+      "why_it_matters_for_justin": "Phone and desktop GUI agents spend time waiting on the screen. Speculating during that wait is a latency lever that the paper says does not change success.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.45943v1",
+      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+      "authors": [
+        "Kaining Liu",
+        "Wuqiang Zheng",
+        "Xiang Yu",
+        "Wenjie Wang",
+        "Sunhao Dai",
+        "Xinyu Lin",
+        "Siqi Wu",
+        "Yang Zhang",
+        "Fuli Feng",
+        "Xiangnan He"
+      ],
+      "link": "https://arxiv.org/abs/2612.45943v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "MemGist is a native memory architecture with hybrid representations and autonomous memory management.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "memory",
+        "context"
+      ],
+      "change_for_agents": "MemGist is a native memory architecture with hybrid representations and autonomous memory management.",
+      "why_it_matters_for_justin": "Long-running personal context needs both a compact working memory and a way back to the original text. This design keeps both and lets the model choose which to use.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.45998v1",
+      "title": "After the Lookup: Temporal Query Rebasing for Long-Horizon Memory",
+      "authors": [
+        "Jiayu Ying"
+      ],
+      "link": "https://arxiv.org/abs/2612.45998v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Retrieval can already perform part of the reasoning a memory question needs, but the original question is still shown to the model.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "memory",
+        "context"
+      ],
+      "change_for_agents": "Retrieval can already perform part of the reasoning a memory question needs, but the original question is still shown to the model.",
+      "why_it_matters_for_justin": "A day-admin memory lookup that already resolved \"last Tuesday\" should not hand the model the unresolved question. Rewriting the remaining request is a small change to context assembly.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46241v1",
+      "title": "TandemMem: Sparse-Write, Tandem-Read Memory for Multi-Party Conversations",
+      "authors": [
+        "Zhengda Jin",
+        "Bingbing Wang",
+        "Jing Li",
+        "Ruifeng Xu",
+        "Min Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.46241v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "TandemMem separates raw retention from contextual annotation and keeps note-evidence dependencies explicit.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "memory",
+        "context"
+      ],
+      "change_for_agents": "TandemMem separates raw retention from contextual annotation and keeps note-evidence dependencies explicit.",
+      "why_it_matters_for_justin": "Email and message threads are multi-party. Keeping the source message attached to a memory note avoids answering from a detached summary.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47006v1",
+      "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+      "authors": [
+        "Jingxian Shuai",
+        "Xiaobin Tan",
+        "Qirui Chen",
+        "Xufei Su",
+        "Quanxu Zhou",
+        "Dianmo Sheng",
+        "Shuangwu Chen"
+      ],
+      "link": "https://arxiv.org/abs/2612.47006v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Persistent memory can keep source-related risk after the current outcome looks safe.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "memory",
+        "security",
+        "agents"
+      ],
+      "change_for_agents": "Persistent memory can keep source-related risk after the current outcome looks safe.",
+      "why_it_matters_for_justin": "A memory write that looks harmless can still carry earlier risk into later tasks. Screening the written state, not only the reply, matters for a persistent personal store.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46914v1",
+      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+      "authors": [
+        "Aditya Jain",
+        "Anmol Pandey",
+        "Liang Chen"
+      ],
+      "link": "https://arxiv.org/abs/2612.46914v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Even when every retrieved fragment has valid provenance, the composed event can mix facts across tenant boundaries.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "memory",
+        "security",
+        "agents"
+      ],
+      "change_for_agents": "Even when every retrieved fragment has valid provenance, the composed event can mix facts across tenant boundaries.",
+      "why_it_matters_for_justin": "If one memory store ever holds more than one person's data, fragment-level access control is not enough. The composed recall can still be an event that never happened inside one boundary.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.45641v1",
+      "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+      "authors": [
+        "Tanu Kansal"
+      ],
+      "link": "https://arxiv.org/abs/2612.45641v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "On τ-bench 2.0 retail, an agent, an unchanged copy, and 13 realistic changes were each run 10 times, with most of the study repeated on a second open-weight model: 28,500 graded conversations.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "evaluation",
+        "agents"
+      ],
+      "change_for_agents": "On τ-bench 2.0 retail, an agent, an unchanged copy, and 13 realistic changes were each run 10 times, with most of the study repeated on a second open-weight model: 28,500 graded conversations.",
+      "why_it_matters_for_justin": "Prompt, tool, and model changes to Mitamaton or Claude Code should not be judged from one before/after run. Per-task-type checks catch regressions that totals miss.",
+      "action": "try-now",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.45789v1",
+      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+      "authors": [
+        "Lalit Yadav",
+        "Swaitlana Agnihotri"
+      ],
+      "link": "https://arxiv.org/abs/2612.45789v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "For agents acting on handed-off state that may be stale, scoring only wrong commits or only completion misleads.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "tool-use",
+        "agents",
+        "evaluation"
+      ],
+      "change_for_agents": "For agents acting on handed-off state that may be stale, scoring only wrong commits or only completion misleads.",
+      "why_it_matters_for_justin": "Calendar and email state can be stale by the time an agent acts. Marking which record is newer, and scoring both wrong commits and completion, avoids a silent no-op that looks safe.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.45484v1",
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "authors": [
+        "Yue Zhang",
+        "Nhan Nguyen",
+        "Radhika Bhargava"
+      ],
+      "link": "https://arxiv.org/abs/2612.45484v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Listing every sub-agent in the function-calling interface fails at scale.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "multi-agent",
+        "tool-use",
+        "skills"
+      ],
+      "change_for_agents": "Listing every sub-agent in the function-calling interface fails at scale.",
+      "why_it_matters_for_justin": "As skills and tools grow, routing them by listing all of them in the prompt gets expensive. A retrieve-then-rerank-then-select path is a deployment-friendly alternative.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46586v1",
+      "title": "Beyond SDK Upgrades: Migration Responses and Protocol Support in the MCP Ecosystem",
+      "authors": [
+        "Daniel Ogenrwot",
+        "Woojoong Kim",
+        "John Businge"
+      ],
+      "link": "https://arxiv.org/abs/2612.46586v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "The MCP 2026-07-28 revision shipped with v2 of the official Python and TypeScript SDKs.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "mcp"
+      ],
+      "change_for_agents": "The MCP 2026-07-28 revision shipped with v2 of the official Python and TypeScript SDKs.",
+      "why_it_matters_for_justin": "An MCP dependency bump does not by itself mean the server speaks the new protocol. Check serving behavior, not only the package version.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46053v1",
+      "title": "Cadence: bounded two-tempo recursive self-improvement in language-model agents",
+      "authors": [
+        "Feifan Wang"
+      ],
+      "link": "https://arxiv.org/abs/2612.46053v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Cadence keeps a frozen model inside a persistent harness.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "harness",
+        "skills",
+        "agents"
+      ],
+      "change_for_agents": "Cadence keeps a frozen model inside a persistent harness.",
+      "why_it_matters_for_justin": "Separating an episode-local skill library from a persistent playbook, and keeping the promotion test outside the agent's edit scope, is a harness pattern for bounded self-improvement.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.45715v1",
+      "title": "AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement",
+      "authors": [
+        "Yongyao Duan",
+        "Xiangzhen Gan",
+        "Peng Luo",
+        "Da Lei",
+        "Zhihong Wang",
+        "Fang Chen",
+        "Ran Chen"
+      ],
+      "link": "https://arxiv.org/abs/2612.45715v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Acceptance of coding-agent work depends on evidence outside the agents doing the work.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "evaluation"
+      ],
+      "change_for_agents": "Acceptance of coding-agent work depends on evidence outside the agents doing the work.",
+      "why_it_matters_for_justin": "Agent-written tests are useful for finding defects, but they are a weak merge gate when the author and the tester share the same misreading.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46964v1",
+      "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+      "authors": [
+        "Mengjie Ren",
+        "Guozhao Mo",
+        "Xingyu Li",
+        "Jie Lou"
+      ],
+      "link": "https://arxiv.org/abs/2612.46964v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "RealCodeBench has 100 multi-turn scenarios reconstructed from recorded contributor-agent sessions.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "evaluation",
+        "agents"
+      ],
+      "change_for_agents": "RealCodeBench has 100 multi-turn scenarios reconstructed from recorded contributor-agent sessions.",
+      "why_it_matters_for_justin": "A high final score can hide stale state and regressions across turns. Multi-turn coding work should be scored on the requirements active at each turn.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.45632v1",
+      "title": "GhostRepo: Benchmarking Repository Reconstruction from Coding-Agent Sessions",
+      "authors": [
+        "Yi Sun",
+        "David Budziwojski",
+        "Kevin Mo",
+        "Yangruibo Ding"
+      ],
+      "link": "https://arxiv.org/abs/2612.45632v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Cloud coding agents send directory listings, searches, and code to an inference provider that can retain and link sessions.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "security",
+        "agents"
+      ],
+      "change_for_agents": "Cloud coding agents send directory listings, searches, and code to an inference provider that can retain and link sessions.",
+      "why_it_matters_for_justin": "Sessions from Claude Code or other cloud coding agents can expose more of a private repo than the files they edit. Linking sessions increases that exposure.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.45476v1",
+      "title": "Zeta: One Log, Many Consumers -- A Database Family Built for AI Agents",
+      "authors": [
+        "Gene Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.45476v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Zeta is a Rust database family in which transaction state lives in the log and in memory, and read stores are consumers of that log.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "persistence",
+        "memory",
+        "agents"
+      ],
+      "change_for_agents": "Zeta is a Rust database family in which transaction state lives in the log and in memory, and read stores are consumers of that log.",
+      "why_it_matters_for_justin": "Agents that explore and back out need cheap branches and undo. This is an architecture report, not a performance result.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.45692v1",
+      "title": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
+      "authors": [
+        "Alejandro J. Mercado",
+        "Alessio Lomuscio"
+      ],
+      "link": "https://arxiv.org/abs/2612.45692v1",
+      "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "claim": "Guardrails over simplified views of application state can permit unsafe calls or block safe ones.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "tool-use",
+        "security",
+        "agents"
+      ],
+      "change_for_agents": "Guardrails over simplified views of application state can permit unsafe calls or block safe ones.",
+      "why_it_matters_for_justin": "A tool guard that ignores relationships in the data can block legitimate calendar or mail actions or allow unsafe ones. The shield is specified over the relational state the tools modify.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.45800v1",
+      "title": "World Models as Version Spaces: Safe Tool Use under Hidden Rules",
+      "authors": [
+        "Yi Xu",
+        "Qiang Chen",
+        "Jian Yang",
+        "Sijin Wang",
+        "Yi Chen",
+        "Xin Cao"
+      ],
+      "link": "https://arxiv.org/abs/2612.45800v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Identical interfaces can conceal different execution rules.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "tool-use",
+        "agents"
+      ],
+      "change_for_agents": "Identical interfaces can conceal different execution rules.",
+      "why_it_matters_for_justin": "The same tool interface can behave differently across apps or accounts. Keeping several plausible rules, and asking before an irreversible call, is safer than assuming one rule.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.45866v1",
+      "title": "MISROUTE: Calibrated Evaluation of User-Conditioned Tool-Use Trajectories",
+      "authors": [
+        "Xinyu Qin",
+        "Hanjun Luo",
+        "Siyi Li",
+        "Jiatai Huang",
+        "Zhiao Jia",
+        "Yiyu Cai",
+        "Lu Wang"
+      ],
+      "link": "https://arxiv.org/abs/2612.45866v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "MISROUTE pairs an equivalence test on official reward with route excess, the route distance between two user-language conditions minus the distance between neutral repeats.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "tool-use",
+        "evaluation"
+      ],
+      "change_for_agents": "MISROUTE pairs an equivalence test on official reward with route excess, the route distance between two user-language conditions minus the distance between neutral repeats.",
+      "why_it_matters_for_justin": "The same successful outcome can hide a different tool route when the user sounds urgent. Uncalibrated route comparisons mostly measure repetition noise.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.45922v1",
+      "title": "PREVENT: Preventing Premature Handoff in Service Agents",
+      "authors": [
+        "Minseong Hwang",
+        "Soyoung Yoon",
+        "Donghyun Kim",
+        "Seung-won Hwang"
+      ],
+      "link": "https://arxiv.org/abs/2612.45922v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Agents often hand off to a human without checking whether the request can be revised into an alternative the agent can finish.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "evaluation"
+      ],
+      "change_for_agents": "Agents often hand off to a human without checking whether the request can be revised into an alternative the agent can finish.",
+      "why_it_matters_for_justin": "A day-admin agent should look for a workable alternative before escalating to Justin. Existing benchmarks often miss premature handoff.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46346v1",
+      "title": "Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation",
+      "authors": [
+        "Kofoworola David-Okesola"
+      ],
+      "link": "https://arxiv.org/abs/2612.46346v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Decision models can validate agent replies drafted from tool results more cheaply than an LLM judge, but they are less accurate on raw tool results.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "tool-use",
+        "evaluation"
+      ],
+      "change_for_agents": "Decision models can validate agent replies drafted from tool results more cheaply than an LLM judge, but they are less accurate on raw tool results.",
+      "why_it_matters_for_justin": "Before a cheap checker validates a reply about a calendar time or an amount, state the weekday and local time in the tool result instead of leaving them implicit in JSON.",
+      "action": "try-now",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46389v1",
+      "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+      "authors": [
+        "Weixian Deng",
+        "Zhiwei Xu",
+        "Xiaolin Peng",
+        "Tian Qiu",
+        "Jiabao Gao",
+        "Zirui Li",
+        "Xuyang Liu",
+        "Hai Wan",
+        "Xibin Zhao"
+      ],
+      "link": "https://arxiv.org/abs/2612.46389v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Detect-then-remove defenses strip suspicious spans from tool outputs, and those spans can contain facts the task needs.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "security",
+        "tool-use",
+        "agents"
+      ],
+      "change_for_agents": "Detect-then-remove defenses strip suspicious spans from tool outputs, and those spans can contain facts the task needs.",
+      "why_it_matters_for_justin": "A sanitizer that deletes injected text can also delete the fact the agent needed. Provenance that preserves task-critical facts is safer than deletion alone.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.45723v1",
+      "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+      "authors": [
+        "Nahom Birhan",
+        "Nanzi Yang",
+        "Daniel Takabi"
+      ],
+      "link": "https://arxiv.org/abs/2612.45723v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "MASRange recreates declared agent dependencies in fresh trial environments and checks outcomes against service records.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "multi-agent",
+        "security",
+        "evaluation"
+      ],
+      "change_for_agents": "MASRange recreates declared agent dependencies in fresh trial environments and checks outcomes against service records.",
+      "why_it_matters_for_justin": "An attack can show up in a downstream agent that never saw the original content. Scoring only the targeted agent misses that.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46851v1",
+      "title": "The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs",
+      "authors": [
+        "Sagi Shaier",
+        "Orit Peleg"
+      ],
+      "link": "https://arxiv.org/abs/2612.46851v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "LLM agents have strong timing preferences and can synchronize even without interaction.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "multi-agent",
+        "security"
+      ],
+      "change_for_agents": "LLM agents have strong timing preferences and can synchronize even without interaction.",
+      "why_it_matters_for_justin": "Agents that send mail, post, or hit the same API on a shared clock can pile up. Giving them different current times is the intervention that broke synchrony here.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46899v1",
+      "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
+      "authors": [
+        "Jingxian Shuai",
+        "Xiaobin Tan",
+        "Qirui Chen",
+        "Xufei Su",
+        "Quanxu Zhou",
+        "Dianmo Sheng",
+        "Shuangwu Chen"
+      ],
+      "link": "https://arxiv.org/abs/2612.46899v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "SESA compares an elicited safety statement with the same model's native execution in a separate context.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "security",
+        "agents",
+        "evaluation"
+      ],
+      "change_for_agents": "SESA compares an elicited safety statement with the same model's native execution in a separate context.",
+      "why_it_matters_for_justin": "An agent saying it will not take an action is not evidence that the tool call will respect that. Check the executed action.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46545v1",
+      "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+      "authors": [
+        "Zhiyu Shen",
+        "Wujun Shi",
+        "Jiyuan Liu",
+        "Bowen Song",
+        "Yanghui Rao"
+      ],
+      "link": "https://arxiv.org/abs/2612.46545v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "ExecSafe generates sandboxed tasks and deterministic Python verifiers that separately assess task completion, path compliance, and realized harm.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "security",
+        "evaluation",
+        "agents"
+      ],
+      "change_for_agents": "ExecSafe generates sandboxed tasks and deterministic Python verifiers that separately assess task completion, path compliance, and realized harm.",
+      "why_it_matters_for_justin": "A successful code-interpreter run can still have taken an unauthorized path. Outcome-only checks miss that when permissions prevent visible harm.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46261v1",
+      "title": "Bounded Observation and Evidence-Strength Matching in Automated Web Testing",
+      "authors": [
+        "Cheng Li",
+        "Jiexiong Liu",
+        "Yixuan Chen",
+        "Ziheng Huang"
+      ],
+      "link": "https://arxiv.org/abs/2612.46261v1",
+      "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+      "claim": "Tool-using web-test harnesses often record a pass when an action returns, a page changes, or an endpoint succeeds, even if the expected condition already held or no expectation was declared.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "computer-use",
+        "evaluation",
+        "agents"
+      ],
+      "change_for_agents": "Tool-using web-test harnesses often record a pass when an action returns, a page changes, or an endpoint succeeds, even if the expected condition already held or no expectation was declared.",
+      "why_it_matters_for_justin": "A browser or GUI agent should not treat a successful action return as proof that the intended condition became true.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46670v1",
+      "title": "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling",
+      "authors": [
+        "Jiayuan Zhang",
+        "Zhangcheng Wang",
+        "Kaiquan Chen",
+        "Juncheng Hu",
+        "Zhenji Li",
+        "Guotao Liang",
+        "Rijie Zeng",
+        "Jing Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.46670v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "The paper predicts DOM mutations with a lightweight action-conditioned GNN: a structural head labels nodes as kept, modified, or deleted, and a content head predicts updated attributes.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "computer-use",
+        "agents"
+      ],
+      "change_for_agents": "The paper predicts DOM mutations with a lightweight action-conditioned GNN: a structural head labels nodes as kept, modified, or deleted, and a content head predicts updated attributes.",
+      "why_it_matters_for_justin": "Comparing several candidate browser actions needs a cheap prediction of which elements change. Separating that from content prediction is much faster here than generating the edit.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.45616v1",
+      "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+      "authors": [
+        "Bahiskara Ananda Arryanto"
+      ],
+      "link": "https://arxiv.org/abs/2612.45616v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Offline evaluation scores an agent on a fixed history collected by someone else, but deployment is closed loop.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "evaluation",
+        "agents"
+      ],
+      "change_for_agents": "Offline evaluation scores an agent on a fixed history collected by someone else, but deployment is closed loop.",
+      "why_it_matters_for_justin": "Choosing an agent from logged traces can pick one that does not collect useful evidence once it acts. A cheap online check can catch that.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.45506v1",
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "authors": [
+        "Ankur Tomar"
+      ],
+      "link": "https://arxiv.org/abs/2612.45506v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Judges for enterprise agents are often validated against benchmark labels that check only the end state.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "evaluation",
+        "agents"
+      ],
+      "change_for_agents": "Judges for enterprise agents are often validated against benchmark labels that check only the end state.",
+      "why_it_matters_for_justin": "A judge that matches a final-state label can still miss whether the agent followed the procedure. Disagreement with the benchmark label is not automatically a judge error.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.45996v1",
+      "title": "BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks",
+      "authors": [
+        "Xikai Yang",
+        "Xuan Liu",
+        "Dong Sun",
+        "Wenyang Wu",
+        "Hongbo Bi",
+        "Lingtao Kong",
+        "Jiawei He"
+      ],
+      "link": "https://arxiv.org/abs/2612.45996v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "BenchAudit audits scoring pipelines for construct alignment, judge reliability, and aggregation sensitivity.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "evaluation",
+        "agents"
+      ],
+      "change_for_agents": "BenchAudit audits scoring pipelines for construct alignment, judge reliability, and aggregation sensitivity.",
+      "why_it_matters_for_justin": "An app-generation success rate can mean only that the app launched. Rankings of agents that build apps can change once the scoring pipeline is audited.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46720v1",
+      "title": "Certify What You Do Not Measure: Audited Drift Certificates for Prompt-Editing Agents",
+      "authors": [
+        "Shivam Akhauri"
+      ],
+      "link": "https://arxiv.org/abs/2612.46720v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "A self-improving agent can rewrite a prompt in a way no clean test covers.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "evaluation",
+        "security"
+      ],
+      "change_for_agents": "A self-improving agent can rewrite a prompt in a way no clean test covers.",
+      "why_it_matters_for_justin": "A prompt edit that looks fine on clean cases can change injection behavior. Auditing a hidden subset bounds that unseen drift.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46058v1",
+      "title": "Patches Hide Tests to Write: Deriving Trainable Test-Generation Tasks from Existing SWE Environments",
+      "authors": [
+        "Dian Xie",
+        "Weibin Li",
+        "Shikun Feng",
+        "Hanchao Yu"
+      ],
+      "link": "https://arxiv.org/abs/2612.46058v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Swapping the roles of the reference patch and the reference tests turns an issue-resolution instance into a test-generation task.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "evaluation"
+      ],
+      "change_for_agents": "Swapping the roles of the reference patch and the reference tests turns an issue-resolution instance into a test-generation task.",
+      "why_it_matters_for_justin": "Existing SWE tasks can train a coding agent to write the reproducing test, not only the patch, without new annotation.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46746v1",
+      "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+      "authors": [
+        "Zhiyi Hong",
+        "Shilin Li",
+        "Shoukun Han",
+        "Yuyang Ding",
+        "Mingqing Yuan",
+        "Juntao Li"
+      ],
+      "link": "https://arxiv.org/abs/2612.46746v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "In multi-turn agent training, only 9–15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the whole preceding context.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "context",
+        "agents"
+      ],
+      "change_for_agents": "In multi-turn agent training, only 9–15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the whole preceding context.",
+      "why_it_matters_for_justin": "Agent traces are mostly tool output, with loss on short actions. Training can keep access to that context without updating every position.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46785v1",
+      "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
+      "authors": [
+        "Yang Liu",
+        "Junhao Hu",
+        "Hongyan Chen",
+        "Huayi Jin",
+        "Canhui Chen",
+        "Guanjie Chen",
+        "Ruozhou He",
+        "Chenchen Hong",
+        "Tiancheng Hu",
+        "Nianqi Li",
+        "Anmin Liu",
+        "Yifei Liu",
+        "Yilong Luo",
+        "Mingxiao Ma",
+        "Bing Tian",
+        "Boyu Wang",
+        "Yuzheng Wang",
+        "Zhiyong Wang",
+        "Biao Zhang",
+        "Zhaokai Luo",
+        "Tao Xie"
+      ],
+      "link": "https://arxiv.org/abs/2612.46785v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Multi-agent workflows reuse the same files, tool outputs, and documents behind different role prompts.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "multi-agent",
+        "context"
+      ],
+      "change_for_agents": "Multi-agent workflows reuse the same files, tool outputs, and documents behind different role prompts.",
+      "why_it_matters_for_justin": "Subagents that reread the same repo behind different role prompts waste prefill that prefix caching does not share.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.45785v1",
+      "title": "BaseQuant: High-Fidelity Quantisation for Local LLM Inference",
+      "authors": [
+        "Fabian Waschkowski",
+        "Prabod Rathnayaka",
+        "Steve Siu",
+        "Kogul Srikandabala",
+        "Isura Manchanayake",
+        "Lukas Wesemann"
+      ],
+      "link": "https://arxiv.org/abs/2612.45785v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "BaseQuant assigns a format per tensor and calibrates on deployment-like data.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "local-models"
+      ],
+      "change_for_agents": "BaseQuant assigns a format per tensor and calibrates on deployment-like data.",
+      "why_it_matters_for_justin": "Local agent runs accumulate quantization error across steps. A closer quantized model matters more for multi-step tool use than for one-shot chat.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.46551v1",
+      "title": "SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs",
+      "authors": [
+        "Wei Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.46551v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "SLIM-Q studies tied-embedding compression, vocabulary pruning, and asymmetric quantization for 0.8B–8B models on mobile devices.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "local-models"
+      ],
+      "change_for_agents": "SLIM-Q studies tied-embedding compression, vocabulary pruning, and asymmetric quantization for 0.8B–8B models on mobile devices.",
+      "why_it_matters_for_justin": "An on-device model for Mitamaton is constrained by phone memory and decode speed. This measures those trade-offs on a Pixel 7 Pro, not only on a desktop GPU.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47041v1",
+      "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+      "authors": [
+        "Chafik Moucharaf",
+        "Ashish Gupta",
+        "Prayush Adhikari"
+      ],
+      "link": "https://arxiv.org/abs/2612.47041v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "ZeroLattice is a C++20 and CUDA engine that keeps the 95.2B-parameter Mistral 5 Nano inside 32 GB of VRAM with no host weight offload.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "local-models",
+        "context"
+      ],
+      "change_for_agents": "ZeroLattice is a C++20 and CUDA engine that keeps the 95.2B-parameter Mistral 5 Nano inside 32 GB of VRAM with no host weight offload.",
+      "why_it_matters_for_justin": "A 95B model at long context on one 32 GB GPU is relevant to a local stack, but this is an RTX 5090 result, not a 64 GB unified-memory Mac measurement.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.44245v2",
+      "title": "When Agents Can Rewrite Model Weights",
+      "authors": [
+        "Yutao Sun",
+        "Yue Xu",
+        "Mingshuai Chen",
+        "Tiancheng Zhao"
+      ],
+      "link": "https://arxiv.org/abs/2612.44245v2",
+      "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+      "claim": "Coding agents editing weights without gradients had trouble improving reasoning; fixing a repetition bug accounted for much of a previously reported MATH-500 gain.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "local-models"
+      ],
+      "change_for_agents": "Coding agents editing weights without gradients had trouble improving reasoning; fixing a repetition bug accounted for much of a previously reported MATH-500 gain.",
+      "why_it_matters_for_justin": "Weight edits by an agent are a possible steering method, but the reported reasoning gain was largely a repetition-bug fix. Format and fault repair look more reliable in this abstract.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.43788v1",
+      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+      "authors": [
+        "Ziming Li",
+        "Jiatan Huang",
+        "Xiaoguang Guo",
+        "Xiao-ming Wu",
+        "Zehong Wang",
+        "Yanfang Ye",
+        "Chuxu Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.43788v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Ruler-SI allocates evaluation budget from observed score differences and evaluation noise, rejecting weak candidates early.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "evaluation"
+      ],
+      "change_for_agents": "Ruler-SI allocates evaluation budget from observed score differences and evaluation noise, rejecting weak candidates early.",
+      "why_it_matters_for_justin": "Self-improvement loops can accept noise as a gain. Spending evaluation only where the comparison is close saves tokens without giving up the gain.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.37570v1",
+      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+      "authors": [
+        "Shengda Fan",
+        "Zihao Tang",
+        "Shengze Huang",
+        "Murong Ma",
+        "Haizhen Huang",
+        "Weiwei Deng",
+        "Yeyun Gong",
+        "Jian Jiao",
+        "Yankai Lin"
+      ],
+      "link": "https://arxiv.org/abs/2612.37570v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "GRPO gives every action the same trajectory-level advantage.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents"
+      ],
+      "change_for_agents": "GRPO gives every action the same trajectory-level advantage.",
+      "why_it_matters_for_justin": "Long agent trajectories hide which step failed. Repairing around the consequential error is a more targeted training signal than one score for the whole run.",
+      "action": "track",
+      "depth": "abstract"
+    }
+  ]
+}

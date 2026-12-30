@@ -1,5 +1,269 @@
 [
   {
+    "id": "arxiv:2612.46397",
+    "url": "https://arxiv.org/abs/2612.46397",
+    "title": "Continual Self-Improvement for Personal Agents",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46686",
+    "url": "https://arxiv.org/abs/2612.46686",
+    "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45906",
+    "url": "https://arxiv.org/abs/2612.45906",
+    "title": "HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46553",
+    "url": "https://arxiv.org/abs/2612.46553",
+    "title": "The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.47105",
+    "url": "https://arxiv.org/abs/2612.47105",
+    "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45943",
+    "url": "https://arxiv.org/abs/2612.45943",
+    "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45998",
+    "url": "https://arxiv.org/abs/2612.45998",
+    "title": "After the Lookup: Temporal Query Rebasing for Long-Horizon Memory",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46241",
+    "url": "https://arxiv.org/abs/2612.46241",
+    "title": "TandemMem: Sparse-Write, Tandem-Read Memory for Multi-Party Conversations",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.47006",
+    "url": "https://arxiv.org/abs/2612.47006",
+    "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46914",
+    "url": "https://arxiv.org/abs/2612.46914",
+    "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45641",
+    "url": "https://arxiv.org/abs/2612.45641",
+    "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45789",
+    "url": "https://arxiv.org/abs/2612.45789",
+    "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45484",
+    "url": "https://arxiv.org/abs/2612.45484",
+    "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46586",
+    "url": "https://arxiv.org/abs/2612.46586",
+    "title": "Beyond SDK Upgrades: Migration Responses and Protocol Support in the MCP Ecosystem",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46053",
+    "url": "https://arxiv.org/abs/2612.46053",
+    "title": "Cadence: bounded two-tempo recursive self-improvement in language-model agents",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45715",
+    "url": "https://arxiv.org/abs/2612.45715",
+    "title": "AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46964",
+    "url": "https://arxiv.org/abs/2612.46964",
+    "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45632",
+    "url": "https://arxiv.org/abs/2612.45632",
+    "title": "GhostRepo: Benchmarking Repository Reconstruction from Coding-Agent Sessions",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45476",
+    "url": "https://arxiv.org/abs/2612.45476",
+    "title": "Zeta: One Log, Many Consumers -- A Database Family Built for AI Agents",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45692",
+    "url": "https://arxiv.org/abs/2612.45692",
+    "title": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45800",
+    "url": "https://arxiv.org/abs/2612.45800",
+    "title": "World Models as Version Spaces: Safe Tool Use under Hidden Rules",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45866",
+    "url": "https://arxiv.org/abs/2612.45866",
+    "title": "MISROUTE: Calibrated Evaluation of User-Conditioned Tool-Use Trajectories",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45922",
+    "url": "https://arxiv.org/abs/2612.45922",
+    "title": "PREVENT: Preventing Premature Handoff in Service Agents",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46346",
+    "url": "https://arxiv.org/abs/2612.46346",
+    "title": "Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46389",
+    "url": "https://arxiv.org/abs/2612.46389",
+    "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45723",
+    "url": "https://arxiv.org/abs/2612.45723",
+    "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46851",
+    "url": "https://arxiv.org/abs/2612.46851",
+    "title": "The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46899",
+    "url": "https://arxiv.org/abs/2612.46899",
+    "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46545",
+    "url": "https://arxiv.org/abs/2612.46545",
+    "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46261",
+    "url": "https://arxiv.org/abs/2612.46261",
+    "title": "Bounded Observation and Evidence-Strength Matching in Automated Web Testing",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46670",
+    "url": "https://arxiv.org/abs/2612.46670",
+    "title": "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45616",
+    "url": "https://arxiv.org/abs/2612.45616",
+    "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45506",
+    "url": "https://arxiv.org/abs/2612.45506",
+    "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45996",
+    "url": "https://arxiv.org/abs/2612.45996",
+    "title": "BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46720",
+    "url": "https://arxiv.org/abs/2612.46720",
+    "title": "Certify What You Do Not Measure: Audited Drift Certificates for Prompt-Editing Agents",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46058",
+    "url": "https://arxiv.org/abs/2612.46058",
+    "title": "Patches Hide Tests to Write: Deriving Trainable Test-Generation Tasks from Existing SWE Environments",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46746",
+    "url": "https://arxiv.org/abs/2612.46746",
+    "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46785",
+    "url": "https://arxiv.org/abs/2612.46785",
+    "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45785",
+    "url": "https://arxiv.org/abs/2612.45785",
+    "title": "BaseQuant: High-Fidelity Quantisation for Local LLM Inference",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.46551",
+    "url": "https://arxiv.org/abs/2612.46551",
+    "title": "SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.47041",
+    "url": "https://arxiv.org/abs/2612.47041",
+    "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.44245",
+    "url": "https://arxiv.org/abs/2612.44245",
+    "title": "When Agents Can Rewrite Model Weights",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.43788",
+    "url": "https://arxiv.org/abs/2612.43788",
+    "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+    "date_covered": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.37570",
+    "url": "https://arxiv.org/abs/2612.37570",
+    "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+    "date_covered": "2026-12-30"
+  },
+  {
     "id": "arxiv:2612.42491",
     "url": "https://arxiv.org/abs/2612.42491",
     "title": "MiniDots: A Minimalist Harness for Proactive and Personal Agents",
