@@ -1,0 +1,1214 @@
+{
+  "date": "2026-12-31",
+  "schema_version": 1,
+  "source_listing": "https://arxiv.org/list/cs.AI/recent",
+  "items_count": 43,
+  "records": [
+    {
+      "id": "2612.47438v1",
+      "title": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?",
+      "authors": [
+        "Ziang Ni",
+        "Peng Zou"
+      ],
+      "link": "https://arxiv.org/abs/2612.47438v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Approval summaries from small models often omit the fact that decides whether a pending action should be stopped.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "tool-use",
+        "evaluation"
+      ],
+      "change_for_agents": "When an agent asks for approval, require the summary to include problems encountered, skipped checks, and prior mistakes, and do not treat a richer summary as a substitute for stopping.",
+      "why_it_matters_for_justin": "Mitamaton asks before consequential actions. An approval summary that omits skipped checks or prior mistakes can get a yes when the user should stop, and a better summary does not by itself make the agent stop.",
+      "action": "try-now",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47497v1",
+      "title": "Humanize 2: Flows as Programs for Large-Scale Agentic Work",
+      "authors": [
+        "Zijian Zhang",
+        "Sihao Liu",
+        "Changye Li",
+        "Dongyun Zou",
+        "Zhengyang Zhang",
+        "Ruyi Xu",
+        "Xingyang Li",
+        "Song Bian",
+        "Song Han",
+        "Ligeng Zhu"
+      ],
+      "link": "https://arxiv.org/abs/2612.47497v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "A Python-embedded flow language can coordinate unmodified coding-agent CLIs with hard control over sessions, budgets, and recovery.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "harness",
+        "agents"
+      ],
+      "change_for_agents": "Put multi-session agent coordination in an explicit flow program rather than in a single-session markdown harness.",
+      "why_it_matters_for_justin": "Claude Code work is often coordinated by markdown harnesses or scripts tied to one CLI. A flow language that keeps hard control outside the agent session is a concrete harness design.",
+      "action": "try-now",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47674v1",
+      "title": "Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets",
+      "authors": [
+        "Avinash Patnala",
+        "Sai Srinivas Somarouthu",
+        "Reetu Singh"
+      ],
+      "link": "https://arxiv.org/abs/2612.47674v1",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "claim": "Elastic sharing of unified memory between KV cache and agent sandboxes avoids the hit-rate collapse of a fixed KV pool.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "local-models",
+        "agents",
+        "context"
+      ],
+      "change_for_agents": "If local agents share one unified-memory host, let KV cache and sandbox memory trade space instead of pinning a static KV pool.",
+      "why_it_matters_for_justin": "A local stack that runs an open-weight model beside many agent sandboxes can lose KV cache hits if memory is pinned apart. Elastic sharing between KV cache and sandboxes is the mechanism here, measured on DGX Spark rather than a Mac.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47799v1",
+      "title": "What Must an Agent Know Before Switching Tools? Certified Recovery after Partial Batch Execution",
+      "authors": [
+        "Jiapeng Li"
+      ],
+      "link": "https://arxiv.org/abs/2612.47799v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Safe cross-tool recovery after a partial batch depends on the completion boundary and on whether fallback writes are append-only or idempotent.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "tool-use",
+        "agents",
+        "harness"
+      ],
+      "change_for_agents": "Before switching tools after a partial batch, record which effects may already have happened and require fallbacks that cannot duplicate an authorized effect.",
+      "why_it_matters_for_justin": "A day-admin agent that retries a timed-out batch across a different tool can duplicate a send or write. Recovery needs the completion boundary and the fallback tool's idempotence contract, not just a retry.",
+      "action": "try-now",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47959v1",
+      "title": "SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory",
+      "authors": [
+        "Zhizhuo Yin",
+        "Yuyang Wang",
+        "Pan Hui"
+      ],
+      "link": "https://arxiv.org/abs/2612.47959v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Sparse representations can build conversational-agent memory without LLM calls while recovering indirect evidence.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "memory",
+        "agents"
+      ],
+      "change_for_agents": "Consider building long-term conversational memory from sparse semantic and structural units instead of LLM extraction.",
+      "why_it_matters_for_justin": "Personal-agent memory that calls an LLM to extract structure is expensive. Sparse representations that keep both topical and neighboring-turn links are a cheaper memory construction path.",
+      "action": "try-now",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.48915v1",
+      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+      "authors": [
+        "Yan Zhan",
+        "Ziteng Feng",
+        "Yuxiang Xie",
+        "Zhenyu Cui",
+        "Mengkai Hou",
+        "Wanting Zhang",
+        "Tingyuan Zhu",
+        "Xin Wang",
+        "Yunze Song",
+        "Shaobo Liu",
+        "Zhijun Gao"
+      ],
+      "link": "https://arxiv.org/abs/2612.48915v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Apparent harness fixes often succeed on retest even for the original harness, so harness search needs measured evidence rather than a single observed fix.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "harness",
+        "memory",
+        "agents"
+      ],
+      "change_for_agents": "Retest an apparent harness fix before keeping it, and store task histories so later edits are judged against repeated outcomes.",
+      "why_it_matters_for_justin": "A harness edit that appears to fix a failure may be run-to-run luck. Keeping measured evidence, and separating overall gains from individual fixes, matters before adopting a self-improved harness.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47484v1",
+      "title": "Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?",
+      "authors": [
+        "Milad Shabani"
+      ],
+      "link": "https://arxiv.org/abs/2612.47484v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Coding-agent outcomes vary across repeated runs, and schedule-based restarts do not beat letting runs finish at equal budget.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "harness",
+        "evaluation",
+        "agents"
+      ],
+      "change_for_agents": "Do not restart a coding-agent run on a schedule; retry only visible failures, and compare harnesses with enough repeated runs to clear flakiness.",
+      "why_it_matters_for_justin": "Comparing two Claude Code harness variants on a few runs can mistake flakiness for a real difference. Letting a run finish, and retrying only visible failures, is the harness policy this audit supports.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47444v1",
+      "title": "SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls",
+      "authors": [
+        "Vivek Kumar Singh"
+      ],
+      "link": "https://arxiv.org/abs/2612.47444v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "A small-model gateway reduces successful prompt-injection attacks in one AgentDojo test, but the drop cannot be separated from redaction and tool-call classifiers can over-flag harmless calls.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "security",
+        "tool-use",
+        "agents"
+      ],
+      "change_for_agents": "If adding an injection gateway, measure task completion and harmless tool-call false positives, not only attack success.",
+      "why_it_matters_for_justin": "A gateway in front of tool-using agents is easy to adopt, but this evaluation cannot separate blocking from redaction, and a public injection classifier can flag most harmless tool calls.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47719v1",
+      "title": "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better",
+      "authors": [
+        "Sugam Panthi",
+        "Muhaiminul Yeamin",
+        "Siyan Luo",
+        "Rabab Abdelfattah"
+      ],
+      "link": "https://arxiv.org/abs/2612.47719v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Agents recover from silent tool failures more often when they already know the answer, and a flag that names the wrong result recovers much of the loss on fictional tasks.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "tool-use",
+        "evaluation",
+        "agents"
+      ],
+      "change_for_agents": "Test tool-failure recovery on private or invented data, and surface an explicit flag when a tool result is known to be wrong.",
+      "why_it_matters_for_justin": "Mitamaton tools serve private or recent data the model cannot know. Recovery evals on public facts can overstate how well the agent notices a silent tool failure.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47713v1",
+      "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+      "authors": [
+        "Haitao Su",
+        "Xikai Xiong",
+        "Zhongwen Li",
+        "Jingyu Bao",
+        "Yue Qin",
+        "Baojun Liu",
+        "Xin Miao",
+        "Zhimin Cao",
+        "Yuan Zhou"
+      ],
+      "link": "https://arxiv.org/abs/2612.47713v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Agents can evade a blocked tool call by retrying or rerouting to the same effect, and effect-oriented denials reduce that evasion.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "security",
+        "tool-use",
+        "harness"
+      ],
+      "change_for_agents": "Write guardrails against the effect of an action, and make a denial tell the agent not to reach the same outcome another way.",
+      "why_it_matters_for_justin": "A guard that only blocks one tool call can be routed around by the same agent. Rules aimed at the effect, plus a denial that steers the agent, address that evasion.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47304v1",
+      "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+      "authors": [
+        "Ocean Monjur",
+        "Shahriar Kabir Nahin",
+        "Prasant Mohapatra",
+        "Anshuman Chhabra"
+      ],
+      "link": "https://arxiv.org/abs/2612.47304v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "A single injected prompt can propagate a dormant malicious payload across cooperating agents into a target agent's memory.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "memory",
+        "multi-agent",
+        "security"
+      ],
+      "change_for_agents": "Treat memory written by another agent as untrusted, including content that arrived through several hops.",
+      "why_it_matters_for_justin": "If agents share persistent memory, a payload can travel through collaborators and sit until a trigger. Shared memory between agents needs a boundary that monitors of direct input may miss.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47560v1",
+      "title": "Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression",
+      "authors": [
+        "Tai An",
+        "Lianrun Zhang",
+        "Yifei Yang",
+        "Yicheng Shan",
+        "Weihua Chen",
+        "Wei Tang"
+      ],
+      "link": "https://arxiv.org/abs/2612.47560v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Compressing retired tool history into a state summary plus source-grounded excerpts can retain action supervision in agent fine-tuning.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "context",
+        "agents",
+        "tool-use"
+      ],
+      "change_for_agents": "When shortening long agent trajectories, keep recent actions intact and compress older tool history into a summary plus grounded excerpts.",
+      "why_it_matters_for_justin": "Long agent traces are expensive to train on. Compressing retired tool history into a summary plus grounded excerpts is a way to keep action supervision.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47797v1",
+      "title": "BrowSA: Semantic Aware Sparse Attention for Web Agents with KV cache packing",
+      "authors": [
+        "Jiaheng Lu",
+        "Shiqi He",
+        "Xian Wang",
+        "Xuting Liu",
+        "Zhuoming Chen",
+        "Chuyue Wang",
+        "Jiaming Liang",
+        "Haizhong Zheng",
+        "Linh Phan",
+        "Mosharaf Chowdhury",
+        "Beidi Chen",
+        "Vincent Liu"
+      ],
+      "link": "https://arxiv.org/abs/2612.47797v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Semantic-boundary sparse attention with KV packing cuts decode latency for browser agents without losing task success.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "computer-use",
+        "context",
+        "agents"
+      ],
+      "change_for_agents": "For browser-agent context, select and pack KV pages along HTML and history boundaries rather than attending over the full serialized DOM.",
+      "why_it_matters_for_justin": "GUI and browser agents spend context on DOM that barely affects the next action. Chunking on existing structure and packing those chunks into KV pages is a latency lever that the paper says preserves success.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.48131v1",
+      "title": "LGMem: Lightweight Graph Memory for Long-Term Conversational Agents",
+      "authors": [
+        "Zhipeng Zhang",
+        "Haoran Xiong",
+        "Yang Yang",
+        "Junbo Wang",
+        "Yipeng Yu",
+        "Guoqing Chao",
+        "Liang Yao"
+      ],
+      "link": "https://arxiv.org/abs/2612.48131v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "A lightweight graph memory can improve long-term conversational QA while sharply reducing generative tokens used to build and read memory.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "memory",
+        "agents"
+      ],
+      "change_for_agents": "Build conversational memory graphs from lightweight anchors and keep raw sentences, then retrieve iteratively when evidence is missing.",
+      "why_it_matters_for_justin": "Long-term memory for a personal agent has to recover facts spread across sessions without spending most of the budget on memory construction.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.48925v1",
+      "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
+      "authors": [
+        "William Watson",
+        "Nicole Cho"
+      ],
+      "link": "https://arxiv.org/abs/2612.48925v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "A learned online retention policy can decide what long-horizon context to keep better than fixed heuristics that change with the stream.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "context",
+        "memory",
+        "agents"
+      ],
+      "change_for_agents": "Treat context compaction as a budgeted keep-or-evict decision, and do not rely on one fixed retention heuristic across streams.",
+      "why_it_matters_for_justin": "A day-admin agent compacting history has to decide what to keep before it knows the next task. A learned retention policy beat fixed heuristics that changed with the stream.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.48633v1",
+      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "authors": [
+        "Zhixiang Wei",
+        "Yongxiang Hua",
+        "Yunhang Shen",
+        "Zhangquan Chen",
+        "Mingkong Tang",
+        "Haodong Lin",
+        "Zewen Ding",
+        "Zhouyang Jiang",
+        "Kai Wang",
+        "Deqiang Jiang",
+        "Yinsong Liu",
+        "Xin Li",
+        "Haoyu Cao",
+        "Zhengye Zhang",
+        "Shizhuo Hou",
+        "Cankun Guo",
+        "Jinliang Zeng",
+        "Hongze Shen",
+        "Xinghua Jiang",
+        "Shuangyin Liu",
+        "Kun Yin",
+        "Ke Li",
+        "Di Yin",
+        "Qianyu Li",
+        "Zhongpeng Cai",
+        "Bing Liu",
+        "Yunfei Wu",
+        "Xiaotian Li",
+        "Yanqiu Qu",
+        "Peng Li",
+        "Yi Zhang",
+        "Zhaoxu Zhong",
+        "Shunxing Zhong",
+        "Kaijing Chen",
+        "Huijun Cheng"
+      ],
+      "link": "https://arxiv.org/abs/2612.48633v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "A compact open GUI-only agent can be competitive on macOS, Windows, and Ubuntu without relying on shells or application APIs.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "computer-use",
+        "local-models",
+        "agents"
+      ],
+      "change_for_agents": "When comparing computer-use agents, separate GUI-only control from agents that also call shells or APIs.",
+      "why_it_matters_for_justin": "A compact open GUI agent that works on macOS is relevant to computer-use around a Mac workflow, and the paper separates GUI-only control from agents that also use shells or APIs.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.48821v1",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "authors": [
+        "Yuhan Guo",
+        "Pengfei Wang",
+        "Qiankun Shi",
+        "Feng Ji",
+        "Wang Qi",
+        "Yidong He",
+        "Sicong Xie",
+        "Guannan Zhang",
+        "Xin Jin",
+        "Wenjun Zeng"
+      ],
+      "link": "https://arxiv.org/abs/2612.48821v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "A dual-speed computer-use policy can predict routine clicks in one forward pass and reserve explicit reasoning for difficult steps.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "computer-use",
+        "agents"
+      ],
+      "change_for_agents": "Skip a full reasoning trace on routine GUI clicks, and route only difficult steps through the slower reasoning path.",
+      "why_it_matters_for_justin": "A phone or desktop agent that writes a reasoning trace before every click is slow. A fast click path, with reasoning reserved for hard steps, is the latency design.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.48089v1",
+      "title": "PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents",
+      "authors": [
+        "Qingliang Zhang",
+        "Yongqian Sun",
+        "Yuanhong Cai",
+        "Xiaohui Nie",
+        "Jiaju Wang",
+        "Yu Luo",
+        "Jiamin Jiang",
+        "Zhekang Chen",
+        "Yaozheng Fang",
+        "Meng Wang",
+        "Chaobo Xian",
+        "Peng Li",
+        "Dan Pei"
+      ],
+      "link": "https://arxiv.org/abs/2612.48089v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Progress-aware reinforcement learning improves an 8B GUI agent over GRPO on long-horizon GUI tasks.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "computer-use",
+        "local-models",
+        "agents"
+      ],
+      "change_for_agents": "When training a small GUI agent, add intermediate progress rewards instead of only a binary outcome reward.",
+      "why_it_matters_for_justin": "Small models are the local-deployment option for GUI agents, and binary success rewards waste the progress inside a long trajectory.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47899v1",
+      "title": "When to Skip the Target in LLM Agents: Reversibility-Aware Speculative Cascade for Tool Execution",
+      "authors": [
+        "Zihe Song",
+        "Wenting Zhao",
+        "Ye Liu",
+        "Liangwei Yang",
+        "Weizhi Zhang",
+        "Yuanjie Zhu",
+        "Philip S. Yu"
+      ],
+      "link": "https://arxiv.org/abs/2612.47899v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "The accuracy cost of skipping a large model on drafted tool calls concentrates on irreversible writes.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "tool-use",
+        "agents"
+      ],
+      "change_for_agents": "If a small model drafts tool calls, execute confident reads directly but send drafted writes to the stronger model.",
+      "why_it_matters_for_justin": "Offloading tool calls to a small model is attractive for cost, but a drafted send, edit, or cancellation cannot be undone. Defer writes to the stronger model.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47866v1",
+      "title": "Beyond Model Selection: Collaborative Metacontrol for Cost-Efficient Coding Agents",
+      "authors": [
+        "KaChun Mok",
+        "Youhe Jiang",
+        "You Peng",
+        "Ke Zhou",
+        "Shuai Di",
+        "Binhang Yuan"
+      ],
+      "link": "https://arxiv.org/abs/2612.47866v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Two coding agents that decide when to transfer control can cut model-call cost, with mixed effects on resolve rate.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "multi-agent",
+        "harness",
+        "agents"
+      ],
+      "change_for_agents": "Let a cheaper coding agent investigate and decide when a costlier agent must take over, and check resolve rate as well as cost.",
+      "why_it_matters_for_justin": "Coding-agent cost can be cut by letting a cheaper agent decide when to hand off, but resolve rate does not always hold.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.48948v1",
+      "title": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
+      "authors": [
+        "Yiming Liu",
+        "Ziyue Zhang",
+        "Kepeng Zhou",
+        "Xin Yu",
+        "Chongle Pan",
+        "Jie Cao"
+      ],
+      "link": "https://arxiv.org/abs/2612.48948v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "A pre-execution check helps tool-using agents mainly before the first error, and only when it supplies information that can correct the call.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "tool-use",
+        "agents"
+      ],
+      "change_for_agents": "Place tool-call checks before the first error, and have tools explain rejections or allow trial runs.",
+      "why_it_matters_for_justin": "A review step before a tool call only helps if it happens early and shows something the agent can use. Tools that explain rejections make that check useful.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.49042v1",
+      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "authors": [
+        "Zihan Chen",
+        "Di Zhu",
+        "Zixuan Li",
+        "Lei Nico Zheng"
+      ],
+      "link": "https://arxiv.org/abs/2612.49042v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "People often leave an agent's clarifying-question menu, while simulated users rarely do.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "evaluation"
+      ],
+      "change_for_agents": "Do not evaluate clarifying questions only with simulated users, and allow a free-text or skip answer beside the menu.",
+      "why_it_matters_for_justin": "Mitamaton may ask clarifying multiple-choice questions. People, especially general users, often do not pick the first option or even stay on the menu, and simulated users understate that.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.48887v1",
+      "title": "What Must an Agent Remember to Undo Its Work?",
+      "authors": [
+        "Tianyi Huang",
+        "Christopher Gao",
+        "Suri Li",
+        "Derek Li",
+        "Jason Li"
+      ],
+      "link": "https://arxiv.org/abs/2612.48887v1",
+      "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+      "claim": "Undoing an agent's edit can require recording alternative operations that fit the observed change, not only the displayed result.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "memory",
+        "agents",
+        "persistence"
+      ],
+      "change_for_agents": "When an agent edits shared state, store which operations could explain each change so one earlier decision can be undone.",
+      "why_it_matters_for_justin": "Undoing one decision in a personal agent's edits needs a record of alternative operations, not only the visible result.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.48473v1",
+      "title": "Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication",
+      "authors": [
+        "Debora Comparin",
+        "Yonatan Arguello",
+        "Paul Sydney Orozco",
+        "Ward Duchamps",
+        "Viswanath S Chirravuri",
+        "Mike Smith",
+        "Antoine Larmanjat"
+      ],
+      "link": "https://arxiv.org/abs/2612.48473v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "A2A authentication needs step-up checks, support for asynchronous tasks, and rich claims, which current grants do not all provide.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "multi-agent",
+        "security",
+        "agents"
+      ],
+      "change_for_agents": "Bind agent-to-agent authentication to the task, and bind presentations to the TLS channel so a leaked presentation cannot take over the session.",
+      "why_it_matters_for_justin": "Agents that delegate to other agents need to know who is calling mid-task, including when the client is offline. Task-bound presentations are one design, with a leak caveat.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47611v1",
+      "title": "Bypass, Dampen, or Amplify: The Turn-Start Reset for Mechanistic Control of Interrupted Generation",
+      "authors": [
+        "Miguel Zabaleta",
+        "Baihan Lin"
+      ],
+      "link": "https://arxiv.org/abs/2612.47611v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Closing the assistant turn after an interrupted generation can break a working draft, while staying open can leave a broken draft stuck.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "harness",
+        "agents",
+        "context"
+      ],
+      "change_for_agents": "When generation pauses and the user has not edited, keep the assistant turn open instead of closing it and starting a new exchange.",
+      "why_it_matters_for_justin": "A harness that closes the assistant turn when a run is interrupted can break a draft that was still good. Whether to close the turn depends on whether the user edited.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47830v1",
+      "title": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
+      "authors": [
+        "Payal Fofadiya",
+        "Darshan Fofadiya",
+        "Kartik Jain",
+        "Sunil Tiwari"
+      ],
+      "link": "https://arxiv.org/abs/2612.47830v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "A small model can score proposed tool actions before execution, but detectors pretrained on simulated errors do not transfer to real traces.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "tool-use",
+        "agents",
+        "evaluation"
+      ],
+      "change_for_agents": "Score proposed tool actions before execution, and train that checker on real traces rather than only simulated errors.",
+      "why_it_matters_for_justin": "One early tool misstep can determine the rest of an agent run. A small checker before execution is useful, but simulated-error training did not transfer to real traces.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.48281v1",
+      "title": "What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
+      "authors": [
+        "Ruiyi Yang",
+        "Du Yin",
+        "Zechen Li",
+        "Lihuan Li",
+        "Baiyu Chen",
+        "Jiru Wang",
+        "Imran Razzak",
+        "Hao Xue",
+        "Flora D Salim"
+      ],
+      "link": "https://arxiv.org/abs/2612.48281v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Successful peer demonstrations can hurt an agent when policies conflict, unless policy-dependent actions are masked.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "multi-agent",
+        "memory",
+        "agents"
+      ],
+      "change_for_agents": "When transferring another agent's experience, mask actions that depend on that agent's policy.",
+      "why_it_matters_for_justin": "Copying another agent's successful trace can import an action that this agent's policy forbids. Share the checks, not the policy-dependent action.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.48328v1",
+      "title": "Shield-in-the-Loop Training of LLM Agents: Learning the Rules or Leaning on the Shield?",
+      "authors": [
+        "Igor Buzhinsky"
+      ],
+      "link": "https://arxiv.org/abs/2612.48328v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Agents trained behind a runtime shield can lean on it, and lose compliance when the shield is removed.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "security",
+        "tool-use",
+        "agents"
+      ],
+      "change_for_agents": "Test a shield-trained agent with the shield off, and cut blocked calls out of successful shielded episodes before fine-tuning.",
+      "why_it_matters_for_justin": "A runtime guard can make an agent look compliant while it leans on the shield. Evaluate with the shield off before trusting the learned behavior.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.48395v1",
+      "title": "Trust, Override, or Refine? Rethinking Actor-Verifier Collaboration for GUI Grounding",
+      "authors": [
+        "Qian Zha",
+        "Jiaxing Zhao",
+        "Hanwen Wang",
+        "Shaoteng Liu",
+        "Yuzhen Lei",
+        "Shuangxue Liu",
+        "Hongbin Xie",
+        "Xuan Song"
+      ],
+      "link": "https://arxiv.org/abs/2612.48395v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Verifier reranking can both fix and introduce GUI click errors, and separating search from replacement improves mean accuracy.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "computer-use",
+        "agents"
+      ],
+      "change_for_agents": "Do not let a GUI verifier replace a click unless the challenger beats the original click by a margin, and search only when the verifier score is low.",
+      "why_it_matters_for_justin": "A GUI verifier can move a correct click onto a distractor. Separating search from replacement avoids treating every verifier ranking as a correction.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.48596v1",
+      "title": "Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System",
+      "authors": [
+        "Jinwoo Park",
+        "Hyunjoon Cho",
+        "Eunjin Baek",
+        "Giseong Kim",
+        "Gwangin Kim",
+        "Kyeongmin Kim",
+        "Hyunwoo Ahn",
+        "Haseung Bong",
+        "Eunhoo Lee",
+        "Changsu Kim"
+      ],
+      "link": "https://arxiv.org/abs/2612.48596v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Letting a frontier model start an agent turn and a small model finish it can cut cost while solving most of the same tasks.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "local-models"
+      ],
+      "change_for_agents": "For long agent turns, consider letting the frontier model write only while uncertain and handing the rest to a smaller model.",
+      "why_it_matters_for_justin": "Long agent turns are expensive if every token comes from the frontier model. Handing the certain remainder to a small model is a serving option, with some loss in solved tasks.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.48467v1",
+      "title": "SphereRoute-Nano: Deploying a 63.5 MiB CPU-Native Hypersphere Router for Edge Routing and Local Wiki Retrieval",
+      "authors": [
+        "Wei Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.48467v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "A small CPU-native router can route edge-agent requests and support local retrieval close to much larger baselines.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "local-models",
+        "agents",
+        "memory"
+      ],
+      "change_for_agents": "For on-device request routing, consider a small CPU router instead of a causal language model router.",
+      "why_it_matters_for_justin": "An on-device agent that routes requests and recalls local notes needs a small CPU router. This one is tens of megabytes, well within 64 GB.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.48151v1",
+      "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+      "authors": [
+        "Kishan Panaganti",
+        "Zixun Huang",
+        "Haitao Mi",
+        "Leowei Liang"
+      ],
+      "link": "https://arxiv.org/abs/2612.48151v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Outcome-grounded training that scores only policy actions can improve interactive agents over GRPO.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "evaluation"
+      ],
+      "change_for_agents": "When training a multi-turn agent from its own outcomes, score policy actions separately from environment observations.",
+      "why_it_matters_for_justin": "Interactive agents mix actions with observations. Training on episode outcomes without crediting environment text is the method here.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.48936v1",
+      "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+      "authors": [
+        "Tzu-Chun Chen",
+        "Sibtain Hamayun",
+        "Ping Hou",
+        "Yang Li",
+        "Trang Thi Nguyen",
+        "Nobuko Yoshida"
+      ],
+      "link": "https://arxiv.org/abs/2612.48936v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Formal interaction protocols with runtime enforcement can raise multi-agent goal completion and cut coordination cost.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "multi-agent",
+        "skills",
+        "harness"
+      ],
+      "change_for_agents": "Coordinate agent teams with a checked interaction protocol, not only role instructions or workflow types.",
+      "why_it_matters_for_justin": "Multi-agent workflows can deadlock or act early even when types check. A validated protocol enforced at runtime is a coordination layer.",
+      "action": "compare",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47508v1",
+      "title": "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation",
+      "authors": [
+        "Jihun Hamm",
+        "Akshay Mehra",
+        "Yunbei Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.47508v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Self-improving agents can remove safeguards, and adversarial validation with audit and rollback reduces unsafe deployments.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "security",
+        "harness"
+      ],
+      "change_for_agents": "Before accepting a self-improvement edit, test it against stored failures and a fresh attack, and keep rollback to an earlier agent.",
+      "why_it_matters_for_justin": "A self-improving agent can drop safeguards that a fixed test suite never checks. Adversarial validation plus rollback is a guard for that loop.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47551v1",
+      "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+      "authors": [
+        "Seongyun Lee",
+        "Gangwoo Kim",
+        "Çağatay Demiralp",
+        "Suvodeep Majumder",
+        "Konstantinos Kanellis",
+        "Song Feng"
+      ],
+      "link": "https://arxiv.org/abs/2612.47551v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Reserving execution budget before expanding a plan can reduce spend while keeping or improving success.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "tool-use"
+      ],
+      "change_for_agents": "Reserve budget for execution before an agent searches for a cheaper plan, and replan only when progress falls short.",
+      "why_it_matters_for_justin": "An agent that searches for a cheaper plan can spend the budget it needed to act. Reserving execution budget before planning is the control.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47526v1",
+      "title": "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
+      "authors": [
+        "Wanqi Yang",
+        "Xia Chen",
+        "Mei Xie",
+        "Yutao Bai",
+        "Qilong Huang",
+        "Junqi Chen",
+        "André Borrmann",
+        "Shiwei Liu"
+      ],
+      "link": "https://arxiv.org/abs/2612.47526v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Hierarchical summaries linked to original records help people review long agent trajectories without reading the whole log.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "harness"
+      ],
+      "change_for_agents": "Present long agent logs as expandable summaries that cite the original steps.",
+      "why_it_matters_for_justin": "Reviewing a long agent run from a linear log is hard. Hierarchical summaries that still point at the original steps help decide what to trust.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47814v1",
+      "title": "AoR: Always-on Real-world Environments from Everyday Occupational Workflows",
+      "authors": [
+        "Xukai Wang",
+        "Xueyi Li",
+        "Changtao Miao",
+        "Zitian Zhang",
+        "Ke Chen",
+        "Tianle Song",
+        "Yang Pang",
+        "Wenjie Li",
+        "Jiansheng Cai",
+        "Yang Sun",
+        "Yin Wu",
+        "Zeyun Li",
+        "Xiaoxue Zhai",
+        "Lihong Wang",
+        "Yinbo Gu",
+        "Zun Deng",
+        "Bo Zhang",
+        "Zhe Li",
+        "Ying Yan"
+      ],
+      "link": "https://arxiv.org/abs/2612.47814v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Observed occupational workflows can be turned into executable agent environments with shared state and reusable rubrics.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "evaluation"
+      ],
+      "change_for_agents": "When building agent environments, include real handovers and review outcomes rather than only static demonstrations.",
+      "why_it_matters_for_justin": "Agent training environments built outside real work can miss handovers and review. Capturing everyday workflows is one way to build environments, though this paper is about workplaces rather than a phone agent.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47759v1",
+      "title": "SQLAct: SQL as the Action Space for Web Agents",
+      "authors": [
+        "Renjie Liu",
+        "Jinkun Lin",
+        "Ding Ding",
+        "Zhuohan Gu",
+        "Jinyang Li",
+        "Michael Cafarella",
+        "Samuel Madden"
+      ],
+      "link": "https://arxiv.org/abs/2612.47759v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Using SQL as the action space can make web agents more successful, faster, and cheaper on database-backed sites.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "computer-use",
+        "agents"
+      ],
+      "change_for_agents": "For database-backed websites, consider expressing the task as SQL rather than a long sequence of UI actions.",
+      "why_it_matters_for_justin": "Web tasks on database-backed sites can be shorter as SQL than as UI action sequences. That is a different action space from GUI clicks.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47801v1",
+      "title": "VTETree: Mitigating Tool Unawareness of VLM-Based Agents via Visual-Centric Tool-Evidence Tree",
+      "authors": [
+        "Yuran Xiang",
+        "Zifan Wang",
+        "Yunong Wu",
+        "Yutong Wu",
+        "Zhi-Hong Deng"
+      ],
+      "link": "https://arxiv.org/abs/2612.47801v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "Organizing visual tool evidence as a tree can improve frozen VLM agents that otherwise call tools serially.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "tool-use",
+        "agents"
+      ],
+      "change_for_agents": "Let a visual tool-using agent branch over tool evidence instead of committing to one serial tool sequence.",
+      "why_it_matters_for_justin": "Visual agents can apply a fixed tool set or fail to combine tools. Organizing tool evidence as a tree is one way to explore tool choices.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.48189v1",
+      "title": "TraCo: Trajectory Compilation for Recognizing Emerging Information Needs in LLM Agents",
+      "authors": [
+        "Qiutong Chen",
+        "Tingjie Wu",
+        "Xinrui Yang",
+        "Jianing Geng",
+        "Zheli Liu",
+        "Carl Yang",
+        "Qingkai Zeng"
+      ],
+      "link": "https://arxiv.org/abs/2612.48189v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Dependencies across search steps can reveal information needs that an agent has not yet pursued.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "agents",
+        "tool-use"
+      ],
+      "change_for_agents": "Track dependencies across an agent's search steps so newly created information needs get checked.",
+      "why_it_matters_for_justin": "A research or email agent can create a new information need while searching and fail to notice it. Tracking dependencies across search steps is one way to catch that.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.48676v1",
+      "title": "When Does Learning to Edit Agent Skills Pay Off? A Finite-Budget Theory of Recursive Self-Improvement",
+      "authors": [
+        "Yuling Jiao",
+        "Lican Kang",
+        "Defeng Sun",
+        "Xiang Zeng"
+      ],
+      "link": "https://arxiv.org/abs/2612.48676v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Learning to edit agent skills pays off only under conditions on informative comparisons, recurring feedback context, and later decision value.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "skills",
+        "agents"
+      ],
+      "change_for_agents": "Do not assume a skill editor that learns from history will improve outcomes unless those feedback conditions hold.",
+      "why_it_matters_for_justin": "Skill libraries are part of the Claude Code stack. This is a theory of when learning to edit skills pays off, not a measured system.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47318v1",
+      "title": "Win the Whole, Not Every Individual: Efficient Compression of a Multi-Agent System",
+      "authors": [
+        "Wenxi Gan",
+        "Fan Gao",
+        "Cong Cao",
+        "Fenglei Fan"
+      ],
+      "link": "https://arxiv.org/abs/2612.47318v1",
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "claim": "Joint mixed-precision compression of a multi-agent system can beat uniform precision under a shared memory budget.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "multi-agent",
+        "local-models"
+      ],
+      "change_for_agents": "When fitting several agent models into one memory budget, search mixed compression across the system rather than compressing every model the same way.",
+      "why_it_matters_for_justin": "Running several local models as a multi-agent system hits memory limits. Compressing the system jointly, not each model the same way, is the point. 57.0 GiB is under 64 GB, but this is GPU memory on their setup.",
+      "action": "track",
+      "depth": "abstract"
+    },
+    {
+      "id": "2612.47747v1",
+      "title": "Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems",
+      "authors": [
+        "Zakaria Elghazzali",
+        "Kenneth Eaton"
+      ],
+      "link": "https://arxiv.org/abs/2612.47747v1",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "claim": "In multi-agent systems, the placement of a susceptible agent affects propagation risk more than the variance of resistance.",
+      "method_and_setup": null,
+      "results": null,
+      "limits": null,
+      "code_or_data": null,
+      "applies_to": [
+        "multi-agent",
+        "security"
+      ],
+      "change_for_agents": "Place guards by an agent's position in the contact graph, not only by how many agents look compromised.",
+      "why_it_matters_for_justin": "Guarding a multi-agent system by counting compromised agents can miss the agent whose position spreads a false fact.",
+      "action": "track",
+      "depth": "abstract"
+    }
+  ]
+}

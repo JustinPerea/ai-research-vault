@@ -1,5 +1,263 @@
 [
   {
+    "id": "arxiv:2612.47438",
+    "url": "https://arxiv.org/abs/2612.47438",
+    "title": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47497",
+    "url": "https://arxiv.org/abs/2612.47497",
+    "title": "Humanize 2: Flows as Programs for Large-Scale Agentic Work",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47674",
+    "url": "https://arxiv.org/abs/2612.47674",
+    "title": "Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47799",
+    "url": "https://arxiv.org/abs/2612.47799",
+    "title": "What Must an Agent Know Before Switching Tools? Certified Recovery after Partial Batch Execution",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47959",
+    "url": "https://arxiv.org/abs/2612.47959",
+    "title": "SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.48915",
+    "url": "https://arxiv.org/abs/2612.48915",
+    "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47484",
+    "url": "https://arxiv.org/abs/2612.47484",
+    "title": "Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47444",
+    "url": "https://arxiv.org/abs/2612.47444",
+    "title": "SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47719",
+    "url": "https://arxiv.org/abs/2612.47719",
+    "title": "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47713",
+    "url": "https://arxiv.org/abs/2612.47713",
+    "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47304",
+    "url": "https://arxiv.org/abs/2612.47304",
+    "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47560",
+    "url": "https://arxiv.org/abs/2612.47560",
+    "title": "Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47797",
+    "url": "https://arxiv.org/abs/2612.47797",
+    "title": "BrowSA: Semantic Aware Sparse Attention for Web Agents with KV cache packing",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.48131",
+    "url": "https://arxiv.org/abs/2612.48131",
+    "title": "LGMem: Lightweight Graph Memory for Long-Term Conversational Agents",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.48925",
+    "url": "https://arxiv.org/abs/2612.48925",
+    "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.48633",
+    "url": "https://arxiv.org/abs/2612.48633",
+    "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.48821",
+    "url": "https://arxiv.org/abs/2612.48821",
+    "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.48089",
+    "url": "https://arxiv.org/abs/2612.48089",
+    "title": "PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47899",
+    "url": "https://arxiv.org/abs/2612.47899",
+    "title": "When to Skip the Target in LLM Agents: Reversibility-Aware Speculative Cascade for Tool Execution",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47866",
+    "url": "https://arxiv.org/abs/2612.47866",
+    "title": "Beyond Model Selection: Collaborative Metacontrol for Cost-Efficient Coding Agents",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.48948",
+    "url": "https://arxiv.org/abs/2612.48948",
+    "title": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.49042",
+    "url": "https://arxiv.org/abs/2612.49042",
+    "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.48887",
+    "url": "https://arxiv.org/abs/2612.48887",
+    "title": "What Must an Agent Remember to Undo Its Work?",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.48473",
+    "url": "https://arxiv.org/abs/2612.48473",
+    "title": "Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47611",
+    "url": "https://arxiv.org/abs/2612.47611",
+    "title": "Bypass, Dampen, or Amplify: The Turn-Start Reset for Mechanistic Control of Interrupted Generation",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47830",
+    "url": "https://arxiv.org/abs/2612.47830",
+    "title": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.48281",
+    "url": "https://arxiv.org/abs/2612.48281",
+    "title": "What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.48328",
+    "url": "https://arxiv.org/abs/2612.48328",
+    "title": "Shield-in-the-Loop Training of LLM Agents: Learning the Rules or Leaning on the Shield?",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.48395",
+    "url": "https://arxiv.org/abs/2612.48395",
+    "title": "Trust, Override, or Refine? Rethinking Actor-Verifier Collaboration for GUI Grounding",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.48596",
+    "url": "https://arxiv.org/abs/2612.48596",
+    "title": "Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.48467",
+    "url": "https://arxiv.org/abs/2612.48467",
+    "title": "SphereRoute-Nano: Deploying a 63.5 MiB CPU-Native Hypersphere Router for Edge Routing and Local Wiki Retrieval",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.48151",
+    "url": "https://arxiv.org/abs/2612.48151",
+    "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.48936",
+    "url": "https://arxiv.org/abs/2612.48936",
+    "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47508",
+    "url": "https://arxiv.org/abs/2612.47508",
+    "title": "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47551",
+    "url": "https://arxiv.org/abs/2612.47551",
+    "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47526",
+    "url": "https://arxiv.org/abs/2612.47526",
+    "title": "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47814",
+    "url": "https://arxiv.org/abs/2612.47814",
+    "title": "AoR: Always-on Real-world Environments from Everyday Occupational Workflows",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47759",
+    "url": "https://arxiv.org/abs/2612.47759",
+    "title": "SQLAct: SQL as the Action Space for Web Agents",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47801",
+    "url": "https://arxiv.org/abs/2612.47801",
+    "title": "VTETree: Mitigating Tool Unawareness of VLM-Based Agents via Visual-Centric Tool-Evidence Tree",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.48189",
+    "url": "https://arxiv.org/abs/2612.48189",
+    "title": "TraCo: Trajectory Compilation for Recognizing Emerging Information Needs in LLM Agents",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.48676",
+    "url": "https://arxiv.org/abs/2612.48676",
+    "title": "When Does Learning to Edit Agent Skills Pay Off? A Finite-Budget Theory of Recursive Self-Improvement",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47318",
+    "url": "https://arxiv.org/abs/2612.47318",
+    "title": "Win the Whole, Not Every Individual: Efficient Compression of a Multi-Agent System",
+    "date_covered": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47747",
+    "url": "https://arxiv.org/abs/2612.47747",
+    "title": "Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems",
+    "date_covered": "2026-12-31"
+  },
+  {
     "id": "arxiv:2612.46397",
     "url": "https://arxiv.org/abs/2612.46397",
     "title": "Continual Self-Improvement for Personal Agents",
