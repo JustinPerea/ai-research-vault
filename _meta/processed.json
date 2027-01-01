@@ -1,5 +1,245 @@
 [
   {
+    "id": "arxiv:2612.51073",
+    "url": "https://arxiv.org/abs/2612.51073",
+    "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50412",
+    "url": "https://arxiv.org/abs/2612.50412",
+    "title": "ClawDojo: Safe, Programmable Defense Testing for Personal Agents",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.49894",
+    "url": "https://arxiv.org/abs/2612.49894",
+    "title": "The First Tap Is Personal: Stage-Aware Personalization for Small Mobile GUI Agents",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50885",
+    "url": "https://arxiv.org/abs/2612.50885",
+    "title": "Mentioned Is Not Requested: An Action Gate for the JARVIS Desktop Assistant",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.51000",
+    "url": "https://arxiv.org/abs/2612.51000",
+    "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50633",
+    "url": "https://arxiv.org/abs/2612.50633",
+    "title": "EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50226",
+    "url": "https://arxiv.org/abs/2612.50226",
+    "title": "When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.49782",
+    "url": "https://arxiv.org/abs/2612.49782",
+    "title": "Decision instability beyond retrieval metrics in consolidated agent memory",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.49604",
+    "url": "https://arxiv.org/abs/2612.49604",
+    "title": "Information-Constrained Memory Evolution for Self-Improving Language Agents",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.51072",
+    "url": "https://arxiv.org/abs/2612.51072",
+    "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50504",
+    "url": "https://arxiv.org/abs/2612.50504",
+    "title": "What Aggregate Accuracy Hides in Multimodal Agent Memory",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50992",
+    "url": "https://arxiv.org/abs/2612.50992",
+    "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.49771",
+    "url": "https://arxiv.org/abs/2612.49771",
+    "title": "Timetable: Serving LLM Agents with Efficiency Contexts",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50163",
+    "url": "https://arxiv.org/abs/2612.50163",
+    "title": "EvoCost: Cost-Effective Agents via Harness Self-Evolution",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.49335",
+    "url": "https://arxiv.org/abs/2612.49335",
+    "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.49260",
+    "url": "https://arxiv.org/abs/2612.49260",
+    "title": "Verifiable State-Machine Plans for Small Language Model Agents",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50281",
+    "url": "https://arxiv.org/abs/2612.50281",
+    "title": "Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50070",
+    "url": "https://arxiv.org/abs/2612.50070",
+    "title": "Act Fast, Stop Right: Benchmarking Adaptive Action Batching in GUI Agents",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.49652",
+    "url": "https://arxiv.org/abs/2612.49652",
+    "title": "Progress-Aware Action Generation and Selection for Web Agents",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.49404",
+    "url": "https://arxiv.org/abs/2612.49404",
+    "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.44359",
+    "url": "https://arxiv.org/abs/2612.44359",
+    "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50914",
+    "url": "https://arxiv.org/abs/2612.50914",
+    "title": "When Agents Make Sensitive Access Necessary: Credit Assignment for Least-Privilege Tool Use",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.49931",
+    "url": "https://arxiv.org/abs/2612.49931",
+    "title": "StrayKeys: Counterfactual Analysis of Policy-Grounded Credential Disclosure in Language Model Agents",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50113",
+    "url": "https://arxiv.org/abs/2612.50113",
+    "title": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50913",
+    "url": "https://arxiv.org/abs/2612.50913",
+    "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.49854",
+    "url": "https://arxiv.org/abs/2612.49854",
+    "title": "SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.51092",
+    "url": "https://arxiv.org/abs/2612.51092",
+    "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50973",
+    "url": "https://arxiv.org/abs/2612.50973",
+    "title": "Learning What to Improve: Group-Level Gap Detection for Self-Evolving Agents",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50110",
+    "url": "https://arxiv.org/abs/2612.50110",
+    "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50494",
+    "url": "https://arxiv.org/abs/2612.50494",
+    "title": "DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based Large Multimodal Models",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50941",
+    "url": "https://arxiv.org/abs/2612.50941",
+    "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.49496",
+    "url": "https://arxiv.org/abs/2612.49496",
+    "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50332",
+    "url": "https://arxiv.org/abs/2612.50332",
+    "title": "Ontology World Models",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.51004",
+    "url": "https://arxiv.org/abs/2612.51004",
+    "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.51184",
+    "url": "https://arxiv.org/abs/2612.51184",
+    "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50894",
+    "url": "https://arxiv.org/abs/2612.50894",
+    "title": "To Wait or Not to Wait: When Timely Replies Matter for Interactive Agents",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.50961",
+    "url": "https://arxiv.org/abs/2612.50961",
+    "title": "Cut without warning: long inputs erase safety rules in local language model programs",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.49343",
+    "url": "https://arxiv.org/abs/2612.49343",
+    "title": "Manina-4B-HD-2.0: Pure Native GUI Grounding with Coordinate GRPO and Foveated Refinement",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.51130",
+    "url": "https://arxiv.org/abs/2612.51130",
+    "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+    "date_covered": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.49975",
+    "url": "https://arxiv.org/abs/2612.49975",
+    "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents",
+    "date_covered": "2027-01-01"
+  },
+  {
     "id": "arxiv:2612.47438",
     "url": "https://arxiv.org/abs/2612.47438",
     "title": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?",
